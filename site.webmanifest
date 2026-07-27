@@ -1,0 +1,17 @@
+{
+  "name": "PunjabiSpeechToText.com",
+  "short_name": "PunjabiSpeechToText",
+  "description": "Free Punjabi voice typing and Gurmukhi transcription tool.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffaf3",
+  "theme_color": "#f2633a",
+  "icons": [
+    {
+      "src": "images/logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
