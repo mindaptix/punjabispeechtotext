@@ -187,7 +187,12 @@
     if (event.key === "Escape") setPanel(false, false);
   });
 
-  if (!sessionStorage.getItem("supportPromptShown")) {
+  const supportRequested = new URLSearchParams(window.location.search).get("support") === "1";
+  if (supportRequested) {
+    window.setTimeout(() => setPanel(true, false), 150);
+  }
+
+  if (!supportRequested && !sessionStorage.getItem("supportPromptShown")) {
     const storedStart = Number(sessionStorage.getItem("supportSessionStarted"));
     const sessionStarted = Number.isFinite(storedStart) && storedStart > 0 ? storedStart : Date.now();
     sessionStorage.setItem("supportSessionStarted", String(sessionStarted));

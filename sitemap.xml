@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://punjabispeechtotext.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url><loc>https://punjabispeechtotext.com/punjabi-voice-typing-guide.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://punjabispeechtotext.com/about.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://punjabispeechtotext.com/privacy.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://punjabispeechtotext.com/terms.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://punjabispeechtotext.com/contact.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://punjabispeechtotext.com/blogs.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://punjabispeechtotext.com/blog-punjabi-speech-to-text.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://punjabispeechtotext.com/blog-punjabi-typing.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://punjabispeechtotext.com/blog-punjabi-voice-typing.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://punjabispeechtotext.com/blog-punjabi-typing-tools.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://punjabispeechtotext.com/hindi-typing.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://punjabispeechtotext.com/urdu-typing.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://punjabispeechtotext.com/</loc><lastmod>2026-08-05</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://punjabispeechtotext.com/blogs.html</loc><lastmod>2026-08-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://punjabispeechtotext.com/how-punjabi-speech-recognition-works.html</loc><lastmod>2026-08-05</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://punjabispeechtotext.com/gurmukhi-proofreading-checklist.html</loc><lastmod>2026-08-05</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://punjabispeechtotext.com/punjabi-punctuation-voice-typing.html</loc><lastmod>2026-08-05</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://punjabispeechtotext.com/punjabi-voice-typing-guide.html</loc><lastmod>2026-07-27</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://punjabispeechtotext.com/blog-punjabi-speech-to-text.html</loc><lastmod>2026-07-27</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://punjabispeechtotext.com/blog-punjabi-typing.html</loc><lastmod>2026-07-27</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://punjabispeechtotext.com/blog-punjabi-voice-typing.html</loc><lastmod>2026-07-27</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://punjabispeechtotext.com/blog-punjabi-typing-tools.html</loc><lastmod>2026-07-27</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://punjabispeechtotext.com/hindi-typing.html</loc><lastmod>2026-07-27</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://punjabispeechtotext.com/urdu-typing.html</loc><lastmod>2026-07-27</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://punjabispeechtotext.com/about.html</loc><lastmod>2026-08-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://punjabispeechtotext.com/editorial-policy.html</loc><lastmod>2026-08-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://punjabispeechtotext.com/privacy.html</loc><lastmod>2026-07-27</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://punjabispeechtotext.com/terms.html</loc><lastmod>2026-07-27</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://punjabispeechtotext.com/contact.html</loc><lastmod>2026-07-27</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
 </urlset>
