@@ -61,9 +61,11 @@ if (SpeechRecognition) {
 
   recognition.addEventListener("error", (event) => {
     const messages = {
-      "not-allowed": "Microphone permission was denied.",
+      "not-allowed": "Microphone permission was denied. Allow it from the icon next to the web address.",
+      "service-not-allowed": "This browser blocked speech recognition. Try Google Chrome.",
       "audio-capture": "No working microphone was found.",
       "no-speech": "No speech was detected. Please try again.",
+      "language-not-supported": "Punjabi recognition isn't available in this browser. Try Google Chrome.",
       network: "Speech service is unavailable. Check your connection."
     };
     showToast(messages[event.error] || "Speech recognition could not start.");
@@ -73,7 +75,7 @@ if (SpeechRecognition) {
   recordButton.disabled = true;
   recordButton.style.opacity = ".55";
   compatibilityNote.textContent =
-    "Live speech recognition is not supported in this browser. Please open this page in the latest Chrome or Edge.";
+    "Live speech recognition is not supported in this browser. Please open this page in Google Chrome or Microsoft Edge.";
   status.lastChild.textContent = " Browser not supported";
 }
 
@@ -191,23 +193,9 @@ clearButton.addEventListener("click", () => {
   showToast("Transcript cleared.");
 });
 
-document.querySelector("#year").textContent = new Date().getFullYear();
-
-document.querySelectorAll(".accordion details").forEach((item) => {
-  item.addEventListener("toggle", () => {
-    if (!item.open) return;
-    document.querySelectorAll(".accordion details").forEach((other) => {
-      if (other !== item) other.open = false;
-    });
-  });
-});
-
-const cookieBanner = document.querySelector("#cookieBanner");
-const acceptCookies = document.querySelector("#acceptCookies");
-if (cookieBanner && !localStorage.getItem("cookieNoticeAccepted")) {
-  cookieBanner.classList.add("show");
-}
-acceptCookies?.addEventListener("click", () => {
-  localStorage.setItem("cookieNoticeAccepted", "true");
-  cookieBanner.classList.remove("show");
+window.addEventListener("beforeunload", (event) => {
+  if (transcript.value.trim()) {
+    event.preventDefault();
+    event.returnValue = "";
+  }
 });

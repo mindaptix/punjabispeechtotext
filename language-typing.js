@@ -148,4 +148,9 @@ clearButton.addEventListener("click", () => {
   showToast("Text cleared.");
 });
 
-document.querySelector("#year").textContent = new Date().getFullYear();
+window.addEventListener("beforeunload", (event) => {
+  if (transcript.value.trim()) {
+    event.preventDefault();
+    event.returnValue = "";
+  }
+});

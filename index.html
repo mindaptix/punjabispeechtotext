@@ -1,555 +1,161 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Punjabi Speech to Text Online – Free Voice Typing Tool</title>
-    <meta
-      name="description"
-      content="Convert Punjabi speech into editable Unicode Gurmukhi in a supported browser. Speak, review, correct, copy and download your draft without creating an account."
-    />
-    <meta
-      name="keywords"
-      content="Punjabi speech to text, Punjabi voice typing, Punjabi audio to text, Gurmukhi typing, Punjabi transcription"
-    />
-    <meta name="author" content="PunjabiSpeechToText.com" />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="theme-color" content="#fffaf3" />
-    <link rel="canonical" href="https://punjabispeechtotext.com/" />
-    <link rel="icon" href="images/logo.png" type="image/png">
-  <link rel="apple-touch-icon" href="images/logo.png">
-  <link rel="manifest" href="site.webmanifest" />
-
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pa_IN" />
-    <meta property="og:site_name" content="PunjabiSpeechToText.com" />
-    <meta property="og:title" content="Punjabi Speech to Text Online – Free Voice Typing Tool" />
-    <meta
-      property="og:description"
-      content="Speak naturally in Punjabi and turn your voice into editable Gurmukhi text in seconds."
-    />
-    <meta property="og:url" content="https://punjabispeechtotext.com/" />
-
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Punjabi Speech to Text Online" />
-    <meta
-      name="twitter:description"
-      content="Free Punjabi voice typing in your browser. Speak, edit, copy and download."
-    />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-
-    <link rel="stylesheet" href="styles.css" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "PunjabiSpeechToText.com",
-        "url": "https://punjabispeechtotext.com/",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "description": "A free online Punjabi speech-to-text and Gurmukhi voice typing tool.",
-        "inLanguage": ["pa", "en"],
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
-        "featureList": [
-          "Punjabi voice typing",
-          "Gurmukhi text output",
-          "Copy transcript",
-          "Download text file"
-        ]
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How do I convert Punjabi speech to text?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Open the tool in a supported browser, allow microphone access, press Start Speaking and speak clearly in Punjabi. Your words will appear as editable Gurmukhi text."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is this Punjabi voice typing tool free?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. The live Punjabi speech-to-text tool is free to use and does not require an account."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I copy or download the Punjabi transcript?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. You can edit the transcript, copy it to your clipboard, or download it as a UTF-8 text file."
-            }
-          }
-        ]
-      }
-    </script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to main content</a>
-
-    <header class="site-header">
-      <div class="container nav-wrap">
-        <a class="brand brand-image" href="/" aria-label="PunjabiSpeechToText.com home">
-          <img src="images/logo.png" alt="PunjabiSpeechToText.com">
-        </a>
-        <nav aria-label="Main navigation">
-          <a href="#how-it-works">How it works</a>
-          <a href="#language-tools">Languages</a>
-          <a href="#learn">Learn</a>
-          <a href="blogs.html">Blogs</a>
-          <a href="about.html">About</a>
-          <a href="#faq">FAQs</a>
-        </nav>
-        <a class="nav-cta" href="#converter">Start typing <span aria-hidden="true">→</span></a>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Punjabi Speech to Text – Free Punjabi Voice Typing in Gurmukhi</title>
+  <meta name="description" content="Speak Punjabi and get editable Gurmukhi text in your browser. Free, no sign-up. Choose a Gurmukhi font, then copy or download as DOC or PDF.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0f2742">
+  <link rel="canonical" href="https://punjabispeechtotext.com/">
+  <link rel="icon" href="images/icon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/icon-192.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PunjabiSpeechToText.com">
+  <meta property="og:title" content="Punjabi Speech to Text – Free Punjabi Voice Typing in Gurmukhi">
+  <meta property="og:description" content="Speak Punjabi and get editable Gurmukhi text in your browser. Free, no sign-up. Choose a Gurmukhi font, then copy or download as DOC or PDF.">
+  <meta property="og:url" content="https://punjabispeechtotext.com/">
+  <meta property="og:image" content="https://punjabispeechtotext.com/images/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Serif+Gurmukhi:wght@400;600&family=Mukta+Mahee:wght@400;600&family=Baloo+Paaji+2:wght@400;600&family=Anek+Gurmukhi:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Punjabi Speech to Text", "url": "https://punjabispeechtotext.com/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (Chrome or Edge browser)", "description": "Free browser tool that turns spoken Punjabi into editable Unicode Gurmukhi text.", "inLanguage": ["pa", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "creator": {"@type": "Person", "name": "Kartik Setia", "url": "https://punjabispeechtotext.com/about.html"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this Punjabi voice typing tool free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There's no account, no trial and no word limit. The site is supported by advertising."}}, {"@type": "Question", "name": "Which browser should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Google Chrome on a computer or Android phone works best. Microsoft Edge usually works too. Safari support varies by device, and Firefox doesn't support browser speech recognition."}}, {"@type": "Question", "name": "Is my voice recorded or stored?", "acceptedAnswer": {"@type": "Answer", "text": "This website doesn't receive or store your audio or text. Your browser sends the audio to its own speech service (Google's, in Chrome) to turn it into text. Avoid dictating passwords or confidential information."}}, {"@type": "Question", "name": "Does it add punctuation automatically?", "acceptedAnswer": {"@type": "Answer", "text": "No. You'll get words without punctuation. Add । and commas afterwards; the punctuation guide shows a quick method."}}, {"@type": "Question", "name": "Can it write Shahmukhi?", "acceptedAnswer": {"@type": "Answer", "text": "No. The output is Unicode Gurmukhi only."}}, {"@type": "Question", "name": "Will my text be saved if I close the page?", "acceptedAnswer": {"@type": "Answer", "text": "No. Nothing is saved automatically. Copy the text or download it as DOC or PDF before you leave the page."}}, {"@type": "Question", "name": "Can it transcribe an audio or video file?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly. It listens to your microphone live. For recordings, play a sentence, pause, and repeat it yourself. This 'respeaking' method is explained in the use cases guide."}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="/" aria-label="PunjabiSpeechToText.com home"><img src="images/icon-64.png" alt="" width="38" height="38"><span>PunjabiSpeech<b>ToText</b></span></a>
+    <nav class="site-nav" aria-label="Main navigation"><a href="/" aria-current="page">Punjabi voice typing</a><a href="blogs.html">Guides</a><a href="hindi-typing.html">Hindi</a><a href="urdu-typing.html">Urdu</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <a class="nav-cta" href="/#converter">🎙 Start typing</a>
+  </div>
+</header>
+<main id="main">
+<section class="tool-hero">
+  <div class="container">
+    <div class="tool-hero-copy">
+      <h1>Punjabi Speech to Text <span class="pa" lang="pa">ਬੋਲੋ ਪੰਜਾਬੀ, ਲਿਖੋ ਗੁਰਮੁਖੀ</span></h1>
+      <p>Press the mic, speak in Punjabi, and your words appear as editable Gurmukhi text. Fix anything you like, then copy it or download it.</p>
+      <ul class="hero-points"><li>Free, no sign-up</li><li>Unicode Gurmukhi</li><li>Copy, DOC or PDF</li></ul>
+    </div>
+    <div class="converter-card" id="converter">
+      <div class="converter-toolbar">
+        <label for="fontSelector">Font</label>
+        <select id="fontSelector"><option value="&#x27;Noto Sans Gurmukhi&#x27;, sans-serif">Noto Sans Gurmukhi</option><option value="&#x27;Noto Serif Gurmukhi&#x27;, serif">Noto Serif Gurmukhi</option><option value="&#x27;Mukta Mahee&#x27;, &#x27;Noto Sans Gurmukhi&#x27;, sans-serif">Mukta Mahee</option><option value="&#x27;Baloo Paaji 2&#x27;, &#x27;Noto Sans Gurmukhi&#x27;, sans-serif">Baloo Paaji 2</option><option value="&#x27;Anek Gurmukhi&#x27;, &#x27;Noto Sans Gurmukhi&#x27;, sans-serif">Anek Gurmukhi</option><option value="&#x27;Raavi&#x27;, &#x27;Noto Sans Gurmukhi&#x27;, sans-serif">Raavi (if installed)</option><option value="&#x27;Arial Unicode MS&#x27;, &#x27;Noto Sans Gurmukhi&#x27;, sans-serif">Arial Unicode (if installed)</option></select>
+        <span class="status" id="status" role="status"><i></i> Ready to listen</span>
       </div>
-    </header>
-
-    <main id="main">
-      <section class="hero">
-        <div class="hero-shape shape-one" aria-hidden="true"></div>
-        <div class="hero-shape shape-two" aria-hidden="true"></div>
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow"><span></span> Free Punjabi voice typing</p>
-            <h1>Punjabi Speech to Text <em>Online</em></h1>
-            <p class="hero-subtitle">
-              Speak naturally in Punjabi and turn your voice into editable
-              <strong>Gurmukhi text</strong> in seconds. Fast, private and easy to use.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#converter">
-                <span class="button-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v7a3 3 0 0 0 3 3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8"/></svg>
-                </span>
-                Start speaking
-              </a>
-              <span class="no-signup">No signup required</span>
-            </div>
-            <div class="trust-row" aria-label="Product benefits">
-              <span>✓ 100% free</span>
-              <span>✓ Works in browser</span>
-              <span>✓ Gurmukhi output</span>
-            </div>
-          </div>
-
-          <div class="preview-card" aria-hidden="true">
-            <div class="preview-top">
-              <div><i></i><i></i><i></i></div>
-              <span>Live transcription</span>
-            </div>
-            <div class="wave-wrap">
-              <div class="wave-bars">
-                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-              </div>
-              <div class="mic-orb">
-                <svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v7a3 3 0 0 0 3 3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8"/></svg>
-              </div>
-            </div>
-            <div class="sample-transcript">
-              <span>Listening in Punjabi...</span>
-              <p>ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਅੱਜ ਅਸੀਂ ਪੰਜਾਬੀ ਵਿੱਚ ਗੱਲ ਕਰ ਰਹੇ ਹਾਂ।</p>
-              <i></i>
-            </div>
-            <div class="preview-foot">
-              <span><b></b> Punjabi (India)</span>
-              <span>00:12</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- AdSense placement hook: insert a responsive ad unit here only after approval. -->
-      <div class="ad-slot container" aria-label="Advertisement"></div>
-
-      <section class="language-tools" id="language-tools" aria-labelledby="language-tools-title">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow centered"><span></span> More voice typing tools</p>
-            <h2 id="language-tools-title">Type in Punjabi, Hindi or Urdu</h2>
-            <p>Choose a dedicated voice-typing editor with script-specific fonts and DOC/PDF downloads.</p>
-          </div>
-          <div class="language-card-grid">
-            <a class="language-card punjabi" href="#converter">
-              <span class="language-script" lang="pa">ਪੰ</span>
-              <div><small>Current tool</small><h3>Punjabi Typing</h3><p>Voice typing with Gurmukhi fonts</p></div><b aria-hidden="true">→</b>
-            </a>
-            <a class="language-card hindi" href="hindi-typing.html">
-              <span class="language-script" lang="hi">हि</span>
-              <div><small>Devanagari</small><h3>Hindi Typing</h3><p>हिंदी बोलें और टेक्स्ट लिखें</p></div><b aria-hidden="true">→</b>
-            </a>
-            <a class="language-card urdu" href="urdu-typing.html">
-              <span class="language-script" lang="ur" dir="rtl">ار</span>
-              <div><small>Nastaliq & Naskh</small><h3>Urdu Typing</h3><p lang="ur" dir="rtl">اردو بولیں اور لکھیں</p></div><b aria-hidden="true">→</b>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="converter-section" id="converter" aria-labelledby="converter-title">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow centered"><span></span> Try it now</p>
-            <h2 id="converter-title">Convert Punjabi Voice into Text</h2>
-            <p>Allow microphone access, then start speaking clearly in Punjabi.</p>
-          </div>
-
-          <div class="converter-card">
-            <div class="converter-toolbar">
-              <label for="language">Language</label>
-              <select id="language" aria-label="Transcription language">
-                <option value="pa-IN">Punjabi — ਪੰਜਾਬੀ</option>
-              </select>
-              <label for="fontSelector">Font</label>
-              <select id="fontSelector" aria-label="Punjabi transcript font">
-                <option value="'Noto Sans Gurmukhi', sans-serif">Noto Sans Gurmukhi</option>
-                <option value="'Noto Serif Gurmukhi', serif">Noto Serif Gurmukhi</option>
-                <option value="'Raavi', 'Noto Sans Gurmukhi', sans-serif">Raavi</option>
-                <option value="'Asees', 'Noto Sans Gurmukhi', sans-serif">Asees</option>
-                <option value="'AnmolUni', 'Noto Sans Gurmukhi', sans-serif">AnmolUni</option>
-                <option value="'AmrLipi', 'Noto Sans Gurmukhi', sans-serif">AmrLipi</option>
-                <option value="'DrChatrikWeb', 'Noto Sans Gurmukhi', sans-serif">Dr Chatrik</option>
-                <option value="'GurbaniAkhar', 'Noto Sans Gurmukhi', sans-serif">Gurbani Akhar</option>
-                <option value="'GurbaniLipi', 'Noto Sans Gurmukhi', sans-serif">Gurbani Lipi</option>
-                <option value="'Gurvetica', 'Noto Sans Gurmukhi', sans-serif">Gurvetica</option>
-                <option value="'Saab', 'Noto Sans Gurmukhi', sans-serif">Saab</option>
-                <option value="'Satluj', 'Noto Sans Gurmukhi', sans-serif">Satluj</option>
-                <option value="'Joy', 'Noto Sans Gurmukhi', sans-serif">Joy</option>
-                <option value="'WebAkharSlim', 'Noto Sans Gurmukhi', sans-serif">Web Akhar Slim</option>
-                <option value="'Punjabi Typewriter', 'Noto Sans Gurmukhi', sans-serif">Punjabi Typewriter</option>
-                <option value="'Arial Unicode MS', 'Noto Sans Gurmukhi', sans-serif">Arial Unicode</option>
-              </select>
-              <span class="status" id="status" role="status"><i></i> Ready to listen</span>
-            </div>
-
-            <label class="sr-only" for="transcript">Punjabi transcript</label>
-            <textarea
-              id="transcript"
-              lang="pa"
-              spellcheck="true"
-              placeholder="ਤੁਹਾਡੀ ਪੰਜਾਬੀ ਲਿਖਤ ਇੱਥੇ ਦਿਖਾਈ ਦੇਵੇਗੀ…"
-            ></textarea>
-
-            <div class="converter-actions">
-              <button class="button record-button" id="recordButton" type="button">
-                <span class="button-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v7a3 3 0 0 0 3 3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8"/></svg>
-                </span>
-                <span id="recordLabel">Start speaking</span>
-              </button>
-              <div class="text-actions">
-                <button id="copyButton" type="button" title="Copy transcript">
-                  <svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg>
-                  Copy
-                </button>
-                <button id="docButton" type="button" title="Download transcript as a Word document">
-                  <svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-                  DOC
-                </button>
-                <button id="pdfButton" type="button" title="Download transcript as a PDF">
-                  <svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-                  PDF
-                </button>
-                <button id="clearButton" type="button" title="Clear transcript">
-                  <svg viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M19 6l-1 15H6L5 6M10 11v6M14 11v6"/></svg>
-                  Clear
-                </button>
-              </div>
-            </div>
-            <p class="compatibility-note" id="compatibilityNote">
-              For best results, use the latest version of Chrome or Edge and speak in a quiet room.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="bilingual-content" id="punjabi-typing-information" aria-labelledby="bilingual-title">
-        <div class="container">
-          <div class="bilingual-intro">
-            <div>
-              <p class="eyebrow"><span></span> Punjabi voice typing online</p>
-              <h2 id="bilingual-title">Punjabi Speech to Text Tool – ਪੰਜਾਬੀ ਬੋਲ ਕੇ ਲਿਖੋ</h2>
-            </div>
-            <p>
-              <strong>PunjabiSpeechToText.com</strong> ਇੱਕ ਮੁਫ਼ਤ online Punjabi typing tool ਹੈ ਜੋ
-              ਤੁਹਾਡੀ ਬੋਲੀ ਹੋਈ ਪੰਜਾਬੀ ਨੂੰ editable Gurmukhi text ਵਿੱਚ ਬਦਲਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।
-              Students, teachers, writers, journalists ਅਤੇ content creators ਇਸਨੂੰ notes, drafts,
-              captions, messages ਅਤੇ documents ਤਿਆਰ ਕਰਨ ਲਈ ਵਰਤ ਸਕਦੇ ਹਨ।
-            </p>
-          </div>
-
-          <div class="bilingual-grid">
-            <article>
-              <span class="content-number">01</span>
-              <h3>Punjabi Voice Typing in Real Time</h3>
-              <p lang="pa">
-                ਮਾਈਕ੍ਰੋਫੋਨ ਦੀ permission ਦੇਣ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬੀ ਵਿੱਚ ਸਾਫ਼ ਬੋਲੋ। Browser speech
-                recognition ਤੁਹਾਡੀ ਆਵਾਜ਼ ਨੂੰ live Punjabi text ਵਿੱਚ ਬਦਲਦੀ ਹੈ। ਤੁਸੀਂ transcript
-                ਨੂੰ ਉਸੇ ਸਮੇਂ edit ਕਰ ਸਕਦੇ ਹੋ ਅਤੇ ਗਲਤ ਪਛਾਣੇ ਗਏ ਨਾਂ ਜਾਂ ਸ਼ਬਦ ਠੀਕ ਕਰ ਸਕਦੇ ਹੋ।
-              </p>
-            </article>
-            <article>
-              <span class="content-number">02</span>
-              <h3>Gurmukhi Fonts for Punjabi Typing</h3>
-              <p lang="pa">
-                Noto Sans Gurmukhi, Noto Serif Gurmukhi, Raavi, Asees, AnmolUni, Gurbani Akhar,
-                Saab ਅਤੇ ਹੋਰ Punjabi fonts ਵਿੱਚੋਂ ਚੋਣ ਕਰੋ। Web fonts ਹਰ device ਉੱਤੇ consistent
-                output ਦਿੰਦੇ ਹਨ; installed fonts ਉਪਲਬਧ ਹੋਣ ਤੇ browser ਉਹਨਾਂ ਨੂੰ ਵਰਤਦਾ ਹੈ।
-              </p>
-            </article>
-            <article>
-              <span class="content-number">03</span>
-              <h3>Copy, Edit and Download Punjabi Text</h3>
-              <p lang="pa">
-                ਆਪਣੀ Punjabi transcription ਨੂੰ copy ਕਰੋ ਜਾਂ selected font ਨਾਲ Word DOC ਅਤੇ PDF
-                file ਵਿੱਚ download ਕਰੋ। Final document share ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ spelling, punctuation,
-                names ਅਤੇ numbers ਨੂੰ ਧਿਆਨ ਨਾਲ proofread ਕਰੋ।
-              </p>
-            </article>
-          </div>
-
-          <div class="keyword-content-grid">
-            <article>
-              <h2>Punjabi Typing Tool ਕਿਸ ਲਈ ਫਾਇਦੇਮੰਦ ਹੈ?</h2>
-              <ul class="check-list">
-                <li><strong>Students:</strong> lecture summaries, assignments ਅਤੇ study notes ਦੇ first drafts.</li>
-                <li><strong>Teachers:</strong> Punjabi worksheets, classroom material ਅਤੇ announcements.</li>
-                <li><strong>Writers & bloggers:</strong> articles, stories, social captions ਅਤੇ content ideas.</li>
-                <li><strong>Professionals:</strong> letters, reports, meeting notes ਅਤੇ community updates.</li>
-                <li><strong>Everyday users:</strong> ਲੰਬੇ Punjabi messages ਜਦੋਂ keyboard typing ਮੁਸ਼ਕਲ ਹੋਵੇ।</li>
-              </ul>
-            </article>
-            <article>
-              <h2>Better Punjabi Speech Recognition Tips</h2>
-              <p>
-                Punjabi audio to text ਦੀ quality microphone, room noise, accent ਅਤੇ speaking pace ਉੱਤੇ
-                ਨਿਰਭਰ ਕਰਦੀ ਹੈ। Quiet room ਵਿੱਚ natural speed ਨਾਲ complete phrases ਬੋਲੋ ਅਤੇ ਹਰ sentence
-                ਤੋਂ ਬਾਅਦ ਛੋਟਾ pause ਦਿਓ। Uncommon names, locations, English words ਅਤੇ official terms
-                manually check ਕਰੋ। Automatic transcription ਨੂੰ final professional record ਸਮਝਣ ਦੀ ਥਾਂ
-                editable first draft ਵਜੋਂ ਵਰਤੋ।
-              </p>
-              <p>
-                Detailed help ਲਈ <a href="punjabi-voice-typing-guide.html">Punjabi voice typing guide</a>
-                ਪੜ੍ਹੋ ਜਾਂ ਸਾਡੇ <a href="blogs.html">Punjabi typing blogs</a> ਵੇਖੋ। Devanagari ਲਈ
-                <a href="hindi-typing.html">Hindi typing tool</a> ਅਤੇ right-to-left text ਲਈ
-                <a href="urdu-typing.html">Urdu typing tool</a> ਵਰਤੋ।
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="learn-section" id="learn" aria-labelledby="learn-title">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow centered"><span></span> Punjabi typing guide</p>
-            <h2 id="learn-title">Learn to Create Better Punjabi Transcripts</h2>
-            <p>Practical, original guidance for clearer speech, cleaner Gurmukhi text and responsible transcription.</p>
-          </div>
-          <div class="learn-layout">
-            <article class="guide-feature">
-              <p class="guide-label">Complete guide · 8 min read</p>
-              <h3>How Punjabi Speech Recognition Works</h3>
-              <p>
-                Punjabi voice typing converts the sound of spoken words into Gurmukhi characters. The
-                browser first captures a short audio stream, a speech-recognition service identifies
-                likely Punjabi sounds, and the result appears as editable Unicode text. Accent,
-                background noise and speaking pace can affect the output.
-              </p>
-              <p>
-                For a useful first draft, speak in complete phrases, keep the microphone 15–25 cm away
-                and pause briefly between sentences. Always proofread names, places and words borrowed
-                from English or Hindi because they can have more than one valid spelling.
-              </p>
-              <a href="how-punjabi-speech-recognition-works.html">Read how Punjabi browser recognition works <span>→</span></a>
-            </article>
-            <div class="guide-list">
-              <article>
-                <span>01</span>
-                <div>
-                  <h3><a href="gurmukhi-proofreading-checklist.html">Gurmukhi proofreading checklist</a></h3>
-                  <p>Microphone position, natural pacing, punctuation and a simple proofreading workflow.</p>
-                </div>
-              </article>
-              <article>
-                <span>02</span>
-                <div>
-                  <h3><a href="punjabi-punctuation-voice-typing.html">Punctuation and paragraphing</a></h3>
-                  <p>Why Unicode Punjabi text works across phones, documents and social platforms.</p>
-                </div>
-              </article>
-              <article>
-                <span>03</span>
-                <div>
-                  <h3><a href="how-punjabi-speech-recognition-works.html">Browser recognition, privacy and limits</a></h3>
-                  <p>Ideas for class notes, interviews, captions, messages and first drafts.</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="how-section" id="how-it-works" aria-labelledby="how-title">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow centered"><span></span> Simple process</p>
-            <h2 id="how-title">Punjabi Voice Typing in 3 Easy Steps</h2>
-            <p>No technical skills, downloads or complicated setup needed.</p>
-          </div>
-          <div class="steps-grid">
-            <article class="step-card">
-              <span class="step-number">01</span>
-              <div class="step-icon">
-                <svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v7a3 3 0 0 0 3 3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8"/></svg>
-              </div>
-              <h3>Allow microphone</h3>
-              <p>Click “Start speaking” and give your browser permission to use the microphone.</p>
-            </article>
-            <article class="step-card featured">
-              <span class="step-number">02</span>
-              <div class="step-icon">
-                <svg viewBox="0 0 24 24"><path d="M4 12h2l2-6 4 12 3-9 2 6h3"/></svg>
-              </div>
-              <h3>Speak in Punjabi</h3>
-              <p>Use your natural pace. Your Punjabi speech appears as Gurmukhi text in real time.</p>
-            </article>
-            <article class="step-card">
-              <span class="step-number">03</span>
-              <div class="step-icon">
-                <svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-              </div>
-              <h3>Copy or download</h3>
-              <p>Edit the result, copy it instantly or save your Punjabi transcript as a text file.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="features-section" id="features" aria-labelledby="features-title">
-        <div class="container features-grid">
-          <div>
-            <p class="eyebrow"><span></span> Built for Punjabi</p>
-            <h2 id="features-title">Fast and Simple Punjabi Audio to Text</h2>
-            <p class="feature-intro">
-              Write messages, notes, articles, captions and study material in Punjabi without typing
-              every word on a keyboard.
-            </p>
-            <div class="feature-list">
-              <article>
-                <span>✓</span>
-                <div><h3>Editable Gurmukhi output</h3><p>Review the Unicode Punjabi draft and correct names or misunderstood words before use.</p></div>
-              </article>
-              <article>
-                <span>✓</span>
-                <div><h3>Instant and editable</h3><p>Review and correct your transcript while you continue speaking.</p></div>
-              </article>
-              <article>
-                <span>✓</span>
-                <div><h3>Nothing to install</h3><p>Use Punjabi voice typing directly in a compatible web browser.</p></div>
-              </article>
-            </div>
-          </div>
-          <aside class="quote-card" lang="pa">
-            <span class="quote-mark">“</span>
-            <p>ਆਪਣੀ ਆਵਾਜ਼ ਨੂੰ ਪੰਜਾਬੀ ਲਿਖਤ ਵਿੱਚ ਬਦਲੋ — ਤੇਜ਼, ਸਰਲ ਅਤੇ ਮੁਫ਼ਤ।</p>
-            <small>Speak it. See it. Share it.</small>
-          </aside>
-        </div>
-      </section>
-
-      <section class="use-cases" aria-labelledby="use-title">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow centered"><span></span> Made for everyone</p>
-            <h2 id="use-title">Who Can Use Punjabi Speech to Text?</h2>
-          </div>
-          <div class="use-grid">
-            <article><span>✎</span><h3>Writers & creators</h3><p>Draft Punjabi stories, posts and video scripts faster.</p></article>
-            <article><span>⌁</span><h3>Students</h3><p>Turn spoken ideas into study notes and assignments.</p></article>
-            <article><span>◉</span><h3>Professionals</h3><p>Prepare Punjabi messages, reports and meeting notes.</p></article>
-            <article><span>♡</span><h3>Everyday users</h3><p>Write in Gurmukhi even if Punjabi keyboard typing is difficult.</p></article>
-          </div>
-        </div>
-      </section>
-
-      <section class="faq-section" id="faq" aria-labelledby="faq-title">
-        <div class="container faq-grid">
-          <div>
-            <p class="eyebrow"><span></span> Common questions</p>
-            <h2 id="faq-title">Punjabi Speech to Text FAQs</h2>
-            <p>Everything you need to know before you begin Punjabi voice typing.</p>
-          </div>
-          <div class="accordion">
-            <details open>
-              <summary>How do I convert Punjabi speech to text?<span>+</span></summary>
-              <p>Press “Start speaking,” allow microphone access and speak clearly in Punjabi. Your voice will be converted into editable Gurmukhi text.</p>
-            </details>
-            <details>
-              <summary>Is this Punjabi voice typing tool free?<span>+</span></summary>
-              <p>Yes. You can use the live speech-to-text tool for free without creating an account.</p>
-            </details>
-            <details>
-              <summary>Can I download my Punjabi transcript?<span>+</span></summary>
-              <p>Yes. Use the Download button to save your transcript as a Unicode text file that supports Gurmukhi characters.</p>
-            </details>
-            <details>
-              <summary>Why is the microphone not working?<span>+</span></summary>
-              <p>Check that your browser has microphone permission. For the best compatibility, use a recent version of Chrome or Edge over a secure HTTPS connection.</p>
-            </details>
-          </div>
-        </div>
-      </section>
-
-      <section class="final-cta">
-        <div class="container cta-inner">
-          <div>
-            <p lang="pa">ਬੋਲੋ ਪੰਜਾਬੀ, ਲਿਖੋ ਪੰਜਾਬੀ</p>
-            <h2>Ready to Turn Your Punjabi Voice into Text?</h2>
-          </div>
-          <a class="button button-light" href="#converter">Start speaking free <span>→</span></a>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <div class="container footer-main">
-        <div>
-          <a class="brand brand-image footer-brand" href="/">
-            <img src="images/logo.png" alt="PunjabiSpeechToText.com">
-          </a>
-          <p>A simple online tool for fast Punjabi voice typing and Gurmukhi transcription.</p>
-        </div>
-        <div class="footer-links">
-          <div><h2>Explore</h2><a href="#converter">Punjabi typing</a><a href="hindi-typing.html">Hindi typing</a><a href="urdu-typing.html">Urdu typing</a><a href="blogs.html">Typing blogs</a><a href="about.html">About us</a></div>
-          <div><h2>Legal</h2><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="contact.html">Contact</a><a href="editorial-policy.html">Editorial policy</a></div>
+      <label class="sr-only" for="transcript">Punjabi text</label>
+      <textarea id="transcript" lang="pa" spellcheck="false" placeholder="ਮਾਈਕ ਦਬਾਓ ਅਤੇ ਬੋਲਣਾ ਸ਼ੁਰੂ ਕਰੋ… ਤੁਹਾਡੀ ਪੰਜਾਬੀ ਲਿਖਤ ਇੱਥੇ ਆਵੇਗੀ।"></textarea>
+      <div class="converter-actions">
+        <button class="button record-button" id="recordButton" type="button"><span class="button-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v7a3 3 0 0 0 3 3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8"/></svg></span><span id="recordLabel">Start speaking</span></button>
+        <div class="text-actions">
+          <button id="copyButton" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg>Copy</button>
+          <button id="docButton" type="button" title="Download as a Word document"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>DOC</button>
+          <button id="pdfButton" type="button" title="Download as PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>PDF</button>
+          <button id="clearButton" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M19 6l-1 15H6L5 6"/></svg>Clear</button>
         </div>
       </div>
-      <div class="container footer-bottom">
-        <span>© <span id="year"></span> PunjabiSpeechToText.com</span>
-        <span>Made with care for the Punjabi community</span>
-      </div>
-    </footer>
+      <p class="compatibility-note" id="compatibilityNote">Works best in Chrome or Edge. Your text isn't saved, so copy or download it before leaving. Problems? See <a href="punjabi-voice-typing-troubleshooting.html">troubleshooting</a>.</p>
+    </div>
+  </div>
+</section>
 
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
-    <aside class="cookie-banner" id="cookieBanner" aria-label="Cookie notice">
-      <p>We use essential browser storage and may use cookies for analytics and advertising after monetization. Read our <a href="privacy.html">privacy policy</a>.</p>
-      <button id="acceptCookies" type="button">Got it</button>
-    </aside>
-    <script src="assets/js/html2pdf.bundle.min.js" defer></script>
-    <script src="site-integrations.js" defer></script>
-    <script src="app.js" defer></script>
-  </body>
+<section class="section" id="how-it-works">
+  <div class="container">
+    <div class="section-head center"><span class="kicker">How it works</span><h2>Three steps, no setup</h2><p>The tool uses your browser's built-in speech recognition set to Punjabi.</p></div>
+    <div class="steps">
+      <div class="step"><h3>Allow the microphone</h3><p>Press "Start speaking". The first time, your browser asks for permission. Choose Allow.</p></div>
+      <div class="step"><h3>Speak a sentence or two</h3><p>Talk at your normal pace. Words appear and settle as the recognizer hears more. Press stop when you're done.</p></div>
+      <div class="step"><h3>Fix, then copy or save</h3><p>Correct names and small spelling slips right in the box, add ।, then copy or download as DOC or PDF.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container split">
+    <div>
+      <span class="kicker">Better results</span>
+      <h2>Tips that make the biggest difference</h2>
+      <ul class="tips-list">
+        <li><strong>Wait for "Listening"</strong> before you speak, or the first word gets cut off.</li>
+        <li><strong>Speak in full phrases at normal speed.</strong> Word-by-word dictation is less accurate, not more.</li>
+        <li><strong>Use the Punjabi you'd write.</strong> Strong dialect words may be changed to standard forms. <a href="punjabi-accents-speech-recognition.html">Why?</a></li>
+        <li><strong>Type names and numbers.</strong> Phone numbers, account numbers and unusual names are where recognition is weakest.</li>
+        <li><strong>Proofread for the usual suspects:</strong> missing bindi (ਮੈਂ, ਨਹੀਂ), missing adhak (ਕੱਲ੍ਹ, ਦੱਸ), and ਕਿ vs ਕੀ. <a href="gurmukhi-proofreading-checklist.html">Full checklist</a>.</li>
+      </ul>
+    </div>
+    <div class="note-card">
+      <h3>What to know before you start</h3>
+      <ul>
+        <li><strong>Needs internet.</strong> Speech is processed by your browser's speech service, not on your device.</li>
+        <li><strong>Your privacy:</strong> this site doesn't store your audio or text. Your browser's speech provider (Google, in Chrome) processes the audio. <a href="privacy.html">Privacy policy</a>.</li>
+        <li><strong>Gurmukhi only,</strong> no Shahmukhi output.</li>
+        <li><strong>No automatic punctuation.</strong> <a href="punjabi-punctuation-voice-typing.html">Here's a quick way to add it</a>.</li>
+        <li><strong>A drafting tool.</strong> Always check text before official or published use.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="guides">
+  <div class="container">
+    <div class="section-head"><span class="kicker">Guides</span><h2>Learn to get clean Punjabi text, faster</h2><p>In-depth guides by Kartik Setia, each on one specific problem.</p></div>
+    <div class="card-grid"><a class="guide-card" href="punjabi-voice-typing-guide.html"><span class="tag">Start here</span><h3>Punjabi Voice Typing: The Complete Setup Guide</h3><p>Browser support, your first transcript step by step, where your audio goes, and how to use Gboard or iPhone dictation for Punjabi instead.</p><p class="meta">11 min read · Kartik Setia</p><span class="more">Read the guide →</span></a><a class="guide-card" href="punjabi-voice-typing-troubleshooting.html"><span class="tag">Troubleshooting</span><h3>Punjabi Voice Typing Not Working? Fixes That Actually Help</h3><p>Microphone blocked, &#x27;no speech detected&#x27;, network errors, text stopping mid-sentence: what each problem means and how to fix it.</p><p class="meta">9 min read · Kartik Setia</p><span class="more">Read the guide →</span></a><a class="guide-card" href="gurmukhi-proofreading-checklist.html"><span class="tag">Editing</span><h3>Gurmukhi Proofreading Checklist: The 10 Errors Voice Typing Makes Most</h3><p>Missing bindi and adhak, ਕਿ vs ਕੀ, ਸ vs ਸ਼, joined words and numbers, with correct/incorrect pairs and a full before-and-after paragraph.</p><p class="meta">12 min read · Kartik Setia</p><span class="more">Read the guide →</span></a><a class="guide-card" href="punjabi-accents-speech-recognition.html"><span class="tag">Accuracy</span><h3>Majhi, Doabi, Malwai or Puadhi: How Your Accent Affects Punjabi Voice Typing</h3><p>Why dialect words get &#x27;corrected&#x27; or missed, real examples from Malwa, Doaba, Majha and Puadh, and a dictation strategy that keeps your voice in the text.</p><p class="meta">10 min read · Kartik Setia</p><span class="more">Read the guide →</span></a><a class="guide-card" href="punjabi-voice-typing-use-cases.html"><span class="tag">Use cases</span><h3>Punjabi Voice Typing in Real Life: 6 Workflows That Save Time</h3><p>Step-by-step methods for messages, essays, formal applications (with a template), captions, oral history via &#x27;respeaking&#x27;, and teaching material.</p><p class="meta">12 min read · Kartik Setia</p><span class="more">Read the guide →</span></a><a class="guide-card" href="gurmukhi-shahmukhi-unicode-fonts.html"><span class="tag">Scripts & fonts</span><h3>Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts: What Punjabi Typists Need to Know</h3><p>The two scripts of Punjabi, why legacy fonts like AnmolLipi break in WhatsApp, how to fix boxes and misplaced sihari, and the best typing method for phone and PC.</p><p class="meta">11 min read · Kartik Setia</p><span class="more">Read the guide →</span></a></div>
+    <p style="margin-top:22px"><a class="button button-ghost" href="blogs.html">See all guides</a></p>
+  </div>
+</section>
+
+<section class="section section-alt" id="languages">
+  <div class="container">
+    <div class="section-head"><span class="kicker">Other languages</span><h2>Also available in Hindi and Urdu</h2></div>
+    <div class="lang-grid">
+      <a class="lang-card current" href="#converter"><span class="script" lang="pa">ਪੰ</span><div><h3>Punjabi</h3><p>Gurmukhi script · this page</p></div></a>
+      <a class="lang-card" href="hindi-typing.html"><span class="script" lang="hi">हि</span><div><h3>Hindi</h3><p>Devanagari script</p></div></a>
+      <a class="lang-card" href="urdu-typing.html"><span class="script" lang="ur">ار</span><div><h3>Urdu</h3><p>Nastaliq, right to left</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head center"><span class="kicker">FAQ</span><h2>Common questions</h2></div>
+    <div class="faq"><details open><summary>Is this Punjabi voice typing tool free?</summary><p>Yes. There&#x27;s no account, no trial and no word limit. The site is supported by advertising.</p></details><details><summary>Which browser should I use?</summary><p>Google Chrome on a computer or Android phone works best. Microsoft Edge usually works too. Safari support varies by device, and Firefox doesn&#x27;t support browser speech recognition.</p></details><details><summary>Is my voice recorded or stored?</summary><p>This website doesn&#x27;t receive or store your audio or text. Your browser sends the audio to its own speech service (Google&#x27;s, in Chrome) to turn it into text. Avoid dictating passwords or confidential information.</p></details><details><summary>Does it add punctuation automatically?</summary><p>No. You&#x27;ll get words without punctuation. Add । and commas afterwards; the punctuation guide shows a quick method.</p></details><details><summary>Can it write Shahmukhi?</summary><p>No. The output is Unicode Gurmukhi only.</p></details><details><summary>Will my text be saved if I close the page?</summary><p>No. Nothing is saved automatically. Copy the text or download it as DOC or PDF before you leave the page.</p></details><details><summary>Can it transcribe an audio or video file?</summary><p>Not directly. It listens to your microphone live. For recordings, play a sentence, pause, and repeat it yourself. This &#x27;respeaking&#x27; method is explained in the use cases guide.</p></details></div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container cta-inner">
+    <div><h2>Ready to write in Punjabi?</h2><p lang="pa">ਮਾਈਕ ਦਬਾਓ ਅਤੇ ਬੋਲੋ।</p></div>
+    <a class="button button-primary" href="#converter">Start speaking</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="container footer-main">
+    <div>
+      <a class="brand" href="/"><img src="images/icon-64.png" alt="" width="38" height="38"><span>PunjabiSpeech<b>ToText</b></span></a>
+      <p>A free browser tool for Punjabi voice typing in Gurmukhi, with practical guides written by Kartik Setia.</p>
+    </div>
+    <div><h2>Tools</h2><a href="/#converter">Punjabi voice typing</a><a href="hindi-typing.html">Hindi voice typing</a><a href="urdu-typing.html">Urdu voice typing</a></div>
+    <div><h2>Guides</h2><a href="punjabi-voice-typing-guide.html">Setup guide</a><a href="punjabi-voice-typing-troubleshooting.html">Troubleshooting</a><a href="gurmukhi-proofreading-checklist.html">Proofreading checklist</a><a href="blogs.html">All guides</a></div>
+    <div><h2>Site</h2><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="editorial-policy.html">Editorial policy</a></div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year">2026</span> PunjabiSpeechToText.com</span>
+    <span>Built and maintained by Kartik Setia</span>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<aside class="cookie-banner" id="cookieBanner" aria-label="Cookie notice">
+  <p>This site uses Google Analytics and Google AdSense, which may set cookies. Read the <a href="privacy.html">privacy policy</a> for details and opt-out links.</p>
+  <button id="acceptCookies" type="button">OK</button>
+</aside>
+<script src="assets/js/html2pdf.bundle.min.js" defer></script>
+<script src="site-integrations.js?v=2" defer></script>
+<script src="app.js?v=2" defer></script>
+</body>
 </html>

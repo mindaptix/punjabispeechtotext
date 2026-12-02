@@ -1,4 +1,21 @@
 (function () {
+  const yearEl = document.querySelector("#year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  const cookieBanner = document.querySelector("#cookieBanner");
+  const acceptCookies = document.querySelector("#acceptCookies");
+  let accepted = false;
+  try { accepted = localStorage.getItem("cookieNoticeAccepted") === "true"; } catch (e) {}
+  if (cookieBanner && !accepted) cookieBanner.classList.add("show");
+  if (acceptCookies) {
+    acceptCookies.addEventListener("click", () => {
+      try { localStorage.setItem("cookieNoticeAccepted", "true"); } catch (e) {}
+      cookieBanner.classList.remove("show");
+    });
+  }
+})();
+
+(function () {
   const analytics = document.createElement("script");
   analytics.async = true;
   analytics.src = "https://www.googletagmanager.com/gtag/js?id=G-G3E2211KDW";
@@ -19,7 +36,9 @@
   document.head.appendChild(ads);
 
   const RAZORPAY_KEY_ID = window.PUNJABI_STT_RAZORPAY_KEY_ID || "";
-  const FIVE_MINUTES = 5 * 60 * 1000;
+  // The voluntary support panel is only shown once a Razorpay key is configured,
+  // so visitors never see a payment button that cannot work.
+  if (!RAZORPAY_KEY_ID) return;
 
   const support = document.createElement("div");
   support.className = "integration-support";
@@ -142,7 +161,7 @@
         currency: "INR",
         name: "PunjabiSpeechToText.com",
         description: "ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਦੇ ਟੂਲਾਂ ਲਈ ਸਹਿਯੋਗ",
-        image: `${window.location.origin}/images/logo.png`,
+        image: `${window.location.origin}/images/icon-192.png`,
         handler: function () {
           setPanel(false);
           window.alert("ਤੁਹਾਡੇ ਸਹਿਯੋਗ ਲਈ ਦਿਲੋਂ ਧੰਨਵਾਦ!");
@@ -192,11 +211,4 @@
     window.setTimeout(() => setPanel(true, false), 150);
   }
 
-  if (!supportRequested && !sessionStorage.getItem("supportPromptShown")) {
-    const storedStart = Number(sessionStorage.getItem("supportSessionStarted"));
-    const sessionStarted = Number.isFinite(storedStart) && storedStart > 0 ? storedStart : Date.now();
-    sessionStorage.setItem("supportSessionStarted", String(sessionStarted));
-    const remainingTime = Math.max(0, FIVE_MINUTES - (Date.now() - sessionStarted));
-    window.setTimeout(() => setPanel(true, true), remainingTime);
-  }
 })();

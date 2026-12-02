@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts: A Practical Guide</title>
+  <meta name="description" content="Why Punjabi text turns into &#x27;pMjwbI&#x27; when you paste it, why changing the font doesn&#x27;t fix it, and how to choose a keyboard and font that work everywhere.">
+  <meta name="author" content="Kartik Setia">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0f2742">
+  <link rel="canonical" href="https://punjabispeechtotext.com/gurmukhi-shahmukhi-unicode-fonts.html">
+  <link rel="icon" href="images/icon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/icon-192.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="PunjabiSpeechToText.com">
+  <meta property="og:title" content="Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts: A Practical Guide">
+  <meta property="og:description" content="Why Punjabi text turns into &#x27;pMjwbI&#x27; when you paste it, why changing the font doesn&#x27;t fix it, and how to choose a keyboard and font that work everywhere.">
+  <meta property="og:url" content="https://punjabispeechtotext.com/gurmukhi-shahmukhi-unicode-fonts.html">
+  <meta property="og:image" content="https://punjabispeechtotext.com/images/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts: A Practical Guide", "description": "Why Punjabi text turns into 'pMjwbI' when you paste it, why changing the font doesn't fix it, and how to choose a keyboard and font that work everywhere.", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Kartik Setia", "url": "https://punjabispeechtotext.com/about.html"}, "publisher": {"@type": "Organization", "name": "PunjabiSpeechToText.com", "logo": {"@type": "ImageObject", "url": "https://punjabispeechtotext.com/images/icon-512.png"}}, "mainEntityOfPage": "https://punjabispeechtotext.com/gurmukhi-shahmukhi-unicode-fonts.html", "inLanguage": "en", "wordCount": 1261, "image": "https://punjabispeechtotext.com/images/icon-512.png"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://punjabispeechtotext.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://punjabispeechtotext.com/blogs.html"}, {"@type": "ListItem", "position": 3, "name": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts: What Punjabi Typists Need to Know", "item": "https://punjabispeechtotext.com/gurmukhi-shahmukhi-unicode-fonts.html"}]}</script>
+  <meta property="article:published_time" content="2026-12-02">
+  <meta property="article:modified_time" content="2026-12-02">
+  <meta property="article:author" content="Kartik Setia">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="/" aria-label="PunjabiSpeechToText.com home"><img src="images/icon-64.png" alt="" width="38" height="38"><span>PunjabiSpeech<b>ToText</b></span></a>
+    <nav class="site-nav" aria-label="Main navigation"><a href="/">Punjabi voice typing</a><a href="blogs.html" aria-current="page">Guides</a><a href="hindi-typing.html">Hindi</a><a href="urdu-typing.html">Urdu</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <a class="nav-cta" href="/#converter">🎙 Start typing</a>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <ol class="breadcrumb"><li><a href="/">Home</a></li><li><a href="blogs.html">Guides</a></li><li>Scripts &amp; fonts</li></ol>
+    <h1>Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts: What Punjabi Typists Need to Know</h1>
+    <p class="dek">Why Punjabi text turns into &#x27;pMjwbI&#x27; when you paste it, why changing the font doesn&#x27;t fix it, and how to choose a keyboard and font that work everywhere.</p>
+    <div class="byline"><span class="avatar" aria-hidden="true">KS</span><div><strong><a href="about.html">Kartik Setia</a></strong>Published December 2, 2026 · 11 min read</div></div>
+  </div>
+</section>
+<div class="container article-layout">
+  <article class="prose">
+<p class="lead">Punjabi has two scripts, and Gurmukhi text on computers exists in two incompatible forms. Mixing them up is behind most "my Punjabi text broke" problems. This guide explains both in plain terms.</p>
+
+<h2 id="two-scripts-one-language">Two scripts, one language</h2>
+<p>Punjabi is written in two scripts:</p>
+<ul>
+  <li><strong>Gurmukhi</strong> (<span lang="pa">ਗੁਰਮੁਖੀ</span>) is used in Indian Punjab and by most of the Indian Punjabi diaspora. It's written left to right and has its own letters: the 35 letters of the traditional <span lang="pa">ਪੈਂਤੀ</span> plus additional letters with a dot underneath (<span lang="pa">ਸ਼ ਖ਼ ਗ਼ ਜ਼ ਫ਼ ਲ਼</span>).</li>
+  <li><strong>Shahmukhi</strong> (<span lang="pnb" dir="rtl">شاہ مکھی</span>) is used in Pakistani Punjab. It's based on the Perso-Arabic script, like Urdu, written right to left and usually set in the Nastaliq style.</li>
+</ul>
+<p>Spoken Punjabi on both sides of the border is largely mutually intelligible, though vocabulary differs: Indian Punjabi borrows more from Sanskrit and Hindi, Pakistani Punjabi more from Persian, Arabic and Urdu.</p>
+<p><strong>This tool writes Gurmukhi only.</strong> The browser's Punjabi speech recognition returns Gurmukhi text, and there's no Shahmukhi option.</p>
+
+<h3>Why automatic conversion between them isn't reliable</h3>
+<p>You'll find websites that convert Gurmukhi to Shahmukhi and back. They're useful for getting the gist, but the output always needs a fluent reader to check it. The main reason is that the scripts don't record the same information:</p>
+<ul>
+  <li><strong>Shahmukhi usually leaves out short vowels.</strong> Gurmukhi always writes them (sihari, aunkar). Going from Shahmukhi to Gurmukhi, the converter has to guess which short vowel belongs, and it often guesses wrong.</li>
+  <li><strong>Some sounds have several spellings in Shahmukhi.</strong> Arabic-derived letters that sound the same in Punjabi (for example several letters that are all pronounced "z") collapse into one Gurmukhi letter. Going the other way, the converter has to pick one, and the right choice depends on the word's origin.</li>
+  <li><strong>Gurmukhi marks like adhak and tippi</strong> don't have exact one-to-one equivalents in everyday Shahmukhi writing.</li>
+</ul>
+<p>Gurmukhi to Shahmukhi tends to be more accurate than the reverse, but neither direction is publication-ready without a human check.</p>
+
+<h2 id="unicode-vs-legacy-fonts-the-real-cause-of-broken-text">Unicode vs legacy fonts: the real cause of broken text</h2>
+<p>This is the part that confuses people the most, so here's the background.</p>
+<p>Before Unicode became universal, Punjabi typists used fonts like <strong>AnmolLipi, Asees, DRChatrik, GurbaniAkhar, Joy and Satluj</strong>. These are <em>legacy</em> fonts. They work by a trick: you type ordinary English letters, and the font simply draws Gurmukhi shapes in their place. The file still contains English letters underneath.</p>
+<p>That's why legacy Punjabi text falls apart the moment it leaves the font:</p>
+<div class="compare">
+  <div class="sample"><div class="sample-label">Seen with a legacy font installed</div><div class="sample-body" lang="pa">ਪੰਜਾਬੀ</div></div>
+  <div class="sample"><div class="sample-label raw">Same text pasted into WhatsApp</div><div class="sample-body" style="font-family:monospace">pMjwbI</div></div>
+</div>
+<p><strong>Unicode</strong> fixed this. In Unicode, every Gurmukhi letter and vowel sign has its own code, separate from English. The text is genuinely Punjabi, so it displays correctly in any app with any Gurmukhi-capable font, it can be searched, and Google can index it.</p>
+<p>Everything this tool produces is Unicode Gurmukhi. So is everything you type with the Gboard or iPhone Punjabi keyboard, and with the Punjabi keyboards built into Windows and macOS.</p>
+
+<h3>"I changed the font and it still looks wrong"</h3>
+<p>Changing the font doesn't change the underlying characters. If a document was typed in AnmolLipi, selecting it and choosing Raavi just shows you the English letters. You need a <strong>legacy-to-Unicode converter</strong>: paste the text, choose the original font (it matters, because each legacy font used its own mapping), and copy the Unicode result. Then proofread it, because converters sometimes misplace sihari and half-letters.</p>
+<p>The reverse also applies: if a printing press or old software insists on a legacy font, Unicode text has to be converted <em>to</em> that font's encoding first.</p>
+
+<h3>How to tell which kind of text you have</h3>
+<ul>
+  <li>Paste it into a plain text box (a browser address bar, or a WhatsApp chat to yourself). If it stays Gurmukhi, it's Unicode. If it turns into English letters and symbols, it's legacy.</li>
+  <li>Try searching for one word from it in Google. Unicode text finds Punjabi results; legacy text doesn't.</li>
+</ul>
+
+<h2 id="why-sihari-looks-misplaced-in-some-programs">Why sihari looks misplaced in some programs</h2>
+<p>Sihari (<span lang="pa">ਿ</span>) appears <em>before</em> the consonant it belongs to, but it's pronounced after it. In Unicode it's stored <em>after</em> the consonant, in pronunciation order, and the font moves it to the left when drawing. So <span lang="pa">ਕਿ</span> is stored as <span lang="pa">ਕ</span> + <span lang="pa">ਿ</span>.</p>
+<p>People who learned on legacy fonts were used to typing sihari first. If they type that way on a Unicode keyboard, the sihari attaches to the wrong letter. And very old programs that don't know how to reorder Gurmukhi will draw the sihari after the consonant, which looks wrong even though the stored text is correct. The fix in that case is a newer program or a different app, not retyping.</p>
+
+<h2 id="if-you-see-boxes-instead-of-letters">If you see boxes instead of letters</h2>
+<p>Empty boxes (sometimes called "tofu") mean the text is fine but the device has no font that can draw Gurmukhi. Modern phones and computers all include one, so this mostly happens on old devices, in some embedded systems, or in apps that force a specific font. Fixes: update the app or OS, choose a Unicode Gurmukhi font in the app's settings, or install a free one such as Noto Sans Gurmukhi.</p>
+
+<h2 id="choosing-a-gurmukhi-font">Choosing a Gurmukhi font</h2>
+<p>All of these are Unicode fonts. The first five are loaded from the web in the voice tool, so they look the same on any device and in your PDF downloads.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Font</th><th>Style</th><th>Good for</th></tr></thead>
+<tbody>
+<tr><td>Noto Sans Gurmukhi</td><td>Clean, neutral</td><td>Screens, everyday documents, small text</td></tr>
+<tr><td>Noto Serif Gurmukhi</td><td>Traditional, with contrast</td><td>Printed letters, long reading</td></tr>
+<tr><td>Mukta Mahee</td><td>Modern, open</td><td>Notices, presentations</td></tr>
+<tr><td>Baloo Paaji 2</td><td>Rounded, friendly</td><td>Headings, posters, kids' material</td></tr>
+<tr><td>Anek Gurmukhi</td><td>Contemporary, slightly condensed</td><td>Headings, social media graphics</td></tr>
+<tr><td>Raavi</td><td>Standard Windows font</td><td>Word documents shared with Windows users</td></tr>
+</tbody></table></div>
+<p>If you send a Word file to someone else, choose a font they're likely to have (Raavi on Windows, or Noto if they've installed it), or send a PDF, which keeps the font exactly as you saw it.</p>
+
+<h2 id="typing-gurmukhi-which-method-should-you-use">Typing Gurmukhi: which method should you use?</h2>
+<p>Voice typing is fastest for drafts, but you'll still need a keyboard for corrections. Here are the realistic options.</p>
+<h3>On a phone</h3>
+<ul>
+  <li><strong>Gboard (Android, also on iPhone):</strong> add <em>Punjabi (Gurmukhi)</em> under Languages. There's a native Gurmukhi layout, and a transliteration layout where you type <em>punjabi</em> in English letters and pick <span lang="pa">ਪੰਜਾਬੀ</span> from suggestions. Transliteration is the easiest for most people who already type English.</li>
+  <li><strong>iPhone keyboard:</strong> add Punjabi under <em>Settings → General → Keyboard → Keyboards</em>.</li>
+</ul>
+<h3>On a computer</h3>
+<ul>
+  <li><strong>Windows:</strong> <em>Settings → Time &amp; language → Language &amp; region → Add a language → Punjabi</em>. Switch with Windows key + Space. The layout puts Gurmukhi letters on the keys; the on-screen keyboard (search "on-screen keyboard") shows you where each letter is while you learn.</li>
+  <li><strong>macOS:</strong> <em>System Settings → Keyboard → Input Sources</em>, add Punjabi. macOS offers a Gurmukhi layout and a QWERTY-based one where letters sit roughly on their English sound-alikes.</li>
+</ul>
+<h3>Which is best?</h3>
+<div class="table-scroll"><table>
+<thead><tr><th>You want to…</th><th>Use</th></tr></thead>
+<tbody>
+<tr><td>Write long drafts quickly</td><td><a href="/#converter">Voice typing</a>, then fix with a keyboard</td></tr>
+<tr><td>Send occasional messages</td><td>Gboard transliteration</td></tr>
+<tr><td>Type a lot of Punjabi every day</td><td>Learn a native Gurmukhi layout; it's faster in the long run</td></tr>
+<tr><td>Edit spellings precisely</td><td>Native layout (direct access to adhak, tippi, pair-bindi)</td></tr>
+</tbody></table></div>
+
+<h2 id="summary">Summary</h2>
+<ul>
+  <li>Gurmukhi and Shahmukhi are two scripts for the same language; this tool writes Gurmukhi.</li>
+  <li>Script converters are useful for reading, not for publishing without a check.</li>
+  <li>Legacy fonts store English letters; Unicode stores real Punjabi. Always work in Unicode.</li>
+  <li>Changing the font doesn't convert legacy text; use a converter.</li>
+  <li>Boxes mean a missing font, not broken text.</li>
+</ul>
+    <div class="try-box"><div><strong>Try it with your own voice</strong><p>Free, in your browser, no sign-up. Speak Punjabi and get editable Gurmukhi text.</p></div><a class="button button-primary" href="/#converter">Open the voice tool</a></div>
+    <aside class="author-box"><span class="avatar" aria-hidden="true">KS</span><div><h2>About the author</h2><p><a href="about.html">Kartik Setia</a> builds and maintains PunjabiSpeechToText.com and writes its guides. Found an error or have a question this guide didn't answer? <a href="contact.html">Let him know</a>.</p></div></aside>
+    <nav class="related" aria-label="Related guides"><h2>Read next</h2><ul><li><a href="gurmukhi-proofreading-checklist.html">Gurmukhi Proofreading Checklist: The 10 Errors Voice Typing Makes Most</a></li><li><a href="punjabi-voice-typing-guide.html">Punjabi Voice Typing: The Complete Setup Guide</a></li><li><a href="punjabi-punctuation-voice-typing.html">Punctuation in Punjabi Voice Typing: ਡੰਡੀ, Commas and Paragraphs</a></li></ul></nav>
+  </article>
+  <aside class="toc" aria-label="On this page"><h2>On this page</h2><ol><li><a href="#two-scripts-one-language">Two scripts, one language</a></li><li><a href="#unicode-vs-legacy-fonts-the-real-cause-of-broken-text">Unicode vs legacy fonts: the real cause of broken text</a></li><li><a href="#why-sihari-looks-misplaced-in-some-programs">Why sihari looks misplaced in some programs</a></li><li><a href="#if-you-see-boxes-instead-of-letters">If you see boxes instead of letters</a></li><li><a href="#choosing-a-gurmukhi-font">Choosing a Gurmukhi font</a></li><li><a href="#typing-gurmukhi-which-method-should-you-use">Typing Gurmukhi: which method should you use?</a></li><li><a href="#summary">Summary</a></li></ol></aside>
+</div>
+</main>
+<footer>
+  <div class="container footer-main">
+    <div>
+      <a class="brand" href="/"><img src="images/icon-64.png" alt="" width="38" height="38"><span>PunjabiSpeech<b>ToText</b></span></a>
+      <p>A free browser tool for Punjabi voice typing in Gurmukhi, with practical guides written by Kartik Setia.</p>
+    </div>
+    <div><h2>Tools</h2><a href="/#converter">Punjabi voice typing</a><a href="hindi-typing.html">Hindi voice typing</a><a href="urdu-typing.html">Urdu voice typing</a></div>
+    <div><h2>Guides</h2><a href="punjabi-voice-typing-guide.html">Setup guide</a><a href="punjabi-voice-typing-troubleshooting.html">Troubleshooting</a><a href="gurmukhi-proofreading-checklist.html">Proofreading checklist</a><a href="blogs.html">All guides</a></div>
+    <div><h2>Site</h2><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="editorial-policy.html">Editorial policy</a></div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year">2026</span> PunjabiSpeechToText.com</span>
+    <span>Built and maintained by Kartik Setia</span>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<aside class="cookie-banner" id="cookieBanner" aria-label="Cookie notice">
+  <p>This site uses Google Analytics and Google AdSense, which may set cookies. Read the <a href="privacy.html">privacy policy</a> for details and opt-out links.</p>
+  <button id="acceptCookies" type="button">OK</button>
+</aside>
+<script src="site-integrations.js?v=2" defer></script>
+</body>
+</html>
