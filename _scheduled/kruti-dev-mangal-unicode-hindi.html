@@ -1,0 +1,66 @@
+<!--meta {
+"title": "Kruti Dev, Mangal and Unicode: Why Old Hindi Fonts Break and What to Use Instead",
+"h1": "Kruti Dev, Mangal and Unicode: Why Old Hindi Fonts Break and What to Use Instead",
+"description": "Hindi text turning into 'fganh' or boxes? The cause is almost always Kruti Dev or Chanakya, legacy fonts that aren't real Hindi text. How they differ from Unicode fonts like Mangal, how to convert, and what to use now.",
+"card": "Why Kruti Dev text turns into gibberish in WhatsApp and email, Unicode vs legacy explained simply, how to convert old files, and where each font still belongs.",
+"tag": "Hindi fonts",
+"keywords": ["kruti dev to unicode", "hindi typing", "mangal font", "hindi font problem"],
+"tool": ["hindi-typing.html", "Open Hindi voice typing", "Get Unicode Hindi from the start", "The Hindi voice tool writes standard Unicode Devanagari that works everywhere. Download as DOC or PDF in Mangal-compatible fonts."],
+"related": [["hindi-voice-typing-mistakes.html", "Hindi Voice Typing Mistakes: 12 Devanagari Errors to Fix"], ["gurmukhi-shahmukhi-unicode-fonts.html", "The same problem in Punjabi: AnmolLipi, Raavi and Unicode"], ["hindi-typing.html", "Hindi Voice Typing Online: Free Hindi Speech to Text"]],
+"faq": [["Is Kruti Dev a Unicode font?", "No. Kruti Dev and Chanakya are legacy fonts. They draw Devanagari shapes on top of English letter codes, so the underlying text is English characters, not Hindi."],
+        ["Is Mangal a Unicode font?", "Yes. Mangal is Microsoft's Unicode Devanagari font, included with Windows. Text typed in Mangal is real Hindi text and works in any Unicode font."],
+        ["Will voice typing work for a Kruti Dev typing test?", "No. Typing tests measure keyboard speed on a specified layout, so you must practise on that layout. Voice typing is for everyday writing, not for skill tests."]]
+} -->
+<p class="lead">You receive a Hindi document, copy a paragraph into WhatsApp, and it turns into <code>fganh Hk"kk</code>. Or you send a Hindi file to a colleague and they see English gibberish. This problem has one cause in nearly every case: the text was typed in a <strong>legacy font</strong> such as Kruti Dev or Chanakya, which isn't really Hindi text at all.</p>
+
+<h2>The short explanation</h2>
+<p>Computers store text as numbers. In <strong>Unicode</strong>, every Devanagari letter has its own number: <span lang="hi">क</span> is U+0915, wherever it goes. Any Unicode Hindi font (Mangal, Noto Sans Devanagari, Kokila, Nirmala UI) draws that same letter.</p>
+<p>Legacy fonts predate widespread Unicode support. They took the numbers for English letters and drew Hindi shapes on them instead. In Kruti Dev, typing <code>f</code> shows <span lang="hi">ि</span>, <code>g</code> shows <span lang="hi">ह</span> and <code>n</code> shows <span lang="hi">द</span>. On your screen, with that font selected, it looks like Hindi. Underneath, the text is <code>fganh</code>. Change the font, paste into another app, or open the file on a computer without Kruti Dev, and the English letters show through.</p>
+<div class="sample"><div class="sample-label raw">Kruti Dev text pasted somewhere else</div><div class="sample-body">fganh Hk"kk</div></div>
+<div class="sample"><div class="sample-label good">What it was meant to say (Unicode)</div><div class="sample-body" lang="hi">हिंदी भाषा</div></div>
+
+<h2>Legacy and Unicode fonts at a glance</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Font</th><th>Type</th><th>Works in WhatsApp, email, web?</th><th>Searchable?</th></tr></thead>
+<tbody>
+<tr><td>Kruti Dev (010 and others)</td><td>Legacy</td><td>No</td><td>No</td></tr>
+<tr><td>Chanakya, DevLys, Shusha</td><td>Legacy</td><td>No</td><td>No</td></tr>
+<tr><td>Mangal, Kokila, Aparajita, Nirmala UI</td><td>Unicode (Windows)</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Noto Sans / Serif Devanagari, Mukta, Hind</td><td>Unicode (free, web)</td><td>Yes</td><td>Yes</td></tr>
+</tbody></table></div>
+<p>"Searchable" matters more than it sounds. Google can't read Kruti Dev text as Hindi, so a website or PDF typed in it is invisible to Hindi searches. Screen readers can't read it aloud either.</p>
+
+<h2>Why Kruti Dev is still everywhere</h2>
+<p>If legacy fonts are so limited, why do you still see them? Three reasons:</p>
+<ul>
+  <li><strong>Typing habits.</strong> Kruti Dev uses a typewriter-style layout (often called Remington). People trained on Hindi typewriters, and the institutes that taught them, carried that layout to computers, and Kruti Dev was the easiest way to use it.</li>
+  <li><strong>Typing tests.</strong> Some state recruitment typing tests have specified Kruti Dev, while others, including several central government skill tests, use Unicode Hindi with a Remington (GAIL) or Inscript layout. Requirements change between notifications, so always check the current one for the exact font and layout.</li>
+  <li><strong>Old files.</strong> Years of affidavits, notices and court documents exist only in legacy fonts.</li>
+</ul>
+<p>The good news: the Remington layout itself is available in Unicode. Tools such as the Remington (GAIL) layout in Google Input Tools or Microsoft's Indic Language Input Tool, where still available, let you type with typewriter key positions and produce proper Unicode Hindi. You keep your muscle memory and lose the compatibility problems.</p>
+
+<h2>How to convert a Kruti Dev file to Unicode</h2>
+<ol>
+  <li><strong>Check that it really is legacy.</strong> Select some text and change the font to Mangal or Arial. If it turns into English letters, it's legacy. If it stays Hindi, it's already Unicode.</li>
+  <li><strong>Use a Kruti Dev to Unicode converter.</strong> Many free online converters exist; paste the text (the English-looking version is fine), convert, and copy the result. For sensitive documents, prefer an offline converter or a trusted tool, since you're pasting the document's content into a website.</li>
+  <li><strong>Proofread the result.</strong> Converters handle most text well, but watch for the <span lang="hi">ि</span> (short i) sign, which legacy fonts store in a different position, half letters, the reph (<span lang="hi">र्</span> on top, as in <span lang="hi">धर्म</span>), and special characters like <span lang="hi">ॐ</span> and <span lang="hi">₹</span>.</li>
+  <li><strong>Set a Unicode font</strong> (Mangal, Nirmala UI or Noto Sans Devanagari) and save.</li>
+</ol>
+<div class="callout warn"><p><strong>Watch out for mixed files.</strong> Some documents contain both Kruti Dev and Unicode Hindi, for example a Kruti Dev letter with a Unicode heading pasted in later. Convert only the legacy parts, or the Unicode text will be scrambled.</p></div>
+
+<h2>Going the other way: Unicode to Kruti Dev</h2>
+<p>Sometimes an office or printer insists on Kruti Dev. Converters work in this direction too. Keep the Unicode original as your master copy and convert only the copy you hand over, because legacy files are much harder to edit and reuse later.</p>
+
+<h2>Which font should you use today?</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>For</th><th>Use</th></tr></thead>
+<tbody>
+<tr><td>Office letters and documents on Windows</td><td>Mangal, Nirmala UI or Kokila</td></tr>
+<tr><td>Documents that must look the same on every device</td><td>Noto Sans Devanagari or Noto Serif Devanagari (free, embed in PDF)</td></tr>
+<tr><td>Websites, social media and messages</td><td>Any Unicode font; the reader's device chooses</td></tr>
+<tr><td>A typing test that specifies Kruti Dev</td><td>Practise in Kruti Dev on the specified layout</td></tr>
+</tbody></table></div>
+
+<h2>Skip the problem with voice typing</h2>
+<p>Voice typing always produces Unicode, because the speech service returns real Devanagari characters. If you're writing new Hindi text rather than practising for a test, dictating it in the <a href="hindi-typing.html">Hindi voice tool</a> gives you text that pastes cleanly into WhatsApp, Word, Google Docs and websites. You can download it as a Word file or PDF in Noto Sans Devanagari, Mukta, Hind or Noto Serif Devanagari, or in Mangal if it's installed on your computer.</p>
+<p>Then check it with the <a href="hindi-voice-typing-mistakes.html">Hindi proofreading checklist</a>, because dictation has its own small errors to fix.</p>

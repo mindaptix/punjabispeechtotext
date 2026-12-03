@@ -1,0 +1,69 @@
+<!--meta {
+"title": "Hinglish Voice Typing: How to Dictate Mixed Hindi-English (and Urdu-English) Sentences",
+"h1": "Hinglish Voice Typing: How to Dictate Sentences That Mix Hindi or Urdu with English",
+"description": "Nobody speaks pure Hindi or Urdu at work. Here's what speech recognition does with 'kal ki meeting cancel ho gayi', when English words come out in Devanagari, and how to get the output you actually want.",
+"card": "What happens to English words in Hindi and Urdu dictation, which mixed words come out reliably, and three strategies for getting either clean Devanagari or mixed-script text.",
+"tag": "Hindi & Urdu",
+"keywords": ["hinglish voice typing", "hindi voice typing", "urdu voice typing", "hindi english mixed typing"],
+"tool": ["hindi-typing.html", "Open Hindi voice typing", "Test it with your own Hinglish", "Say a mixed sentence and see how it comes out. The Urdu tool works the same way."],
+"related": [["hindi-voice-typing-mistakes.html", "Hindi Voice Typing Mistakes: 12 Devanagari Errors to Fix"], ["urdu-voice-typing-proofreading.html", "Urdu Voice Typing Checklist: 10 Errors to Fix"], ["punjabi-accents-speech-recognition.html", "How Your Accent (and English Words) Affect Punjabi Voice Typing"]],
+"faq": [["Can voice typing write English words in English letters inside Hindi text?", "Not in browser speech recognition set to Hindi. It writes everything in Devanagari. Type English words afterwards where you need them in Latin letters."],
+        ["Should I switch to the English tool for English words?", "Only for whole English sentences. Switching for single words breaks your flow and the short English snippet is often misrecognized without context."],
+        ["Which English words come out reliably?", "Common everyday loanwords like मोबाइल, ऑफ़िस, टिकट and मीटिंग. Technical terms, brand names and acronyms are much less reliable."]]
+} -->
+<p class="lead">"<span lang="hi">कल की meeting cancel हो गई, नया schedule email कर दूँगा।</span>" That's a perfectly normal sentence in an Indian office, and its Urdu twin is just as common in Lahore or Hyderabad. It's also the kind of sentence that confuses people the first time they dictate it, because the English words don't come out the way they expect.</p>
+
+<h2>What actually happens to English words</h2>
+<p>When the tool is set to Hindi, the speech service tries to write everything it hears in Devanagari. When it's set to Urdu, everything comes out in Urdu script. It doesn't switch scripts mid-sentence. So the sentence above usually becomes:</p>
+<div class="sample"><div class="sample-label">Typical Hindi-mode output</div><div class="sample-body" lang="hi">कल की मीटिंग कैंसिल हो गई नया शेड्यूल ईमेल कर दूंगा</div></div>
+<p>That's not a mistake. It's how many Hindi newspapers and most Hindi apps write those words. The question is whether it's what <em>you</em> want.</p>
+
+<h2>Three kinds of English words</h2>
+<p>From the recognizer's point of view, English words in Hindi or Urdu speech fall into three groups, and they behave very differently:</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Type</th><th>Examples</th><th>How reliable</th></tr></thead>
+<tbody>
+<tr><td>Fully borrowed everyday words</td><td lang="hi">स्कूल, टिकट, बस, फ़ोन, डॉक्टर</td><td>Very reliable. These are effectively Hindi/Urdu words now.</td></tr>
+<tr><td>Common work and tech words</td><td lang="hi">मीटिंग, डेडलाइन, अपडेट, पासवर्ड</td><td>Mostly reliable; spelling may vary.</td></tr>
+<tr><td>Technical terms, brands, acronyms</td><td>GST, API, KYC, product names</td><td>Unpredictable: letters, a phonetic spelling, or a wrong word.</td></tr>
+</tbody></table></div>
+<p>The practical lesson: you don't need to avoid English. Speak naturally for the first two groups, and plan to type the third.</p>
+
+<h2>Strategy 1: Accept Devanagari or Urdu script for everything</h2>
+<p>Best for messages, informal writing and anything going to readers who prefer one script. Just speak naturally and fix spelling consistency afterwards. Decide on standard forms for words you use often: <span lang="hi">ऑफ़िस</span> or <span lang="hi">ऑफिस</span>, <span lang="hi">मीटिंग</span>, <span lang="hi">ईमेल</span> or <span lang="hi">ई-मेल</span>. In Urdu, <span lang="ur">آفس</span>, <span lang="ur">ای میل</span>. Consistency matters more than which form you pick.</p>
+
+<h2>Strategy 2: Mixed script, Hindi in Devanagari and English in Latin letters</h2>
+<p>Common in corporate chats and social media: <span lang="hi">कल की</span> meeting <span lang="hi">cancel हो गई</span>. Dictation can't produce this directly, so:</p>
+<ol>
+  <li>Dictate the whole sentence in Hindi mode.</li>
+  <li>Replace the English words by typing them in Latin letters. On a phone, double-tap the word to select it and switch to the English keyboard.</li>
+  <li>For a word that repeats (a product name, say), use Find and Replace in Docs or Word to change every Devanagari version at once.</li>
+</ol>
+<p>Be careful with mixed-script Urdu: English words inside right-to-left text can make the line display out of order in some apps. If that happens, keep English terms at the end of a sentence or in brackets, or use Urdu script for them.</p>
+
+<h2>Strategy 3: Formal Hindi or Urdu, replacing English entirely</h2>
+<p>Official letters, school work and publications often need the native word, not the borrowed one. Dictation will happily write <span lang="hi">मीटिंग</span> if that's what you said, so either say the formal word or replace it later:</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Spoken (borrowed)</th><th>Formal Hindi</th><th>Formal Urdu</th></tr></thead>
+<tbody>
+<tr><td>meeting</td><td lang="hi">बैठक</td><td lang="ur">اجلاس</td></tr>
+<tr><td>application</td><td lang="hi">आवेदन / प्रार्थना-पत्र</td><td lang="ur">درخواست</td></tr>
+<tr><td>office</td><td lang="hi">कार्यालय</td><td lang="ur">دفتر</td></tr>
+<tr><td>problem</td><td lang="hi">समस्या</td><td lang="ur">مسئلہ</td></tr>
+<tr><td>information</td><td lang="hi">सूचना / जानकारी</td><td lang="ur">معلومات</td></tr>
+<tr><td>result</td><td lang="hi">परिणाम</td><td lang="ur">نتیجہ</td></tr>
+</tbody></table></div>
+<p>Saying the formal word while dictating is usually faster than replacing it later, and recognition handles these standard words well.</p>
+
+<h2>Whole English sentences</h2>
+<p>If you switch fully into English for a sentence or two ("Please find the attached file."), Hindi mode will write it phonetically in Devanagari, which is rarely useful. Either type those sentences, or dictate them separately in an English tool (your phone keyboard's English mic works fine) and paste them in. Don't switch tools for single words; short English snippets without context are often misheard anyway.</p>
+
+<h2>Pronunciation tips that help</h2>
+<ul>
+  <li><strong>Say acronyms letter by letter, clearly:</strong> "जी एस टी". You'll often get <span lang="hi">जीएसटी</span>, which is standard in Hindi news writing.</li>
+  <li><strong>Pause slightly around a technical term.</strong> It helps the recognizer treat it as one unit rather than merging it with the next Hindi word.</li>
+  <li><strong>Use the Hindi or Urdu word where you'd naturally use either.</strong> If you sometimes say <span lang="hi">समय</span> and sometimes "time", <span lang="hi">समय</span> will come out more reliably.</li>
+</ul>
+
+<h2>Hindi mode or Urdu mode for mixed speech?</h2>
+<p>Everyday Hindi and Urdu speech overlap heavily, and English words don't change that. Choose the tool by the script you want, not by the words you speak: <a href="hindi-typing.html">Hindi</a> for Devanagari, <a href="urdu-typing.html">Urdu</a> for Urdu script. The English loanwords will follow whichever script you pick.</p>

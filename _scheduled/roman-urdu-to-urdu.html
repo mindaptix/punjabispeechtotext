@@ -1,0 +1,79 @@
+<!--meta {
+"title": "Roman Urdu to Urdu Script: Write Proper Urdu Without Learning a Keyboard",
+"h1": "Roman Urdu to Urdu Script: How to Write Proper Urdu Without Learning a Keyboard",
+"description": "Most Urdu speakers text in Roman Urdu ('kya haal hai'), but job applications, school work and printed notices need Urdu script. Here's why converters struggle and three practical ways to get real Urdu text.",
+"card": "Why 'kya haal hai' is hard to convert, where Roman Urdu converters go wrong, and three practical routes to correct Nastaliq text, including voice.",
+"tag": "Urdu",
+"keywords": ["roman urdu to urdu", "urdu typing", "urdu typing online", "type urdu without urdu keyboard"],
+"tool": ["urdu-typing.html", "Open Urdu voice typing", "Say it, get it in Urdu script", "Speak Urdu and get right-to-left Urdu text in a Nastaliq font. Free, in your browser."],
+"related": [["urdu-typing.html", "Urdu Voice Typing Online: Free Urdu Speech to Text"], ["gurmukhi-shahmukhi-unicode-fonts.html", "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts"], ["punjabi-voice-typing-troubleshooting.html", "Voice Typing Not Working? Fixes That Actually Help"]],
+"faq": [["Is Roman Urdu wrong?", "No. It's a practical way to text, used by millions of people. It just isn't accepted where Urdu script is expected: formal letters, school and university work, newspapers and many official forms."],
+        ["Can a website convert Roman Urdu to Urdu perfectly?", "Not reliably, because Roman Urdu has no fixed spelling and doesn't show which of several Urdu letters a sound uses. Converters get common words right and need checking on everything else."],
+        ["Does Urdu voice typing work on a phone?", "Yes. In Chrome on Android, this site's Urdu tool works directly, and Gboard's Urdu keyboard has a microphone. On iPhone, the Urdu keyboard's dictation is the simplest route where it's available."]]
+} -->
+<p class="lead">Ask a hundred Urdu speakers how they'd text "how are you?" and you'll get <code>kya haal hai</code>, <code>kia hal he</code>, <code>kya hal ha</code> and a dozen more. Roman Urdu is how most people type Urdu every day. But the moment you need Urdu script, for a job application, a school assignment, a mosque notice or a social media post that reads properly, you need <span lang="ur" dir="rtl">کیا حال ہے</span>, and getting from one to the other is harder than it looks.</p>
+
+<h2>Why Roman Urdu is hard to convert</h2>
+<p>Two features of Urdu make automatic conversion unreliable.</p>
+<p><strong>1. Several letters share one sound.</strong> Urdu keeps the spellings of its Arabic and Persian words, so different letters are pronounced the same way in everyday speech. Roman Urdu writes them all with one English letter:</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Roman</th><th>Urdu letters</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><code>z</code></td><td lang="ur" dir="rtl">ز ذ ض ظ</td><td><span lang="ur">زمین</span> (land), <span lang="ur">ذرا</span> (a little), <span lang="ur">ضرور</span> (surely), <span lang="ur">ظلم</span> (cruelty)</td></tr>
+<tr><td><code>s</code></td><td lang="ur" dir="rtl">س ص ث</td><td><span lang="ur">سال</span> (year), <span lang="ur">صاف</span> (clean), <span lang="ur">ثابت</span> (proven)</td></tr>
+<tr><td><code>t</code></td><td lang="ur" dir="rtl">ت ط ٹ</td><td><span lang="ur">تین</span> (three), <span lang="ur">طاقت</span> (strength), <span lang="ur">ٹوپی</span> (cap)</td></tr>
+<tr><td><code>h</code></td><td lang="ur" dir="rtl">ہ ح ھ</td><td><span lang="ur">ہاں</span> (yes), <span lang="ur">حال</span> (condition), <span lang="ur">بھائی</span> (brother)</td></tr>
+<tr><td><code>a</code> / <code>e</code></td><td lang="ur" dir="rtl">ا ع ے</td><td><span lang="ur">علم</span> (knowledge) begins with ع, not ا</td></tr>
+</tbody></table></div>
+<p>Nothing in <code>zaroor</code> tells a converter to use <span lang="ur">ض</span>. It has to know the word.</p>
+<p><strong>2. Roman Urdu has no standard spelling.</strong> <code>hai</code>, <code>he</code>, <code>ha</code> and <code>hy</code> all mean <span lang="ur">ہے</span>. <code>mein</code> can be <span lang="ur">میں</span> ("I" or "in"). Converters handle the common variants and then guess.</p>
+
+<h2>What converters typically get wrong</h2>
+<ul>
+  <li><strong>Less common words</strong> spelled with the wrong letter: <span lang="ur">ظرور</span> or <span lang="ur">زرور</span> for <span lang="ur">ضرور</span>.</li>
+  <li><strong>Do-chashmi he (ھ)</strong>, the letter that marks aspirated sounds. <code>bhai</code> may become <span lang="ur">بہائی</span> instead of <span lang="ur">بھائی</span>. This is one of the most common errors in converted text and it changes how the word reads.</li>
+  <li><strong>Bari ye and choti ye (ے / ی)</strong> at the end of words: <span lang="ur">ہے</span> not <span lang="ur">ہی</span> (which means "only/just").</li>
+  <li><strong>Noon ghunna (ں)</strong>, the nasal ending: <span lang="ur">ہاں، میں، نہیں</span>. Converters sometimes give a full <span lang="ur">ن</span>.</li>
+  <li><strong>English words</strong> mixed into the sentence, which may be converted, left in Latin letters or mangled.</li>
+</ul>
+
+<h2>Three ways to get real Urdu script</h2>
+
+<h3>Option 1: Speak it (fastest for longer text)</h3>
+<p>Voice typing skips Roman Urdu completely. You say <span lang="ur">کیا حال ہے</span> and the recognizer writes it in Urdu script, choosing <span lang="ur">ح</span> or <span lang="ur">ض</span> from its knowledge of the word rather than from an ambiguous English letter. For a paragraph or more, this is usually the quickest route to correct text.</p>
+<ol>
+  <li>Open the <a href="urdu-typing.html">Urdu voice typing tool</a> in Chrome or Edge.</li>
+  <li>Allow the microphone and speak one or two sentences at a normal pace.</li>
+  <li>Add <span lang="ur">۔</span> (the Urdu full stop) and <span lang="ur">،</span> commas, check names, and copy or download the text in a Nastaliq font.</li>
+</ol>
+<p>Voice typing makes mistakes too, mainly with names, English terms and rare words, but it doesn't make the "same sound, wrong letter" mistakes nearly as often, because it works from whole words.</p>
+
+<h3>Option 2: A phonetic Urdu keyboard</h3>
+<p>Phonetic layouts put Urdu letters on the English keys that sound similar: <code>b</code> gives <span lang="ur">ب</span>, <code>s</code> gives <span lang="ur">س</span>, and Shift gives the less common letters (Shift+S for <span lang="ur">ص</span>, for example, though exact positions vary by layout). Windows includes an Urdu keyboard you can add under Settings → Time &amp; language → Language &amp; region; phonetic layouts are also available from third parties. Gboard on Android offers Urdu with a transliteration option, where you type in English letters and pick Urdu suggestions.</p>
+<p>This is the best long-term option if you write Urdu every day. Expect a week or two of slow typing while you learn where the letters live.</p>
+
+<h3>Option 3: A Roman Urdu converter, checked carefully</h3>
+<p>Fine for a sentence or two of common words. Type consistently (<code>hai</code>, not <code>he</code>; <code>nahi</code>, not <code>ni</code>) and then check every word against the list of common errors above, especially <span lang="ur">ھ</span>, <span lang="ur">ے</span> and <span lang="ur">ں</span>.</p>
+
+<h2>Which should you use?</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>You need to…</th><th>Best route</th></tr></thead>
+<tbody>
+<tr><td>Write a paragraph, letter or assignment in Urdu</td><td>Voice typing, then a quick proofread</td></tr>
+<tr><td>Send an occasional message in Urdu script</td><td>Gboard Urdu with transliteration</td></tr>
+<tr><td>Type Urdu every day at work</td><td>Learn a phonetic or standard Urdu keyboard</td></tr>
+<tr><td>Convert text you've already typed in Roman Urdu</td><td>A converter, or simply read it aloud into the voice tool</td></tr>
+</tbody></table></div>
+<p>That last suggestion sounds odd but works well. If you have a page of Roman Urdu notes, reading them aloud into a voice tool is often faster than converting and correcting them word by word.</p>
+
+<h2>Before and after</h2>
+<div class="sample"><div class="sample-label raw">Roman Urdu (as typed)</div><div class="sample-body">Assalam o alaikum, mein kal office nahi aa sakunga kyunke meri tabiyat theek nahi hai. Meharbani farma kar chutti manzoor kar dein.</div></div>
+<div class="sample"><div class="sample-label good">Urdu script</div><div class="sample-body" lang="ur">السلام علیکم، میں کل دفتر نہیں آ سکوں گا کیونکہ میری طبیعت ٹھیک نہیں ہے۔ مہربانی فرما کر چھٹی منظور کر دیں۔</div></div>
+<p>Look at what Roman Urdu couldn't tell a converter: <span lang="ur">طبیعت</span> starts with <span lang="ur">ط</span> and contains <span lang="ur">ع</span>; <span lang="ur">ٹھیک</span> and <span lang="ur">چھٹی</span> need <span lang="ur">ھ</span>; <span lang="ur">منظور</span> uses <span lang="ur">ظ</span>. Spoken, all of these are unambiguous words. Typed in English letters, each one is a guess.</p>
+
+<h2>Finishing touches</h2>
+<ul>
+  <li>Use the Urdu full stop <span lang="ur">۔</span>, comma <span lang="ur">،</span> and question mark <span lang="ur">؟</span>, not the English ones.</li>
+  <li>Choose a Nastaliq font (Noto Nastaliq Urdu, Jameel Noori Nastaleeq) for anything formal. Naskh is fine for screens and small text.</li>
+  <li>If text appears left-aligned or punctuation jumps to the wrong end, the program isn't set to right-to-left. In Word and Google Docs, use the right-to-left paragraph button.</li>
+</ul>

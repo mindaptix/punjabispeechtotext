@@ -31,3 +31,14 @@ Deploy over HTTPS so the browser can request microphone access.
 5. Create `ads.txt` using the exact line provided inside your AdSense account.
 6. Use a Google-certified consent management platform where required for EEA/UK/Swiss visitors.
 7. Never label advertisements as downloads, navigation or tool controls, and never ask visitors to click them.
+
+## Scheduled guides
+
+Upcoming guides live in `_scheduled/` (one HTML body file per post, with a JSON meta header) and `_scheduled/schedule.json` lists their publish dates (one every 3 days). Do not upload `_scheduled/` or `scripts/` to the server.
+
+```bash
+python3 scripts/publish.py --status   # what's published / pending
+python3 scripts/publish.py            # publish every post that is due today
+```
+
+Publishing renders `<slug>.html` in the root, adds a card to `blogs.html` (and its ItemList schema) and adds the URL to `sitemap.xml`. Then upload `<slug>.html`, `blogs.html`, `sitemap.xml` (and `styles.css` if it changed) to `public_html` on Hostinger.

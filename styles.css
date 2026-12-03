@@ -319,3 +319,9 @@ footer p { margin: 0; max-width: 320px; }
 }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+/* Hindi and Urdu text inside guides */
+[lang="hi"], .hi { font-family: "Noto Sans Devanagari", "Mangal", sans-serif; }
+[lang="ur"], .ur { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; line-height: 2.2; }
+.sample-body[lang="hi"] { font-family: "Noto Sans Devanagari", "Mangal", sans-serif; }
+.sample-body[lang="ur"] { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; direction: rtl; text-align: right; line-height: 2.4; }
