@@ -26,6 +26,7 @@ RewriteRule ^blog-punjabi-typing-tools\.html$ https://punjabispeechtotext.com/gu
 RewriteRule ^blog-punjabi-typing\.html$ https://punjabispeechtotext.com/gurmukhi-shahmukhi-unicode-fonts.html [R=301,L]
 RewriteRule ^blog-punjabi-voice-typing\.html$ https://punjabispeechtotext.com/punjabi-accents-speech-recognition.html [R=301,L]
 
-# 4) Never serve the unpublished drafts or build scripts if they get uploaded
-RewriteRule ^(_scheduled|scripts)(/|$) - [R=404,L]
+# 4) Never serve git data, unpublished drafts, build scripts or the README
+RewriteRule ^(\.git|_scheduled|scripts)(/|$) - [R=404,L]
+RewriteRule ^README\.md$ - [R=404,L]
 </IfModule>
