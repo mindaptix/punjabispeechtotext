@@ -8,8 +8,8 @@ DirectoryIndex index.html
 <IfModule mod_rewrite.c>
 RewriteEngine On
 
-# 1) Force https and non-www in a single hop
-RewriteCond %{HTTPS} off [OR]
+# 1) www -> non-www (Hostinger's own "Force HTTPS" setting handles http -> https;
+#    a %{HTTPS} check here can loop behind Hostinger's CDN)
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^(.*)$ https://punjabispeechtotext.com/$1 [R=301,L]
 
