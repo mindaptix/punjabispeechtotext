@@ -1,0 +1,31 @@
+# SEO rules for punjabispeechtotext.com (Hostinger, public_html)
+# Goal: every page has exactly one URL that Google sees:
+#   https://punjabispeechtotext.com/<page>.html   (home page = https://punjabispeechtotext.com/)
+
+Options -Indexes
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# 1) Force https and non-www in a single hop
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://punjabispeechtotext.com/$1 [R=301,L]
+
+# 2) /index.html -> /  (only when the visitor actually asked for index.html,
+#    so the internal DirectoryIndex lookup for "/" doesn't loop)
+RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+RewriteRule ^index\.html$ https://punjabispeechtotext.com/ [R=301,L]
+
+# 3) Old pages removed in the redesign -> closest current guide
+RewriteRule ^punjabivoicetyping\.html$ https://punjabispeechtotext.com/ [R=301,L]
+RewriteRule ^blog-punjabi-speech-to-text\.html$ https://punjabispeechtotext.com/punjabi-voice-typing-guide.html [R=301,L]
+RewriteRule ^how-punjabi-speech-recognition-works\.html$ https://punjabispeechtotext.com/punjabi-voice-typing-guide.html [R=301,L]
+RewriteRule ^blog-punjabi-typing-tools\.html$ https://punjabispeechtotext.com/gurmukhi-shahmukhi-unicode-fonts.html [R=301,L]
+RewriteRule ^blog-punjabi-typing\.html$ https://punjabispeechtotext.com/gurmukhi-shahmukhi-unicode-fonts.html [R=301,L]
+RewriteRule ^blog-punjabi-voice-typing\.html$ https://punjabispeechtotext.com/punjabi-accents-speech-recognition.html [R=301,L]
+
+# 4) Never serve the unpublished drafts or build scripts if they get uploaded
+RewriteRule ^(_scheduled|scripts)(/|$) - [R=404,L]
+</IfModule>
