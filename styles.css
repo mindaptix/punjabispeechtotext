@@ -211,7 +211,7 @@ button, input, select, textarea { font: inherit; }
 .toc a { color: var(--ink); text-decoration: none; }
 .toc a:hover { color: #9a6514; }
 @media (max-width: 960px) {
-  .article-layout { grid-template-columns: 1fr; gap: 0; padding-top: 26px; }
+  .article-layout { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 26px; }
   .toc { position: static; order: -1; margin-bottom: 28px; }
 }
 
@@ -325,3 +325,10 @@ footer p { margin: 0; max-width: 320px; }
 [lang="ur"], .ur { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; line-height: 2.2; }
 .sample-body[lang="hi"] { font-family: "Noto Sans Devanagari", "Mangal", sans-serif; }
 .sample-body[lang="ur"] { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; direction: rtl; text-align: right; line-height: 2.4; }
+
+/* Illustrations and Shahmukhi text inside guides */
+.prose figure { margin: 1.6em 0; }
+.prose figure img { width: 100%; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.prose figcaption { margin-top: 8px; font-size: .88rem; color: var(--muted); }
+[lang="pnb"] { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; line-height: 2.2; }
+.sample-body[lang="pnb"] { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; text-align: right; line-height: 2.4; }

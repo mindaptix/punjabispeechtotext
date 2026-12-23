@@ -59,7 +59,11 @@ def render(slug, published):
             "publisher": {"@type": "Organization", "name": "PunjabiSpeechToText.com",
                           "logo": {"@type": "ImageObject", "url": f"{SITE}/images/icon-512.png"}},
             "mainEntityOfPage": url, "inLanguage": "en", "wordCount": words,
-            "keywords": ", ".join(meta.get("keywords", [])), "image": f"{SITE}/images/icon-512.png"}
+            "keywords": ", ".join(meta.get("keywords", []))}
+    # optional 1200x675 illustration; older posts fall back to the site icon
+    image = meta.get("image", "images/icon-512.png")
+    post["image"] = f"{SITE}/{image}"
+    card_type = "summary_large_image" if meta.get("image") else "summary"
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
         {"@type": "ListItem", "position": 2, "name": "Guides", "item": f"{SITE}/blogs.html"},
@@ -94,12 +98,12 @@ def render(slug, published):
   <meta property="og:title" content="{esc(meta["title"])}">
   <meta property="og:description" content="{esc(meta["description"])}">
   <meta property="og:url" content="{url}">
-  <meta property="og:image" content="{SITE}/images/icon-512.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="{SITE}/{image}">
+  <meta name="twitter:card" content="{card_type}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="{FONTS}" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
 {ld_html}
   <meta property="article:published_time" content="{published}">
   <meta property="article:modified_time" content="{published}">
@@ -176,7 +180,7 @@ def add_to_lists(slug, meta, mins, published):
         b = b[:m.start(2)] + json.dumps(data, ensure_ascii=False) + b[m.end(2):]
         n = b.count('class="guide-card')
         b = re.sub(r'<p class="dek">.*?</p>',
-                   f'<p class="dek">{n} in-depth guides on Punjabi, Hindi and Urdu typing, each answering a real question people run into. No filler, no repeated topics.</p>', b, count=1)
+                   f'<p class="dek">{n} in-depth guides on typing, reading and learning Punjabi, plus Hindi and Urdu typing. Each one answers a real question people run into.</p>', b, count=1)
         b = b.replace("In-depth, practical guides to Punjabi voice typing: setup, troubleshooting, accents, Gurmukhi proofreading, punctuation, fonts and real-life workflows.",
                       "In-depth, practical guides to Punjabi, Hindi and Urdu typing: voice typing setup, troubleshooting, proofreading, fonts, keyboards and real-life workflows.")
         (ROOT / "blogs.html").write_text(b, encoding="utf-8")

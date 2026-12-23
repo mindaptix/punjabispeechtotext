@@ -1,0 +1,158 @@
+<!--meta {
+"title": "Convert AnmolLipi or Asees to Unicode Punjabi: Full Guide",
+"h1": "How to Convert AnmolLipi, Asees and Other Old Punjabi Fonts to Unicode",
+"description": "Turn old Punjabi text such as pMjwbI into real Unicode Gurmukhi: identify the font, convert safely, fix the usual errors and keep your Word formatting.",
+"card": "How to identify the old font, a safe six-step conversion routine, the errors converters leave behind, and how to handle PDFs, tables and whole archives.",
+"tag": "Fonts",
+"keywords": [
+"anmol lipi to unicode",
+"asees to unicode",
+"punjabi font converter",
+"convert punjabi font to unicode",
+"gurbani akhar to unicode",
+"punjabi legacy fonts"
+],
+"tool": [
+"/#converter",
+"Open the voice tool",
+"Only a page or two?",
+"Reading it aloud into the voice tool can be quicker than converting it. The result is Unicode from the start."
+],
+"related": [
+[
+"gurmukhi-shahmukhi-unicode-fonts.html",
+"Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts"
+],
+[
+"kruti-dev-mangal-unicode-hindi.html",
+"Kruti Dev, Mangal and Unicode"
+],
+[
+"gurmukhi-proofreading-checklist.html",
+"Gurmukhi Proofreading Checklist"
+]
+],
+"faq": [
+[
+"Can I convert AnmolLipi to Unicode by changing the font?",
+"No. The file contains English letters that AnmolLipi draws as Gurmukhi. Changing the font only shows you those English letters. You need a converter that replaces the characters."
+],
+[
+"Is Raavi a Unicode font?",
+"Yes. Raavi, Nirmala UI and Noto Sans Gurmukhi are Unicode fonts. AnmolLipi, Asees, GurbaniAkhar, Satluj and similar fonts are not."
+],
+[
+"Why does the converted text still have mistakes?",
+"Usually because the wrong source font was selected, or because the original typist used unusual key combinations that looked right on screen. Both need a manual check."
+],
+[
+"Can I convert a scanned page?",
+"Not with a font converter, because a scan is a picture. Use OCR software that supports Gurmukhi, then proofread the text."
+]
+],
+"image": "images/guides/convert-anmollipi-asees-to-unicode.png"
+} -->
+<p class="lead">If you've opened an old Punjabi document and found something like <code>pMjwbI</code> or <code>siq sRI Akwl</code>, nothing is lost. The text was typed in a font from before Unicode, and it can be recovered. This guide takes you through the conversion from start to finish, including the clean-up afterwards, which most instructions leave out.</p>
+<figure><img src="images/guides/convert-anmollipi-asees-to-unicode.png" alt="Diagram showing legacy text passing through a converter and becoming Unicode Gurmukhi" width="1200" height="675" loading="lazy" decoding="async"><figcaption>The letters in the file have to change, not only the font.</figcaption></figure>
+
+<h2>Why the text looks like English</h2>
+<p>Old Punjabi fonts worked by disguise. The file contains ordinary English letters, and the font draws a Gurmukhi shape for each one. In AnmolLipi, capital M draws a tippi and w draws a kanna. Take the font away and you see what was there all along: <code>pMjwbI</code>.</p>
+<p>In Unicode, every Gurmukhi character has its own code. <span lang="pa">ਪੰਜਾਬੀ</span> is stored as Punjabi, so any modern font can display it, search engines can find it and a screen reader can read it aloud. Converting means replacing each English character with the correct Gurmukhi one. The <a href="gurmukhi-shahmukhi-unicode-fonts.html">guide to scripts and fonts</a> has more background.</p>
+
+<h2>Step 1: find out which font was used</h2>
+<p>This is the most important step. Each family of old fonts used its own arrangement, so a converter set to the wrong font produces nonsense that looks like Punjabi.</p>
+<ul>
+  <li><strong>In Word:</strong> click in the text and look at the font box. If the font isn't installed, Word still shows its name.</li>
+  <li><strong>In a PDF:</strong> open the document properties and look at the <em>Fonts</em> tab.</li>
+  <li><strong>No font name?</strong> Look at the raw letters and compare them with a sample.</li>
+</ul>
+<div class="table-scroll"><table>
+<thead><tr><th>Font family</th><th>Where you'll often meet it</th></tr></thead>
+<tbody>
+<tr><td>AnmolLipi, GurbaniAkhar and related</td><td>Gurdwara leaflets, religious texts, personal documents</td></tr>
+<tr><td>Asees</td><td>Offices, courts, printing presses, older typing courses</td></tr>
+<tr><td>Satluj, Joy, DRChatrik</td><td>Newspapers, magazines, publishers</td></tr>
+</tbody></table></div>
+<div class="callout info"><p><strong>A quick test:</strong> copy the word <span lang="pa">ਪੰਜਾਬੀ</span> from the old document and paste it into an email. If you see <code>pMjwbI</code>, it comes from the AnmolLipi and GurbaniAkhar family. Any other pattern means another font. If it stays in Gurmukhi, the document is Unicode already and you don't need to convert it.</p></div>
+
+<h2>Step 2: make a copy</h2>
+<p>Save the original under a new name and work only on the copy. Conversion replaces characters, and it can't always be undone after you've saved and closed the file. Keep the original even when you're finished. If you find a strange word in two years, you'll want to compare it.</p>
+<p>If the old font is installed on your computer, also save the original as a <strong>PDF</strong>. That gives you a picture of how the text should look, and you'll use it for checking.</p>
+
+<h2>Step 3: choose a converter</h2>
+<p>There are several kinds:</p>
+<ul>
+  <li><strong>Web converters:</strong> you paste the text, choose the source font and copy the result. Good for a few pages.</li>
+  <li><strong>University tools:</strong> Punjabi University, Patiala lists a <a href="https://learnpunjabi.org/AllProjects.aspx" rel="noopener">Gurmukhi font converter</a> among its free tools.</li>
+  <li><strong>Desktop programs and add-ons:</strong> better for whole Word files, because some keep the formatting.</li>
+  <li><strong>Scripts:</strong> if you're comfortable with Python or JavaScript, there are open-source libraries for the GurbaniAkhar family.</li>
+</ul>
+<p>When you compare converters, check three things: your exact font is on the list, the result pastes correctly into an email, and the site has a sensible privacy statement.</p>
+<div class="callout warn"><p><strong>Don't paste confidential documents into an unknown website.</strong> Court papers, medical notes and personal records belong in a program on your own computer.</p></div>
+
+<h2>Step 4: convert a small piece first</h2>
+<p>Don't start with all eighty pages. Take one paragraph with varied words, convert it and read it. A good test paragraph contains:</p>
+<ul>
+  <li>a word with sihari, such as <span lang="pa">ਕਿਤਾਬ</span></li>
+  <li>a word with a subscript letter, such as <span lang="pa">ਪ੍ਰੇਮ</span> or <span lang="pa">ਪੜ੍ਹ</span></li>
+  <li>adhak, tippi and bindi</li>
+  <li>a dotted letter, such as <span lang="pa">ਸ਼</span> or <span lang="pa">ਜ਼</span></li>
+  <li>numbers and punctuation</li>
+</ul>
+<p>If most words are right, you chose the right font. If the text is full of impossible combinations, go back to step 1.</p>
+
+<h2>Step 5: convert the document in pieces</h2>
+<p><strong>Convert only the Punjabi.</strong> Converters can't tell English from Punjabi typed with English letters. If your document contains English names, email addresses or Latin digits, they will turn into Gurmukhi gibberish. Convert paragraph by paragraph and leave the English parts alone.</p>
+<p><strong>Handle tables cell by cell</strong>, or column by column. If you paste a whole table, you'll usually lose the structure.</p>
+<p><strong>Set the font afterwards.</strong> Paste the result with <em>Keep Text Only</em>, select it and choose a Unicode font such as Raavi, Nirmala UI or Noto Sans Gurmukhi. If you leave the old font selected, some programs keep showing the wrong shapes.</p>
+<p><strong>Expect the layout to move.</strong> Unicode fonts have different widths and need more line spacing. A document that filled exactly ten pages may now fill eleven.</p>
+
+<h2>Step 6: fix what the converter leaves behind</h2>
+<p>These errors turn up again and again:</p>
+<div class="table-scroll"><table>
+<thead><tr><th>What you see</th><th>Why it happens</th><th>How to fix it</th></tr></thead>
+<tbody>
+<tr><td>Sihari on the wrong letter</td><td>Old fonts typed it before the consonant, and Unicode stores it after</td><td>Retype the consonant, then the sign</td></tr>
+<tr><td>A dotted circle (◌)</td><td>A sign has no letter to sit on</td><td>Delete the stray sign</td></tr>
+<tr><td>Two of the same sign</td><td>The typist pressed the key twice, and in the old font it didn't show</td><td>Delete one</td></tr>
+<tr><td><span lang="pa">ਅ</span> followed by a separate <span lang="pa">ਾ</span></td><td>The vowel was built from two pieces</td><td>Replace it with <span lang="pa">ਆ</span></td></tr>
+<tr><td>Tippi and bindi swapped</td><td>The old font had several versions of each</td><td>Check against the <a href="gurmukhi-vowel-signs-laga-matra.html">vowel rules</a></td></tr>
+<tr><td><code>[</code> or <code>]</code> at the end of sentences</td><td>The key that drew a danda</td><td>Replace with <span lang="pa">।</span></td></tr>
+<tr><td>Digits changed</td><td>Old fonts often drew Gurmukhi digits on the number keys</td><td>Decide between <span lang="pa">੧੨੩</span> and 123, then make them all the same</td></tr>
+</tbody></table></div>
+<p>Use Find and Replace for errors that repeat, but look at the first few cases one by one before you choose <em>Replace All</em>.</p>
+<h3>Before and after</h3>
+<div class="sample"><div class="sample-label">Stored in the file (AnmolLipi)</div><div class="sample-body" lang="pa">myrw nW rmn hY[</div></div>
+<div class="sample"><div class="sample-label">After conversion</div><div class="sample-body" lang="pa">ਮੇਰਾ ਨਾਂ ਰਮਨ ਹੈ।</div></div>
+<p>The line means "My name is Raman". Notice that <code>[</code> became a danda, and that the single letter <code>W</code> became <span lang="pa">ਾਂ</span>, two characters. Converters have to handle many cases like this, and that's why the results differ from one to another.</p>
+
+<h2>Step 7: proofread against the PDF</h2>
+<p>Put the converted text beside the PDF you saved in step 2 and read them line by line. Start with names, dates, amounts and headings. Then run through the <a href="gurmukhi-proofreading-checklist.html">proofreading checklist</a>.</p>
+<p>For official documents, ask a second person to read one version aloud while you follow the other. It feels old-fashioned, and it catches mistakes that your eyes skip.</p>
+
+<h2>When converting isn't the best choice</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Your situation</th><th>Better approach</th></tr></thead>
+<tbody>
+<tr><td>One or two pages</td><td>Read it aloud into the <a href="/#converter">voice tool</a> and correct the result</td></tr>
+<tr><td>A scanned page or a photo</td><td>OCR with Gurmukhi support, then proofread</td></tr>
+<tr><td>You only need to print it again</td><td>Install the old font and print. No conversion needed.</td></tr>
+<tr><td>The printer insists on Asees or Satluj</td><td>Keep working in that font, and store a Unicode copy for yourself</td></tr>
+<tr><td>A religious text</td><td>Use a published Unicode edition. Don't rely on a converted copy.</td></tr>
+</tbody></table></div>
+<p>The last row deserves emphasis. For Gurbani, a single misplaced sign matters. Carefully checked Unicode versions already exist, so there's no need to create a new one with possible errors.</p>
+
+<h2>Converting a whole archive</h2>
+<p>Organisations often have hundreds of old files. A little planning saves weeks:</p>
+<ol>
+  <li><strong>Make a list</strong> of the files with the font used in each.</li>
+  <li><strong>Sort by value.</strong> Many old files will never be opened again. Convert the ones people ask for.</li>
+  <li><strong>Do one font at a time</strong>, with the same converter and settings.</li>
+  <li><strong>Save the result as DOCX and PDF</strong>, with a clear name such as <code>minutes-2009-unicode</code>.</li>
+  <li><strong>Record who checked each file.</strong> Unchecked conversions should be marked as such.</li>
+  <li><strong>Stop creating new legacy files.</strong> Otherwise the job never ends.</li>
+</ol>
+
+<h2>How to avoid the problem from now on</h2>
+<p>Type in Unicode from the start. The keyboards in <a href="punjabi-keyboard-windows.html">Windows</a>, <a href="punjabi-keyboard-mac.html">Mac</a>, <a href="punjabi-keyboard-android-gboard.html">Android</a> and <a href="punjabi-keyboard-iphone-ipad.html">iPhone</a> all do. If you miss the AnmolLipi arrangement, where <span lang="pa">ਕ</span> is on K and <span lang="pa">ਸ</span> is on S, a phonetic Unicode keyboard gives you a similar feel without the problems. The <a href="best-punjabi-typing-tools-compared.html">tool comparison</a> shows the options.</p>
+<p>If you have old files in Hindi as well, the same thing happened with Kruti Dev. The <a href="kruti-dev-mangal-unicode-hindi.html">Hindi font guide</a> covers that conversion.</p>
