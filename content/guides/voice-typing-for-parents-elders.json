@@ -1,0 +1,151 @@
+{
+  "slug": "voice-typing-for-parents-elders",
+  "title": "Voice Typing for Parents and Grandparents: Teach Punjabi, Hindi or Urdu Typing in 15 Minutes",
+  "description": "Many elders read Punjabi, Hindi or Urdu but never learned to type it. Voice typing lets them write messages in their own language. A patient, step-by-step way to set it up and teach it.",
+  "canonical": "https://punjabispeechtotext.com/voice-typing-for-parents-elders.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/icon-512.png",
+  "twitterCard": "summary",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-30",
+  "modified": "2026-12-30",
+  "tag": "Getting started",
+  "h1": "Voice Typing for Parents and Grandparents: Teach Punjabi, Hindi or Urdu Typing in 15 Minutes",
+  "byline": "Published December 30, 2026 · 4 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open Punjabi voice typing",
+    "heading": "Set it up together",
+    "text": "Punjabi, Hindi and Urdu voice typing, free in Chrome. No account for them to remember."
+  },
+  "related": [
+    {
+      "href": "punjabi-voice-typing-guide.html",
+      "title": "Punjabi Voice Typing: The Complete Setup Guide"
+    },
+    {
+      "href": "punjabi-voice-typing-troubleshooting.html",
+      "title": "Voice Typing Not Working? Fixes That Actually Help"
+    },
+    {
+      "href": "punjabi-accents-speech-recognition.html",
+      "title": "How Your Accent Affects Punjabi Voice Typing"
+    }
+  ],
+  "toc": [
+    {
+      "id": "before-you-sit-down-together",
+      "title": "Before you sit down together"
+    },
+    {
+      "id": "the-three-things-to-explain-and-only-these",
+      "title": "The three things to explain (and only these)"
+    },
+    {
+      "id": "practice-sentences-that-build-confidence",
+      "title": "Practice sentences that build confidence"
+    },
+    {
+      "id": "common-problems-and-simple-fixes",
+      "title": "Common problems and simple fixes"
+    },
+    {
+      "id": "when-the-website-is-better-than-the-phone-keyboard",
+      "title": "When the website is better than the phone keyboard"
+    },
+    {
+      "id": "a-word-on-privacy",
+      "title": "A word on privacy"
+    },
+    {
+      "id": "after-the-first-week",
+      "title": "After the first week"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Voice Typing for Parents and Grandparents: Teach Punjabi, Hindi or Urdu Typing in 15 Minutes",
+      "description": "Many elders read Punjabi, Hindi or Urdu but never learned to type it. Voice typing lets them write messages in their own language. A patient, step-by-step way to set it up and teach it.",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/voice-typing-for-parents-elders.html",
+      "inLanguage": "en",
+      "wordCount": 753,
+      "keywords": "punjabi typing for elders, voice typing for parents, hindi voice typing on phone, urdu voice typing on phone",
+      "image": "https://punjabispeechtotext.com/images/icon-512.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Voice Typing for Parents and Grandparents: Teach Punjabi, Hindi or Urdu Typing in 15 Minutes",
+          "item": "https://punjabispeechtotext.com/voice-typing-for-parents-elders.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which is easier for elders, the website or the phone keyboard microphone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For WhatsApp messages, the keyboard microphone, because the text goes straight into the chat. For longer writing like a letter or a diary, the website's large editing area is easier to read and correct."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will it understand an older person's accent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually well, if they speak at a natural pace and close to the phone. Strong regional words may be replaced with standard ones; the accents guide explains why and what helps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe? Does it record them?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The browser or keyboard sends the audio to its speech service (Google's, in Chrome and Gboard) to turn it into text. This website doesn't store audio or text. Avoid dictating passwords, card numbers or bank details."
+          }
+        }
+      ]
+    }
+  ]
+}

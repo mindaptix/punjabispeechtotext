@@ -9,6 +9,13 @@
       "featured": true
     },
     {
+      "slug": "voice-typing-for-parents-elders",
+      "tag": "Getting started",
+      "title": "Voice Typing for Parents and Grandparents: Teach Punjabi, Hindi or Urdu Typing in 15 Minutes",
+      "text": "A 15-minute teaching plan for elders: phone setup, a big-text routine, the three things to explain, practice sentences, and what to do when it goes wrong.",
+      "meta": "4 min read · Kartik Setia"
+    },
+    {
       "slug": "hindi-or-urdu-voice-typing",
       "tag": "Hindi & Urdu",
       "title": "Hindi or Urdu Voice Typing? Same Spoken Language, Two Scripts, and How to Choose",
@@ -343,6 +350,10 @@
     {
       "slug": "hindi-or-urdu-voice-typing",
       "name": "Hindi or Urdu Voice Typing? Same Spoken Language, Two Scripts, and How to Choose"
+    },
+    {
+      "slug": "voice-typing-for-parents-elders",
+      "name": "Voice Typing for Parents and Grandparents: Teach Punjabi, Hindi or Urdu Typing in 15 Minutes"
     }
   ]
 }

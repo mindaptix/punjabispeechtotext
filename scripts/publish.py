@@ -4,9 +4,10 @@
 Each post lives in content/scheduled/<slug>.html: a JSON header between <!--meta and -->,
 then the article body HTML. content/scheduled/schedule.json lists slugs with
 publish dates. Publishing writes content/guides/<slug>.{json,html}, which pages/[slug].tsx renders,
-and updates content/guide-list.json and public/sitemap.xml. Deploy afterwards with ./deploy.sh.
+and updates content/guide-list.json and content/sitemap.xml. Deploy afterwards with ./deploy.sh.
 
   python3 scripts/publish.py            # publish every post whose date <= today (UTC)
+  python3 scripts/publish.py --schedule # add every written post now; the site shows each one from its date
   python3 scripts/publish.py --next     # publish only the next unpublished post, ignoring dates
   python3 scripts/publish.py --render SLUG  # write one post to content/guides without touching lists
   python3 scripts/publish.py --status
@@ -106,14 +107,13 @@ def add_to_lists(slug, meta, mins, published):
                                     "meta": f"{mins} min read · Kartik Setia"})
         listing["itemList"].append({"slug": slug, "name": name})
         write_json(GUIDE_LIST, listing)
-    s = (ROOT / "public" / "sitemap.xml").read_text(encoding="utf-8")
-    s = re.sub(r"(<loc>https://punjabispeechtotext.com/blogs.html</loc><lastmod>)[^<]+", r"\g<1>" + published, s)
+    s = (ROOT / "content" / "sitemap.xml").read_text(encoding="utf-8")
     if f"<loc>{url}</loc>" not in s:
         line = f"  <url><loc>{url}</loc><lastmod>{published}</lastmod><priority>0.8</priority></url>\n"
         s = s.replace('  <url><loc>https://punjabispeechtotext.com/hindi-typing.html', line + '  <url><loc>https://punjabispeechtotext.com/hindi-typing.html', 1)
-        (ROOT / "public" / "sitemap.xml").write_text(s, encoding="utf-8")
+        (ROOT / "content" / "sitemap.xml").write_text(s, encoding="utf-8")
     else:
-        (ROOT / "public" / "sitemap.xml").write_text(s, encoding="utf-8")
+        (ROOT / "content" / "sitemap.xml").write_text(s, encoding="utf-8")
 
 def main():
     sched_path = SCHED / "schedule.json"
@@ -130,10 +130,12 @@ def main():
     for p in sched:
         if p.get("published"):
             continue
-        if args[:1] == ["--next"] or p["date"] <= today:
-            meta, mins = render(p["slug"], today)
-            add_to_lists(p["slug"], meta, mins, today)
-            p["published"] = today
+        if args[:1] in (["--next"], ["--schedule"]) or p["date"] <= today:
+            # a future date keeps the guide hidden on the site until that day
+            date = max(p["date"], today) if args[:1] == ["--schedule"] else today
+            meta, mins = render(p["slug"], date)
+            add_to_lists(p["slug"], meta, mins, date)
+            p["published"] = date
             done.append(p["slug"])
             if args[:1] == ["--next"]:
                 break

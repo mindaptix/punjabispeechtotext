@@ -20,7 +20,8 @@ Use the latest Chrome or Edge for voice typing.
 - `components/Converter.tsx`, `lib/converters.tsx`: the voice typing tool and its Punjabi, Hindi and Urdu settings.
 - `lib/integrations.ts`: Google Analytics and AdSense.
 - `next.config.ts`: 301 redirects for www, `/index.html` and retired pages.
-- `public/`: `robots.txt`, `sitemap.xml`, `ads.txt`, images and the Search Console file.
+- `content/sitemap.xml`: served at `/sitemap.xml` by `pages/sitemap.xml.tsx`.
+- `public/`: `robots.txt`, `ads.txt`, images and the Search Console file.
 
 ## Deploy
 
@@ -47,6 +48,7 @@ Upcoming guides live in `content/scheduled/` (one HTML body file per post, with 
 ```bash
 python3 scripts/publish.py --status   # what's published / pending
 python3 scripts/publish.py            # publish every post that is due today
+python3 scripts/publish.py --schedule # add every written post now; each appears on its own date
 ```
 
-Publishing adds the guide to `content/guides/`, `content/guide-list.json` (cards and ItemList schema on the Guides page) and `public/sitemap.xml`. Commit the result, then run `./deploy.sh`.
+Publishing adds the guide to `content/guides/`, `content/guide-list.json` (cards and ItemList schema on the Guides page) and `content/sitemap.xml`. Commit the result, then run `./deploy.sh`. A guide with a future publish date stays hidden (page, Guides list and sitemap) until that date (UTC), then appears within about 10 minutes, with no redeploy.

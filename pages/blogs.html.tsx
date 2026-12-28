@@ -1,7 +1,8 @@
+import type { GetStaticProps } from "next";
 import Layout from "../components/Layout";
 import type { PageMeta } from "../lib/seo";
 import GuideCards from "../components/GuideCards";
-import guideList from "../content/guide-list.json";
+import { getGuideList, REVALIDATE_SECONDS, type GuideList } from "../lib/guides";
 
 const meta: PageMeta = {
   title: "Punjabi Voice Typing Guides by Kartik Setia | PunjabiSpeechToText.com",
@@ -15,7 +16,7 @@ const meta: PageMeta = {
     "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&display=swap",
 };
 
-const jsonLd = [
+const buildJsonLd = (guideList: GuideList) => [
   {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -38,9 +39,14 @@ const jsonLd = [
   },
 ];
 
-export default function BlogsPage() {
+export const getStaticProps: GetStaticProps<{ guideList: GuideList }> = () => ({
+  props: { guideList: getGuideList() },
+  revalidate: REVALIDATE_SECONDS,
+});
+
+export default function BlogsPage({ guideList }: { guideList: GuideList }) {
   return (
-    <Layout meta={meta} jsonLd={jsonLd} current="blogs.html">
+    <Layout meta={meta} jsonLd={buildJsonLd(guideList)} current="blogs.html">
       <section className="page-hero">
         <div className="container">
           <ol className="breadcrumb">

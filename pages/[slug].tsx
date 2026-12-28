@@ -1,18 +1,21 @@
 import type { GetStaticPaths, GetStaticProps } from "next";
 import Layout from "../components/Layout";
-import { getGuide, getGuideSlugs, type Guide } from "../lib/guides";
+import { getGuide, getLiveGuideSlugs, REVALIDATE_SECONDS, type Guide } from "../lib/guides";
 
 type Props = { guide: Guide; body: string };
 
 // Public URLs keep their original .html ending, so the route parameter includes it.
 export const getStaticPaths: GetStaticPaths = () => ({
-  paths: getGuideSlugs().map((slug) => ({ params: { slug: `${slug}.html` } })),
-  fallback: false,
+  paths: getLiveGuideSlugs().map((slug) => ({ params: { slug: `${slug}.html` } })),
+  // Lets a scheduled guide be rendered on the first request after its publish date.
+  fallback: "blocking",
 });
 
-export const getStaticProps: GetStaticProps<Props> = ({ params }) => ({
-  props: getGuide(String(params!.slug).replace(/\.html$/, "")),
-});
+export const getStaticProps: GetStaticProps<Props> = ({ params }) => {
+  const [, slug] = String(params!.slug).match(/^([a-z0-9-]+)\.html$/) ?? [];
+  const props = slug ? getGuide(slug) : null;
+  return props ? { props } : { notFound: true, revalidate: REVALIDATE_SECONDS };
+};
 
 export default function GuidePage({ guide, body }: Props) {
   return (
