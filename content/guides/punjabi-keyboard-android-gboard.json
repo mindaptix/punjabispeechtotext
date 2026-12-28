@@ -1,0 +1,179 @@
+{
+  "slug": "punjabi-keyboard-android-gboard",
+  "title": "Punjabi Keyboard on Android: Set Up Gboard for Gurmukhi",
+  "description": "Add Punjabi to Gboard on Android, choose between the Gurmukhi and English-letter layouts, switch languages quickly, and fix missing suggestions or boxes.",
+  "canonical": "https://punjabispeechtotext.com/punjabi-keyboard-android-gboard.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/guides/punjabi-keyboard-android-gboard.png",
+  "twitterCard": "summary_large_image",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "tag": "Android",
+  "h1": "Punjabi Keyboard on Android: How to Set Up and Use Gboard for Gurmukhi",
+  "byline": "Published December 23, 2026 · 7 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open the voice tool",
+    "heading": "Long message to write?",
+    "text": "Open this site in Chrome on your phone, speak in Punjabi, then paste the text into WhatsApp."
+  },
+  "related": [
+    {
+      "href": "punjabi-keyboard-iphone-ipad.html",
+      "title": "Punjabi Keyboard on iPhone and iPad"
+    },
+    {
+      "href": "english-to-punjabi-typing.html",
+      "title": "English to Punjabi Typing: Why Transliteration Gets It Wrong"
+    },
+    {
+      "href": "punjabi-voice-typing-use-cases.html",
+      "title": "Punjabi Voice Typing in Real Life: 6 Workflows"
+    }
+  ],
+  "toc": [
+    {
+      "id": "before-you-start-is-gboard-your-keyboard",
+      "title": "Before you start: is Gboard your keyboard?"
+    },
+    {
+      "id": "add-punjabi-to-gboard",
+      "title": "Add Punjabi to Gboard"
+    },
+    {
+      "id": "native-letters-or-english-letters",
+      "title": "Native letters or English letters?"
+    },
+    {
+      "id": "switching-while-you-type",
+      "title": "Switching while you type"
+    },
+    {
+      "id": "finding-the-hidden-signs",
+      "title": "Finding the hidden signs"
+    },
+    {
+      "id": "save-time-with-a-personal-dictionary",
+      "title": "Save time with a personal dictionary"
+    },
+    {
+      "id": "speaking-instead-of-typing",
+      "title": "Speaking instead of typing"
+    },
+    {
+      "id": "a-ten-minute-daily-routine",
+      "title": "A ten-minute daily routine"
+    },
+    {
+      "id": "if-you-use-samsung-keyboard",
+      "title": "If you use Samsung Keyboard"
+    },
+    {
+      "id": "problems-and-fixes",
+      "title": "Problems and fixes"
+    },
+    {
+      "id": "a-word-about-privacy",
+      "title": "A word about privacy"
+    },
+    {
+      "id": "where-to-go-next",
+      "title": "Where to go next"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Punjabi Keyboard on Android: Set Up Gboard for Gurmukhi",
+      "description": "Add Punjabi to Gboard on Android, choose between the Gurmukhi and English-letter layouts, switch languages quickly, and fix missing suggestions or boxes.",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/punjabi-keyboard-android-gboard.html",
+      "inLanguage": "en",
+      "wordCount": 1374,
+      "keywords": "punjabi keyboard android, gboard punjabi, punjabi typing on mobile, gurmukhi keyboard app, whatsapp punjabi typing",
+      "image": "https://punjabispeechtotext.com/images/guides/punjabi-keyboard-android-gboard.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Punjabi Keyboard on Android: How to Set Up and Use Gboard for Gurmukhi",
+          "item": "https://punjabispeechtotext.com/punjabi-keyboard-android-gboard.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which is the best Punjabi keyboard app for Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most people, Gboard. It is free, it is already installed on many phones, and it offers both a Gurmukhi layout and an English-letter layout for Punjabi. Check any other keyboard app's privacy details before you install it, because a keyboard can see what you type."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use English and Punjabi on the same keyboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Add both languages in Gboard and switch with the globe key or by holding the space bar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do my friends see boxes when I send Punjabi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Their device or app has no Gurmukhi font. This is rare on modern phones. Your message is fine, and updating the phone or the app usually fixes it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Gboard work without internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Typing works offline. Some features, such as downloading a language for the first time, need a connection."
+          }
+        }
+      ]
+    }
+  ]
+}

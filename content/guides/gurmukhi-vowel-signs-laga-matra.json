@@ -1,0 +1,167 @@
+{
+  "slug": "gurmukhi-vowel-signs-laga-matra",
+  "title": "Gurmukhi Vowel Signs (Laga Matra): Sihari, Bihari and More",
+  "description": "A clear guide to Gurmukhi laga matra: all ten vowels with examples, how they attach to ੳ ਅ ੲ, when to use tippi or bindi, and what adhak does to a word.",
+  "canonical": "https://punjabispeechtotext.com/gurmukhi-vowel-signs-laga-matra.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/guides/gurmukhi-vowel-signs-laga-matra.png",
+  "twitterCard": "summary_large_image",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "tag": "Gurmukhi script",
+  "h1": "Gurmukhi Vowel Signs Explained: The Ten Laga Matra, Tippi, Bindi and Adhak",
+  "byline": "Published December 23, 2026 · 7 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open the voice tool",
+    "heading": "Hear it, then see it spelled",
+    "text": "Speak a word like ਕੁੜੀ or ਪਾਣੀ and check which vowel signs appear."
+  },
+  "related": [
+    {
+      "href": "gurmukhi-alphabet-guide.html",
+      "title": "The Gurmukhi Alphabet: All 35 Letters"
+    },
+    {
+      "href": "gurmukhi-proofreading-checklist.html",
+      "title": "Gurmukhi Proofreading Checklist: The 10 Most Common Errors"
+    },
+    {
+      "href": "punjabi-inscript-raavi-keyboard-layout.html",
+      "title": "Punjabi Inscript (Raavi) Keyboard Layout"
+    }
+  ],
+  "toc": [
+    {
+      "id": "the-ten-vowels-at-a-glance",
+      "title": "The ten vowels at a glance"
+    },
+    {
+      "id": "short-and-long-pairs",
+      "title": "Short and long pairs"
+    },
+    {
+      "id": "vowels-that-don-t-follow-a-consonant",
+      "title": "Vowels that don't follow a consonant"
+    },
+    {
+      "id": "tippi-or-bindi",
+      "title": "Tippi or bindi?"
+    },
+    {
+      "id": "adhak-the-sign-that-isn-t-a-vowel",
+      "title": "Adhak: the sign that isn't a vowel"
+    },
+    {
+      "id": "vowel-signs-in-english-words",
+      "title": "Vowel signs in English words"
+    },
+    {
+      "id": "in-what-order-are-signs-written",
+      "title": "In what order are signs written?"
+    },
+    {
+      "id": "read-this-short-passage",
+      "title": "Read this short passage"
+    },
+    {
+      "id": "how-to-practise",
+      "title": "How to practise"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Gurmukhi Vowel Signs (Laga Matra): Sihari, Bihari and More",
+      "description": "A clear guide to Gurmukhi laga matra: all ten vowels with examples, how they attach to ੳ ਅ ੲ, when to use tippi or bindi, and what adhak does to a word.",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/gurmukhi-vowel-signs-laga-matra.html",
+      "inLanguage": "en",
+      "wordCount": 1427,
+      "keywords": "laga matra, gurmukhi vowels, punjabi matra, sihari bihari, tippi bindi adhak, punjabi vowel signs",
+      "image": "https://punjabispeechtotext.com/images/guides/gurmukhi-vowel-signs-laga-matra.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Gurmukhi Vowel Signs Explained: The Ten Laga Matra, Tippi, Bindi and Adhak",
+          "item": "https://punjabispeechtotext.com/gurmukhi-vowel-signs-laga-matra.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many vowels does Gurmukhi have?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ten. One of them, mukta, is the built-in short 'a' and has no sign. The other nine are written with signs around the consonant."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is sihari written before the letter if it is said after it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a feature of the script. The sign ਿ is drawn to the left of its consonant but pronounced after it. On a Unicode keyboard you still type the consonant first and the sihari second."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between tippi and bindi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both make a vowel nasal. Which one you write depends on the vowel: tippi goes with the short signs and with dulainkar on a consonant, and bindi goes with the remaining long vowels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a consonant take two vowel signs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A consonant takes one vowel sign at most. It can also carry a nasal mark or an adhak alongside that vowel sign."
+          }
+        }
+      ]
+    }
+  ]
+}

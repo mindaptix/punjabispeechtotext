@@ -1,0 +1,167 @@
+{
+  "slug": "punjabi-text-canva-photoshop",
+  "title": "Punjabi Text in Canva, Photoshop and Illustrator: Fix Fonts",
+  "description": "Why Gurmukhi breaks in design apps and how to fix it: Canva fonts, Adobe text settings, font pairing, line spacing, video captions and a print checklist.",
+  "canonical": "https://punjabispeechtotext.com/punjabi-text-canva-photoshop.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/guides/punjabi-text-canva-photoshop.png",
+  "twitterCard": "summary_large_image",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "tag": "Design",
+  "h1": "How to Use Punjabi Text in Canva, Photoshop and Illustrator Without Broken Letters",
+  "byline": "Published December 23, 2026 · 7 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open the voice tool",
+    "heading": "Need the wording first?",
+    "text": "Dictate the text in Punjabi, proofread it, then paste clean Unicode Gurmukhi into your design."
+  },
+  "related": [
+    {
+      "href": "gurmukhi-shahmukhi-unicode-fonts.html",
+      "title": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts"
+    },
+    {
+      "href": "convert-anmollipi-asees-to-unicode.html",
+      "title": "Convert AnmolLipi and Asees to Unicode"
+    },
+    {
+      "href": "punjabi-voice-typing-use-cases.html",
+      "title": "Punjabi Voice Typing in Real Life: 6 Workflows"
+    }
+  ],
+  "toc": [
+    {
+      "id": "why-design-apps-struggle-with-gurmukhi",
+      "title": "Why design apps struggle with Gurmukhi"
+    },
+    {
+      "id": "get-the-wording-right-first",
+      "title": "Get the wording right first"
+    },
+    {
+      "id": "canva",
+      "title": "Canva"
+    },
+    {
+      "id": "photoshop-illustrator-and-indesign",
+      "title": "Photoshop, Illustrator and InDesign"
+    },
+    {
+      "id": "choosing-a-font",
+      "title": "Choosing a font"
+    },
+    {
+      "id": "layout-rules-that-differ-from-english",
+      "title": "Layout rules that differ from English"
+    },
+    {
+      "id": "video-captions-and-social-posts",
+      "title": "Video captions and social posts"
+    },
+    {
+      "id": "sending-files-to-a-printer",
+      "title": "Sending files to a printer"
+    },
+    {
+      "id": "final-checklist",
+      "title": "Final checklist"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Punjabi Text in Canva, Photoshop and Illustrator: Fix Fonts",
+      "description": "Why Gurmukhi breaks in design apps and how to fix it: Canva fonts, Adobe text settings, font pairing, line spacing, video captions and a print checklist.",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/punjabi-text-canva-photoshop.html",
+      "inLanguage": "en",
+      "wordCount": 1357,
+      "keywords": "punjabi font canva, punjabi text photoshop, gurmukhi illustrator, punjabi fonts for design, punjabi poster font, gurmukhi text broken",
+      "image": "https://punjabispeechtotext.com/images/guides/punjabi-text-canva-photoshop.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Use Punjabi Text in Canva, Photoshop and Illustrator Without Broken Letters",
+          "item": "https://punjabispeechtotext.com/punjabi-text-canva-photoshop.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Canva support Punjabi fonts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Canva can display Gurmukhi when you choose a font that supports it. If you see boxes, open the font list and look under the fonts for your language."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the sihari in the wrong place in Photoshop or Illustrator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The app is using a text setting that doesn't support Indian scripts. Switch on the option for Middle Eastern and South Asian text, then apply that composer to your paragraph."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Gurmukhi fonts are free for commercial use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google Fonts such as Noto Sans Gurmukhi, Mukta Mahee, Baloo Paaji 2 and Anek Gurmukhi are published under open licences that allow commercial work. Check the licence page of any font you download elsewhere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I convert Punjabi text to outlines before printing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's a good safety step for files sent to a printer, because outlines can't change. Do it on a copy, since outlined text can no longer be edited."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "slug": "punjabi-voice-typing-google-docs-word",
+  "title": "Punjabi Voice Typing in Google Docs and Word: What Works",
+  "description": "Google Docs and Microsoft Word don't list Punjabi for built-in voice typing. Here is what they do support, and a reliable way to get Gurmukhi into both.",
+  "canonical": "https://punjabispeechtotext.com/punjabi-voice-typing-google-docs-word.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/guides/punjabi-voice-typing-google-docs-word.png",
+  "twitterCard": "summary_large_image",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "tag": "Docs & Word",
+  "h1": "Punjabi Voice Typing in Google Docs and Microsoft Word: What Works and What Doesn't",
+  "byline": "Published December 23, 2026 · 7 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open the voice tool",
+    "heading": "Dictate first, format later",
+    "text": "Speak Punjabi in Chrome or Edge, copy the Gurmukhi text or download a DOC file, then finish it in Docs or Word."
+  },
+  "related": [
+    {
+      "href": "punjabi-voice-typing-guide.html",
+      "title": "Punjabi Voice Typing: The Complete Setup Guide"
+    },
+    {
+      "href": "punjabi-punctuation-voice-typing.html",
+      "title": "Punctuation in Punjabi Voice Typing"
+    },
+    {
+      "href": "best-punjabi-typing-tools-compared.html",
+      "title": "Punjabi Typing Tools Compared"
+    }
+  ],
+  "toc": [
+    {
+      "id": "what-the-official-lists-say",
+      "title": "What the official lists say"
+    },
+    {
+      "id": "why-not-use-hindi-and-convert-it",
+      "title": "Why not use Hindi and convert it?"
+    },
+    {
+      "id": "the-workflow-that-works",
+      "title": "The workflow that works"
+    },
+    {
+      "id": "set-up-google-docs-for-punjabi",
+      "title": "Set up Google Docs for Punjabi"
+    },
+    {
+      "id": "set-up-word-for-punjabi",
+      "title": "Set up Word for Punjabi"
+    },
+    {
+      "id": "clean-up-the-text-in-five-minutes",
+      "title": "Clean up the text in five minutes"
+    },
+    {
+      "id": "an-example-from-start-to-finish",
+      "title": "An example from start to finish"
+    },
+    {
+      "id": "working-with-other-people",
+      "title": "Working with other people"
+    },
+    {
+      "id": "which-program-should-you-use",
+      "title": "Which program should you use?"
+    },
+    {
+      "id": "is-it-worth-the-extra-step",
+      "title": "Is it worth the extra step?"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Punjabi Voice Typing in Google Docs and Word: What Works",
+      "description": "Google Docs and Microsoft Word don't list Punjabi for built-in voice typing. Here is what they do support, and a reliable way to get Gurmukhi into both.",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/punjabi-voice-typing-google-docs-word.html",
+      "inLanguage": "en",
+      "wordCount": 1361,
+      "keywords": "punjabi voice typing google docs, punjabi speech to text word, google docs punjabi, microsoft word punjabi typing, gurmukhi in word",
+      "image": "https://punjabispeechtotext.com/images/guides/punjabi-voice-typing-google-docs-word.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Punjabi Voice Typing in Google Docs and Microsoft Word: What Works and What Doesn't",
+          "item": "https://punjabispeechtotext.com/punjabi-voice-typing-google-docs-word.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I voice type in Punjabi in Google Docs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Punjabi is not on the list of voice typing languages in Google's help page as checked in December 2026. You can dictate in a browser tool that supports Punjabi and paste the text into Docs, where it can be edited normally."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Microsoft Word Dictate support Punjabi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Punjabi is not on Microsoft's published list of Dictate languages as checked in December 2026. Word handles typed or pasted Gurmukhi without a problem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will Punjabi text keep its format when I paste it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The words stay the same because the text is Unicode. The font may change to the document's default, so choose a Gurmukhi font after pasting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the Hindi setting and convert the result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can, but it is not a good idea. Hindi recognition replaces Punjabi words with Hindi ones that sound similar, and changing the script afterwards doesn't bring the Punjabi words back."
+          }
+        }
+      ]
+    }
+  ]
+}

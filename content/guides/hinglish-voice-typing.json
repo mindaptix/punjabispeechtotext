@@ -1,0 +1,155 @@
+{
+  "slug": "hinglish-voice-typing",
+  "title": "Hinglish Voice Typing: How to Dictate Mixed Hindi-English (and Urdu-English) Sentences",
+  "description": "Nobody speaks pure Hindi or Urdu at work. Here's what speech recognition does with 'kal ki meeting cancel ho gayi', when English words come out in Devanagari, and how to get the output you actually want.",
+  "canonical": "https://punjabispeechtotext.com/hinglish-voice-typing.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/icon-512.png",
+  "twitterCard": "summary",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-24",
+  "modified": "2026-12-24",
+  "tag": "Hindi & Urdu",
+  "h1": "Hinglish Voice Typing: How to Dictate Sentences That Mix Hindi or Urdu with English",
+  "byline": "Published December 24, 2026 · 4 min read",
+  "tool": {
+    "href": "hindi-typing.html",
+    "label": "Open Hindi voice typing",
+    "heading": "Test it with your own Hinglish",
+    "text": "Say a mixed sentence and see how it comes out. The Urdu tool works the same way."
+  },
+  "related": [
+    {
+      "href": "hindi-voice-typing-mistakes.html",
+      "title": "Hindi Voice Typing Mistakes: 12 Devanagari Errors to Fix"
+    },
+    {
+      "href": "urdu-voice-typing-proofreading.html",
+      "title": "Urdu Voice Typing Checklist: 10 Errors to Fix"
+    },
+    {
+      "href": "punjabi-accents-speech-recognition.html",
+      "title": "How Your Accent (and English Words) Affect Punjabi Voice Typing"
+    }
+  ],
+  "toc": [
+    {
+      "id": "what-actually-happens-to-english-words",
+      "title": "What actually happens to English words"
+    },
+    {
+      "id": "three-kinds-of-english-words",
+      "title": "Three kinds of English words"
+    },
+    {
+      "id": "strategy-1-accept-devanagari-or-urdu-script-for-everything",
+      "title": "Strategy 1: Accept Devanagari or Urdu script for everything"
+    },
+    {
+      "id": "strategy-2-mixed-script-hindi-in-devanagari-and-english-in-latin-letters",
+      "title": "Strategy 2: Mixed script, Hindi in Devanagari and English in Latin letters"
+    },
+    {
+      "id": "strategy-3-formal-hindi-or-urdu-replacing-english-entirely",
+      "title": "Strategy 3: Formal Hindi or Urdu, replacing English entirely"
+    },
+    {
+      "id": "whole-english-sentences",
+      "title": "Whole English sentences"
+    },
+    {
+      "id": "pronunciation-tips-that-help",
+      "title": "Pronunciation tips that help"
+    },
+    {
+      "id": "hindi-mode-or-urdu-mode-for-mixed-speech",
+      "title": "Hindi mode or Urdu mode for mixed speech?"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Hinglish Voice Typing: How to Dictate Mixed Hindi-English (and Urdu-English) Sentences",
+      "description": "Nobody speaks pure Hindi or Urdu at work. Here's what speech recognition does with 'kal ki meeting cancel ho gayi', when English words come out in Devanagari, and how to get the output you actually want.",
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/hinglish-voice-typing.html",
+      "inLanguage": "en",
+      "wordCount": 727,
+      "keywords": "hinglish voice typing, hindi voice typing, urdu voice typing, hindi english mixed typing",
+      "image": "https://punjabispeechtotext.com/images/icon-512.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hinglish Voice Typing: How to Dictate Sentences That Mix Hindi or Urdu with English",
+          "item": "https://punjabispeechtotext.com/hinglish-voice-typing.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can voice typing write English words in English letters inside Hindi text?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not in browser speech recognition set to Hindi. It writes everything in Devanagari. Type English words afterwards where you need them in Latin letters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I switch to the English tool for English words?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only for whole English sentences. Switching for single words breaks your flow and the short English snippet is often misrecognized without context."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which English words come out reliably?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Common everyday loanwords like मोबाइल, ऑफ़िस, टिकट and मीटिंग. Technical terms, brand names and acronyms are much less reliable."
+          }
+        }
+      ]
+    }
+  ]
+}

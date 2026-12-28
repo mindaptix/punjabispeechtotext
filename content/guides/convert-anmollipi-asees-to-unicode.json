@@ -1,0 +1,175 @@
+{
+  "slug": "convert-anmollipi-asees-to-unicode",
+  "title": "Convert AnmolLipi or Asees to Unicode Punjabi: Full Guide",
+  "description": "Turn old Punjabi text such as pMjwbI into real Unicode Gurmukhi: identify the font, convert safely, fix the usual errors and keep your Word formatting.",
+  "canonical": "https://punjabispeechtotext.com/convert-anmollipi-asees-to-unicode.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/guides/convert-anmollipi-asees-to-unicode.png",
+  "twitterCard": "summary_large_image",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "tag": "Fonts",
+  "h1": "How to Convert AnmolLipi, Asees and Other Old Punjabi Fonts to Unicode",
+  "byline": "Published December 23, 2026 · 7 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open the voice tool",
+    "heading": "Only a page or two?",
+    "text": "Reading it aloud into the voice tool can be quicker than converting it. The result is Unicode from the start."
+  },
+  "related": [
+    {
+      "href": "gurmukhi-shahmukhi-unicode-fonts.html",
+      "title": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts"
+    },
+    {
+      "href": "kruti-dev-mangal-unicode-hindi.html",
+      "title": "Kruti Dev, Mangal and Unicode"
+    },
+    {
+      "href": "gurmukhi-proofreading-checklist.html",
+      "title": "Gurmukhi Proofreading Checklist"
+    }
+  ],
+  "toc": [
+    {
+      "id": "why-the-text-looks-like-english",
+      "title": "Why the text looks like English"
+    },
+    {
+      "id": "step-1-find-out-which-font-was-used",
+      "title": "Step 1: find out which font was used"
+    },
+    {
+      "id": "step-2-make-a-copy",
+      "title": "Step 2: make a copy"
+    },
+    {
+      "id": "step-3-choose-a-converter",
+      "title": "Step 3: choose a converter"
+    },
+    {
+      "id": "step-4-convert-a-small-piece-first",
+      "title": "Step 4: convert a small piece first"
+    },
+    {
+      "id": "step-5-convert-the-document-in-pieces",
+      "title": "Step 5: convert the document in pieces"
+    },
+    {
+      "id": "step-6-fix-what-the-converter-leaves-behind",
+      "title": "Step 6: fix what the converter leaves behind"
+    },
+    {
+      "id": "step-7-proofread-against-the-pdf",
+      "title": "Step 7: proofread against the PDF"
+    },
+    {
+      "id": "when-converting-isn-t-the-best-choice",
+      "title": "When converting isn't the best choice"
+    },
+    {
+      "id": "converting-a-whole-archive",
+      "title": "Converting a whole archive"
+    },
+    {
+      "id": "how-to-avoid-the-problem-from-now-on",
+      "title": "How to avoid the problem from now on"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Convert AnmolLipi or Asees to Unicode Punjabi: Full Guide",
+      "description": "Turn old Punjabi text such as pMjwbI into real Unicode Gurmukhi: identify the font, convert safely, fix the usual errors and keep your Word formatting.",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/convert-anmollipi-asees-to-unicode.html",
+      "inLanguage": "en",
+      "wordCount": 1384,
+      "keywords": "anmol lipi to unicode, asees to unicode, punjabi font converter, convert punjabi font to unicode, gurbani akhar to unicode, punjabi legacy fonts",
+      "image": "https://punjabispeechtotext.com/images/guides/convert-anmollipi-asees-to-unicode.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Convert AnmolLipi, Asees and Other Old Punjabi Fonts to Unicode",
+          "item": "https://punjabispeechtotext.com/convert-anmollipi-asees-to-unicode.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I convert AnmolLipi to Unicode by changing the font?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The file contains English letters that AnmolLipi draws as Gurmukhi. Changing the font only shows you those English letters. You need a converter that replaces the characters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Raavi a Unicode font?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Raavi, Nirmala UI and Noto Sans Gurmukhi are Unicode fonts. AnmolLipi, Asees, GurbaniAkhar, Satluj and similar fonts are not."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the converted text still have mistakes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually because the wrong source font was selected, or because the original typist used unusual key combinations that looked right on screen. Both need a manual check."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert a scanned page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not with a font converter, because a scan is a picture. Use OCR software that supports Gurmukhi, then proofread the text."
+          }
+        }
+      ]
+    }
+  ]
+}

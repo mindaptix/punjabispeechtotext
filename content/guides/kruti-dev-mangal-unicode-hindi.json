@@ -1,0 +1,151 @@
+{
+  "slug": "kruti-dev-mangal-unicode-hindi",
+  "title": "Kruti Dev, Mangal and Unicode: Why Old Hindi Fonts Break and What to Use Instead",
+  "description": "Hindi text turning into 'fganh' or boxes? The cause is almost always Kruti Dev or Chanakya, legacy fonts that aren't real Hindi text. How they differ from Unicode fonts like Mangal, how to convert, and what to use now.",
+  "canonical": "https://punjabispeechtotext.com/kruti-dev-mangal-unicode-hindi.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/icon-512.png",
+  "twitterCard": "summary",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-15",
+  "modified": "2026-12-15",
+  "tag": "Hindi fonts",
+  "h1": "Kruti Dev, Mangal and Unicode: Why Old Hindi Fonts Break and What to Use Instead",
+  "byline": "Published December 15, 2026 · 4 min read",
+  "tool": {
+    "href": "hindi-typing.html",
+    "label": "Open Hindi voice typing",
+    "heading": "Get Unicode Hindi from the start",
+    "text": "The Hindi voice tool writes standard Unicode Devanagari that works everywhere. Download as DOC or PDF in Mangal-compatible fonts."
+  },
+  "related": [
+    {
+      "href": "hindi-voice-typing-mistakes.html",
+      "title": "Hindi Voice Typing Mistakes: 12 Devanagari Errors to Fix"
+    },
+    {
+      "href": "gurmukhi-shahmukhi-unicode-fonts.html",
+      "title": "The same problem in Punjabi: AnmolLipi, Raavi and Unicode"
+    },
+    {
+      "href": "hindi-typing.html",
+      "title": "Hindi Voice Typing Online: Free Hindi Speech to Text"
+    }
+  ],
+  "toc": [
+    {
+      "id": "the-short-explanation",
+      "title": "The short explanation"
+    },
+    {
+      "id": "legacy-and-unicode-fonts-at-a-glance",
+      "title": "Legacy and Unicode fonts at a glance"
+    },
+    {
+      "id": "why-kruti-dev-is-still-everywhere",
+      "title": "Why Kruti Dev is still everywhere"
+    },
+    {
+      "id": "how-to-convert-a-kruti-dev-file-to-unicode",
+      "title": "How to convert a Kruti Dev file to Unicode"
+    },
+    {
+      "id": "going-the-other-way-unicode-to-kruti-dev",
+      "title": "Going the other way: Unicode to Kruti Dev"
+    },
+    {
+      "id": "which-font-should-you-use-today",
+      "title": "Which font should you use today?"
+    },
+    {
+      "id": "skip-the-problem-with-voice-typing",
+      "title": "Skip the problem with voice typing"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Kruti Dev, Mangal and Unicode: Why Old Hindi Fonts Break and What to Use Instead",
+      "description": "Hindi text turning into 'fganh' or boxes? The cause is almost always Kruti Dev or Chanakya, legacy fonts that aren't real Hindi text. How they differ from Unicode fonts like Mangal, how to convert, and what to use now.",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/kruti-dev-mangal-unicode-hindi.html",
+      "inLanguage": "en",
+      "wordCount": 842,
+      "keywords": "kruti dev to unicode, hindi typing, mangal font, hindi font problem",
+      "image": "https://punjabispeechtotext.com/images/icon-512.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Kruti Dev, Mangal and Unicode: Why Old Hindi Fonts Break and What to Use Instead",
+          "item": "https://punjabispeechtotext.com/kruti-dev-mangal-unicode-hindi.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Kruti Dev a Unicode font?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Kruti Dev and Chanakya are legacy fonts. They draw Devanagari shapes on top of English letter codes, so the underlying text is English characters, not Hindi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Mangal a Unicode font?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Mangal is Microsoft's Unicode Devanagari font, included with Windows. Text typed in Mangal is real Hindi text and works in any Unicode font."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will voice typing work for a Kruti Dev typing test?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Typing tests measure keyboard speed on a specified layout, so you must practise on that layout. Voice typing is for everyday writing, not for skill tests."
+          }
+        }
+      ]
+    }
+  ]
+}

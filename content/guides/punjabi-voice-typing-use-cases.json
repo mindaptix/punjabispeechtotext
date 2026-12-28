@@ -1,0 +1,120 @@
+{
+  "slug": "punjabi-voice-typing-use-cases",
+  "title": "Punjabi Voice Typing in Real Life: 6 Workflows With Sample Text",
+  "description": "Family messages, school essays, applications, video captions, recording elders' stories and classroom material, each with a method and sample Punjabi text.",
+  "canonical": "https://punjabispeechtotext.com/punjabi-voice-typing-use-cases.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/icon-512.png",
+  "twitterCard": "summary",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&display=swap",
+  "published": "2026-12-02",
+  "modified": "2026-12-02",
+  "tag": "Use cases",
+  "h1": "Punjabi Voice Typing in Real Life: 6 Workflows That Save Time",
+  "byline": "Published December 2, 2026 · 12 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open the voice tool",
+    "heading": "Try it with your own voice",
+    "text": "Free, in your browser, no sign-up. Speak Punjabi and get editable Gurmukhi text."
+  },
+  "related": [
+    {
+      "href": "punjabi-punctuation-voice-typing.html",
+      "title": "Punctuation in Punjabi Voice Typing: ਡੰਡੀ, Commas and Paragraphs"
+    },
+    {
+      "href": "gurmukhi-proofreading-checklist.html",
+      "title": "Gurmukhi Proofreading Checklist: The 10 Errors Voice Typing Makes Most"
+    },
+    {
+      "href": "punjabi-voice-typing-guide.html",
+      "title": "Punjabi Voice Typing: The Complete Setup Guide"
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-long-messages-to-family-and-friends",
+      "title": "Long messages to family and friends"
+    },
+    {
+      "id": "2-essays-and-school-assignments",
+      "title": "Essays and school assignments"
+    },
+    {
+      "id": "3-formal-applications-and-letters",
+      "title": "Formal applications and letters (ਅਰਜ਼ੀ)"
+    },
+    {
+      "id": "4-video-scripts-and-captions",
+      "title": "Video scripts and captions"
+    },
+    {
+      "id": "5-recording-elders-stories-respeaking",
+      "title": "Recording elders' stories (respeaking)"
+    },
+    {
+      "id": "6-teachers-worksheets-notices-and-question-papers",
+      "title": "Teachers: worksheets, notices and question papers"
+    },
+    {
+      "id": "when-not-to-use-voice-typing",
+      "title": "When not to use voice typing"
+    },
+    {
+      "id": "the-common-thread",
+      "title": "The common thread"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Punjabi Voice Typing in Real Life: 6 Workflows With Sample Text",
+      "description": "Family messages, school essays, applications, video captions, recording elders' stories and classroom material, each with a method and sample Punjabi text.",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/punjabi-voice-typing-use-cases.html",
+      "inLanguage": "en",
+      "wordCount": 1308,
+      "image": "https://punjabispeechtotext.com/images/icon-512.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Punjabi Voice Typing in Real Life: 6 Workflows That Save Time",
+          "item": "https://punjabispeechtotext.com/punjabi-voice-typing-use-cases.html"
+        }
+      ]
+    }
+  ]
+}

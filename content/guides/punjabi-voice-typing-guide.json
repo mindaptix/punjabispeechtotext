@@ -1,0 +1,124 @@
+{
+  "slug": "punjabi-voice-typing-guide",
+  "title": "Punjabi Voice Typing: Complete Setup Guide for Phone and Computer",
+  "description": "Which browser to use, how to get your first clean Gurmukhi paragraph, what happens to your audio, and the phone-keyboard alternative when the browser route doesn't work.",
+  "canonical": "https://punjabispeechtotext.com/punjabi-voice-typing-guide.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/icon-512.png",
+  "twitterCard": "summary",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&display=swap",
+  "published": "2026-08-05",
+  "modified": "2026-12-02",
+  "tag": "Start here",
+  "h1": "Punjabi Voice Typing: The Complete Setup Guide",
+  "byline": "Updated December 2, 2026 · 11 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open the voice tool",
+    "heading": "Try it with your own voice",
+    "text": "Free, in your browser, no sign-up. Speak Punjabi and get editable Gurmukhi text."
+  },
+  "related": [
+    {
+      "href": "punjabi-voice-typing-troubleshooting.html",
+      "title": "Punjabi Voice Typing Not Working? Fixes That Actually Help"
+    },
+    {
+      "href": "punjabi-accents-speech-recognition.html",
+      "title": "Majhi, Doabi, Malwai or Puadhi: How Your Accent Affects Punjabi Voice Typing"
+    },
+    {
+      "href": "gurmukhi-proofreading-checklist.html",
+      "title": "Gurmukhi Proofreading Checklist: The 10 Errors Voice Typing Makes Most"
+    }
+  ],
+  "toc": [
+    {
+      "id": "what-you-need-before-you-start",
+      "title": "What you need before you start"
+    },
+    {
+      "id": "which-browsers-work-and-which-don-t",
+      "title": "Which browsers work (and which don't)"
+    },
+    {
+      "id": "your-first-transcript-step-by-step",
+      "title": "Your first transcript, step by step"
+    },
+    {
+      "id": "how-long-can-i-keep-talking",
+      "title": "How long can I keep talking?"
+    },
+    {
+      "id": "what-the-tool-does-and-doesn-t-do",
+      "title": "What the tool does and doesn't do"
+    },
+    {
+      "id": "where-does-my-voice-go",
+      "title": "Where does my voice go?"
+    },
+    {
+      "id": "on-a-phone-the-keyboard-route-might-suit-you-better",
+      "title": "On a phone? The keyboard route might suit you better"
+    },
+    {
+      "id": "five-habits-that-make-the-biggest-difference",
+      "title": "Five habits that make the biggest difference"
+    },
+    {
+      "id": "quick-answers",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Punjabi Voice Typing: Complete Setup Guide for Phone and Computer",
+      "description": "Which browser to use, how to get your first clean Gurmukhi paragraph, what happens to your audio, and the phone-keyboard alternative when the browser route doesn't work.",
+      "datePublished": "2026-08-05",
+      "dateModified": "2026-12-02",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/punjabi-voice-typing-guide.html",
+      "inLanguage": "en",
+      "wordCount": 1446,
+      "image": "https://punjabispeechtotext.com/images/icon-512.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Punjabi Voice Typing: The Complete Setup Guide",
+          "item": "https://punjabispeechtotext.com/punjabi-voice-typing-guide.html"
+        }
+      ]
+    }
+  ]
+}

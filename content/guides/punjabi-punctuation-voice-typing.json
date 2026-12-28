@@ -1,0 +1,124 @@
+{
+  "slug": "punjabi-punctuation-voice-typing",
+  "title": "Punjabi Punctuation for Voice Typing: ਡੰਡੀ, Commas and Paragraphs",
+  "description": "Voice typing gives you one long line of words. Here's how to turn it into readable Punjabi quickly, and the punctuation mistakes that make text look careless.",
+  "canonical": "https://punjabispeechtotext.com/punjabi-punctuation-voice-typing.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/icon-512.png",
+  "twitterCard": "summary",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&display=swap",
+  "published": "2026-08-05",
+  "modified": "2026-12-02",
+  "tag": "Writing",
+  "h1": "Punctuation in Punjabi Voice Typing: ਡੰਡੀ, Commas and Paragraphs",
+  "byline": "Updated December 2, 2026 · 8 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open the voice tool",
+    "heading": "Try it with your own voice",
+    "text": "Free, in your browser, no sign-up. Speak Punjabi and get editable Gurmukhi text."
+  },
+  "related": [
+    {
+      "href": "gurmukhi-proofreading-checklist.html",
+      "title": "Gurmukhi Proofreading Checklist: The 10 Errors Voice Typing Makes Most"
+    },
+    {
+      "href": "punjabi-voice-typing-use-cases.html",
+      "title": "Punjabi Voice Typing in Real Life: 6 Workflows That Save Time"
+    },
+    {
+      "href": "gurmukhi-shahmukhi-unicode-fonts.html",
+      "title": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts: What Punjabi Typists Need to Know"
+    }
+  ],
+  "toc": [
+    {
+      "id": "can-i-just-say",
+      "title": "Can I just say \"ਡੰਡੀ\"?"
+    },
+    {
+      "id": "the-marks-punjabi-actually-uses",
+      "title": "The marks Punjabi actually uses"
+    },
+    {
+      "id": "the-mistake-almost-everyone-makes",
+      "title": "The ਡੰਡੀ mistake almost everyone makes"
+    },
+    {
+      "id": "a-fast-way-to-punctuate-dictated-text",
+      "title": "A fast way to punctuate dictated text"
+    },
+    {
+      "id": "where-commas-go",
+      "title": "Where commas go"
+    },
+    {
+      "id": "quotes-and",
+      "title": "Quotes and ’ਤੇ"
+    },
+    {
+      "id": "before-and-after",
+      "title": "Before and after"
+    },
+    {
+      "id": "breaking-text-into-paragraphs",
+      "title": "Breaking text into paragraphs"
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Punjabi Punctuation for Voice Typing: ਡੰਡੀ, Commas and Paragraphs",
+      "description": "Voice typing gives you one long line of words. Here's how to turn it into readable Punjabi quickly, and the punctuation mistakes that make text look careless.",
+      "datePublished": "2026-08-05",
+      "dateModified": "2026-12-02",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/punjabi-punctuation-voice-typing.html",
+      "inLanguage": "en",
+      "wordCount": 962,
+      "image": "https://punjabispeechtotext.com/images/icon-512.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Punctuation in Punjabi Voice Typing: ਡੰਡੀ, Commas and Paragraphs",
+          "item": "https://punjabispeechtotext.com/punjabi-punctuation-voice-typing.html"
+        }
+      ]
+    }
+  ]
+}

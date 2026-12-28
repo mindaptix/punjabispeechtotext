@@ -1,0 +1,175 @@
+{
+  "slug": "shahmukhi-typing-guide",
+  "title": "Shahmukhi Typing Guide: Write Punjabi in Arabic Script",
+  "description": "Type Punjabi in Shahmukhi on phone and computer: which keyboard to use, the letters that differ from Urdu, a Gurmukhi comparison chart, and font advice.",
+  "canonical": "https://punjabispeechtotext.com/shahmukhi-typing-guide.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/guides/shahmukhi-typing-guide.png",
+  "twitterCard": "summary_large_image",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "tag": "Shahmukhi",
+  "h1": "How to Type Shahmukhi: Writing Punjabi in the Arabic-Based Script",
+  "byline": "Published December 23, 2026 · 7 min read",
+  "tool": {
+    "href": "urdu-typing.html",
+    "label": "Open Urdu voice typing",
+    "heading": "Working in Arabic script?",
+    "text": "Our Urdu tool has a right-to-left editor. It is made for Urdu speech, so expect to correct Punjabi words."
+  },
+  "related": [
+    {
+      "href": "gurmukhi-shahmukhi-unicode-fonts.html",
+      "title": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts"
+    },
+    {
+      "href": "roman-urdu-to-urdu.html",
+      "title": "Roman Urdu to Urdu Script"
+    },
+    {
+      "href": "gurmukhi-alphabet-guide.html",
+      "title": "The Gurmukhi Alphabet: All 35 Letters"
+    }
+  ],
+  "toc": [
+    {
+      "id": "what-you-need-to-know-about-the-script",
+      "title": "What you need to know about the script"
+    },
+    {
+      "id": "letters-that-go-beyond-urdu",
+      "title": "Letters that go beyond Urdu"
+    },
+    {
+      "id": "which-keyboard-should-you-use",
+      "title": "Which keyboard should you use?"
+    },
+    {
+      "id": "gurmukhi-to-shahmukhi-consonants",
+      "title": "Gurmukhi to Shahmukhi: consonants"
+    },
+    {
+      "id": "vowels",
+      "title": "Vowels"
+    },
+    {
+      "id": "the-same-sentences-in-both-scripts",
+      "title": "The same sentences in both scripts"
+    },
+    {
+      "id": "fonts",
+      "title": "Fonts"
+    },
+    {
+      "id": "right-to-left-in-word-and-google-docs",
+      "title": "Right-to-left in Word and Google Docs"
+    },
+    {
+      "id": "converting-between-gurmukhi-and-shahmukhi",
+      "title": "Converting between Gurmukhi and Shahmukhi"
+    },
+    {
+      "id": "can-you-dictate-shahmukhi",
+      "title": "Can you dictate Shahmukhi?"
+    },
+    {
+      "id": "where-to-begin",
+      "title": "Where to begin"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Shahmukhi Typing Guide: Write Punjabi in Arabic Script",
+      "description": "Type Punjabi in Shahmukhi on phone and computer: which keyboard to use, the letters that differ from Urdu, a Gurmukhi comparison chart, and font advice.",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/shahmukhi-typing-guide.html",
+      "inLanguage": "en",
+      "wordCount": 1372,
+      "keywords": "shahmukhi typing, shahmukhi keyboard, punjabi shahmukhi, gurmukhi to shahmukhi, punjabi in urdu script, write punjabi in shahmukhi",
+      "image": "https://punjabispeechtotext.com/images/guides/shahmukhi-typing-guide.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Type Shahmukhi: Writing Punjabi in the Arabic-Based Script",
+          "item": "https://punjabispeechtotext.com/shahmukhi-typing-guide.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I type Shahmukhi with an Urdu keyboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. An Urdu keyboard covers almost everything you need. The two letters it usually lacks are the ones for the retroflex n and the retroflex l, and many writers use the ordinary noon and laam in their place."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Shahmukhi the same as Urdu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Shahmukhi is a script for writing Punjabi. It uses the Urdu alphabet with small additions, but the language is Punjabi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there voice typing for Shahmukhi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Punjabi speech setting used on this site returns Gurmukhi text. For Arabic script you can use Urdu recognition and correct it, but it is trained for Urdu words."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Google Translate support Shahmukhi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Google added Punjabi (Shahmukhi) in its 2024 expansion of 110 languages. Treat the output as a draft and have a fluent reader check it."
+          }
+        }
+      ]
+    }
+  ]
+}

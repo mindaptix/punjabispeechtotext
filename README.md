@@ -1,26 +1,34 @@
 # Punjabi Speech to Text
 
-A responsive, SEO-friendly Punjabi voice typing website. It uses the browser's Web Speech API with the `pa-IN` language locale and requires no build step.
+A responsive, SEO-friendly Punjabi voice typing website built with Next.js (Pages Router). It uses the browser's Web Speech API with the `pa-IN` language locale.
 
 ## Run locally
 
-Serve the folder over HTTP (microphone access works on `localhost` or HTTPS):
-
 ```bash
-npx serve .
+npm install
+npm run dev        # http://localhost:3000 (microphone access works on localhost or HTTPS)
+npm run build && npm start
 ```
 
-Open the local URL in the latest Chrome or Edge.
+Use the latest Chrome or Edge for voice typing.
 
-## Before production
+## Structure
 
-If the production domain is not `https://punjabispeechtotext.com`, replace that URL in:
+- `pages/<page>.html.tsx`: one file per page. The `.html` is deliberate: it keeps every public URL exactly as Google has indexed it. `/about` (without `.html`) is a 404, as before.
+- `pages/[slug].tsx`: renders every guide in `content/guides/`.
+- `components/Seo.tsx`: title, meta, canonical, Open Graph and JSON-LD tags for all pages.
+- `components/Converter.tsx`, `lib/converters.tsx`: the voice typing tool and its Punjabi, Hindi and Urdu settings.
+- `lib/integrations.ts`: Google Analytics and AdSense.
+- `next.config.ts`: 301 redirects for www, `/index.html` and retired pages.
+- `public/`: `robots.txt`, `sitemap.xml`, `ads.txt`, images and the Search Console file.
 
-- `index.html` (canonical, Open Graph and structured data)
-- `robots.txt`
-- `sitemap.xml`
+## Deploy
 
-Deploy over HTTPS so the browser can request microphone access.
+```bash
+./deploy.sh
+```
+
+Uploads the current commit to the Mindaptix server, builds it there and restarts the pm2 app `punjabispeechtotext` on `127.0.0.1:3009`. The domain reaches it through the server's Cloudflare Tunnel.
 
 ## AdSense launch checklist
 
@@ -34,11 +42,11 @@ Deploy over HTTPS so the browser can request microphone access.
 
 ## Scheduled guides
 
-Upcoming guides live in `_scheduled/` (one HTML body file per post, with a JSON meta header) and `_scheduled/schedule.json` lists their publish dates (one every 3 days). Do not upload `_scheduled/` or `scripts/` to the server.
+Upcoming guides live in `content/scheduled/` (one HTML body file per post, with a JSON meta header) and `content/scheduled/schedule.json` lists their publish dates.
 
 ```bash
 python3 scripts/publish.py --status   # what's published / pending
 python3 scripts/publish.py            # publish every post that is due today
 ```
 
-Publishing renders `<slug>.html` in the root, adds a card to `blogs.html` (and its ItemList schema) and adds the URL to `sitemap.xml`. Then upload `<slug>.html`, `blogs.html`, `sitemap.xml` (and `styles.css` if it changed) to `public_html` on Hostinger.
+Publishing adds the guide to `content/guides/`, `content/guide-list.json` (cards and ItemList schema on the Guides page) and `public/sitemap.xml`. Commit the result, then run `./deploy.sh`.

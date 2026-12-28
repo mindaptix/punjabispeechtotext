@@ -1,0 +1,147 @@
+{
+  "slug": "roman-urdu-to-urdu",
+  "title": "Roman Urdu to Urdu Script: Write Proper Urdu Without Learning a Keyboard",
+  "description": "Most Urdu speakers text in Roman Urdu ('kya haal hai'), but job applications, school work and printed notices need Urdu script. Here's why converters struggle and three practical ways to get real Urdu text.",
+  "canonical": "https://punjabispeechtotext.com/roman-urdu-to-urdu.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/icon-512.png",
+  "twitterCard": "summary",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-09",
+  "modified": "2026-12-09",
+  "tag": "Urdu",
+  "h1": "Roman Urdu to Urdu Script: How to Write Proper Urdu Without Learning a Keyboard",
+  "byline": "Published December 9, 2026 · 5 min read",
+  "tool": {
+    "href": "urdu-typing.html",
+    "label": "Open Urdu voice typing",
+    "heading": "Say it, get it in Urdu script",
+    "text": "Speak Urdu and get right-to-left Urdu text in a Nastaliq font. Free, in your browser."
+  },
+  "related": [
+    {
+      "href": "urdu-typing.html",
+      "title": "Urdu Voice Typing Online: Free Urdu Speech to Text"
+    },
+    {
+      "href": "gurmukhi-shahmukhi-unicode-fonts.html",
+      "title": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts"
+    },
+    {
+      "href": "punjabi-voice-typing-troubleshooting.html",
+      "title": "Voice Typing Not Working? Fixes That Actually Help"
+    }
+  ],
+  "toc": [
+    {
+      "id": "why-roman-urdu-is-hard-to-convert",
+      "title": "Why Roman Urdu is hard to convert"
+    },
+    {
+      "id": "what-converters-typically-get-wrong",
+      "title": "What converters typically get wrong"
+    },
+    {
+      "id": "three-ways-to-get-real-urdu-script",
+      "title": "Three ways to get real Urdu script"
+    },
+    {
+      "id": "which-should-you-use",
+      "title": "Which should you use?"
+    },
+    {
+      "id": "before-and-after",
+      "title": "Before and after"
+    },
+    {
+      "id": "finishing-touches",
+      "title": "Finishing touches"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Roman Urdu to Urdu Script: Write Proper Urdu Without Learning a Keyboard",
+      "description": "Most Urdu speakers text in Roman Urdu ('kya haal hai'), but job applications, school work and printed notices need Urdu script. Here's why converters struggle and three practical ways to get real Urdu text.",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/roman-urdu-to-urdu.html",
+      "inLanguage": "en",
+      "wordCount": 923,
+      "keywords": "roman urdu to urdu, urdu typing, urdu typing online, type urdu without urdu keyboard",
+      "image": "https://punjabispeechtotext.com/images/icon-512.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Roman Urdu to Urdu Script: How to Write Proper Urdu Without Learning a Keyboard",
+          "item": "https://punjabispeechtotext.com/roman-urdu-to-urdu.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Roman Urdu wrong?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It's a practical way to text, used by millions of people. It just isn't accepted where Urdu script is expected: formal letters, school and university work, newspapers and many official forms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a website convert Roman Urdu to Urdu perfectly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not reliably, because Roman Urdu has no fixed spelling and doesn't show which of several Urdu letters a sound uses. Converters get common words right and need checking on everything else."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Urdu voice typing work on a phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In Chrome on Android, this site's Urdu tool works directly, and Gboard's Urdu keyboard has a microphone. On iPhone, the Urdu keyboard's dictation is the simplest route where it's available."
+          }
+        }
+      ]
+    }
+  ]
+}

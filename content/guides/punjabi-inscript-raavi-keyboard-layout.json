@@ -1,0 +1,171 @@
+{
+  "slug": "punjabi-inscript-raavi-keyboard-layout",
+  "title": "Punjabi Inscript (Raavi) Keyboard Layout: Full Key Chart",
+  "description": "The full Punjabi Inscript keyboard chart used with the Raavi font: normal and Shift keys, how to type adhak, tippi and half letters, and a practice plan.",
+  "canonical": "https://punjabispeechtotext.com/punjabi-inscript-raavi-keyboard-layout.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/guides/punjabi-inscript-raavi-keyboard-layout.png",
+  "twitterCard": "summary_large_image",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "tag": "Keyboard layout",
+  "h1": "Punjabi Inscript Keyboard Layout (Raavi): Every Key, Plus a Plan to Learn It",
+  "byline": "Published December 23, 2026 · 7 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open the voice tool",
+    "heading": "Need practice text?",
+    "text": "Dictate a paragraph in Punjabi, then type it yourself from the screen using the chart above."
+  },
+  "related": [
+    {
+      "href": "punjabi-keyboard-windows.html",
+      "title": "How to Add a Punjabi Keyboard on Windows"
+    },
+    {
+      "href": "gurmukhi-vowel-signs-laga-matra.html",
+      "title": "Gurmukhi Vowel Signs (Laga Matra) Explained"
+    },
+    {
+      "href": "best-punjabi-typing-tools-compared.html",
+      "title": "Punjabi Typing Tools Compared"
+    }
+  ],
+  "toc": [
+    {
+      "id": "how-the-layout-is-organised",
+      "title": "How the layout is organised"
+    },
+    {
+      "id": "top-row",
+      "title": "Top row"
+    },
+    {
+      "id": "home-row",
+      "title": "Home row"
+    },
+    {
+      "id": "bottom-row",
+      "title": "Bottom row"
+    },
+    {
+      "id": "the-signs-people-can-t-find",
+      "title": "The signs people can't find"
+    },
+    {
+      "id": "the-order-of-keys",
+      "title": "The order of keys"
+    },
+    {
+      "id": "what-typing-tests-look-for",
+      "title": "What typing tests look for"
+    },
+    {
+      "id": "a-four-week-practice-plan",
+      "title": "A four-week practice plan"
+    },
+    {
+      "id": "inscript-remington-or-phonetic",
+      "title": "Inscript, Remington or phonetic?"
+    },
+    {
+      "id": "speed-or-accuracy-first",
+      "title": "Speed or accuracy first?"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Punjabi Inscript (Raavi) Keyboard Layout: Full Key Chart",
+      "description": "The full Punjabi Inscript keyboard chart used with the Raavi font: normal and Shift keys, how to type adhak, tippi and half letters, and a practice plan.",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/punjabi-inscript-raavi-keyboard-layout.html",
+      "inLanguage": "en",
+      "wordCount": 1390,
+      "keywords": "punjabi inscript keyboard, raavi keyboard layout, punjabi typing test, raavi font typing, gurmukhi key chart, punjabi typing practice",
+      "image": "https://punjabispeechtotext.com/images/guides/punjabi-inscript-raavi-keyboard-layout.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Punjabi Inscript Keyboard Layout (Raavi): Every Key, Plus a Plan to Learn It",
+          "item": "https://punjabispeechtotext.com/punjabi-inscript-raavi-keyboard-layout.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Raavi a keyboard or a font?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Raavi is a Unicode font made by Microsoft. The keyboard layout is called Inscript. People say 'Raavi keyboard' because typing tests ask for the two together."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I type adhak on the Raavi keyboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On the Windows Inscript layout, adhak (ੱ) is Shift and 4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I type half letters such as ਪ੍ਰ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Type the first consonant, then the halant key (D), then the second consonant. For ਪ੍ਰ that is H, D, J. Shift and 3 also gives the subscript ਰ in one step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What typing speed is needed for Punjab government jobs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the post. Published instructions for one Punjab recruitment test ask for a net speed of at least 30 words per minute with at least 92 percent accuracy. Always check the notice for your own post."
+          }
+        }
+      ]
+    }
+  ]
+}

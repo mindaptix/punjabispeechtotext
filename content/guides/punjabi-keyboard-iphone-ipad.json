@@ -1,0 +1,175 @@
+{
+  "slug": "punjabi-keyboard-iphone-ipad",
+  "title": "Punjabi Keyboard on iPhone and iPad: Setup and Typing Tips",
+  "description": "Add the Punjabi keyboard to your iPhone or iPad, choose between Gurmukhi and English-letter typing, create text shortcuts, and solve common problems.",
+  "canonical": "https://punjabispeechtotext.com/punjabi-keyboard-iphone-ipad.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/guides/punjabi-keyboard-iphone-ipad.png",
+  "twitterCard": "summary_large_image",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "tag": "iPhone & iPad",
+  "h1": "Punjabi Keyboard on iPhone and iPad: Setup, Typing Tips and Fixes",
+  "byline": "Published December 23, 2026 · 7 min read",
+  "tool": {
+    "href": "punjabi-voice-typing-guide.html",
+    "label": "Read the setup guide",
+    "heading": "Want to speak instead of type?",
+    "text": "See which browsers and devices support Punjabi voice typing, and what works best on an iPhone."
+  },
+  "related": [
+    {
+      "href": "punjabi-keyboard-mac.html",
+      "title": "Punjabi Keyboard on Mac: Setup Guide"
+    },
+    {
+      "href": "punjabi-keyboard-android-gboard.html",
+      "title": "Punjabi Keyboard on Android: Set Up Gboard"
+    },
+    {
+      "href": "gurmukhi-proofreading-checklist.html",
+      "title": "Gurmukhi Proofreading Checklist"
+    }
+  ],
+  "toc": [
+    {
+      "id": "add-the-punjabi-keyboard",
+      "title": "Add the Punjabi keyboard"
+    },
+    {
+      "id": "the-two-ways-to-type",
+      "title": "The two ways to type"
+    },
+    {
+      "id": "switching-keyboards",
+      "title": "Switching keyboards"
+    },
+    {
+      "id": "try-both-with-the-same-sentence",
+      "title": "Try both with the same sentence"
+    },
+    {
+      "id": "create-text-shortcuts",
+      "title": "Create text shortcuts"
+    },
+    {
+      "id": "dictation-in-punjabi",
+      "title": "Dictation in Punjabi"
+    },
+    {
+      "id": "reading-punjabi-on-your-iphone",
+      "title": "Reading Punjabi on your iPhone"
+    },
+    {
+      "id": "extra-tips-for-ipad",
+      "title": "Extra tips for iPad"
+    },
+    {
+      "id": "problems-and-fixes",
+      "title": "Problems and fixes"
+    },
+    {
+      "id": "do-you-need-a-third-party-keyboard-app",
+      "title": "Do you need a third-party keyboard app?"
+    },
+    {
+      "id": "before-you-send-something-important",
+      "title": "Before you send something important"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Punjabi Keyboard on iPhone and iPad: Setup and Typing Tips",
+      "description": "Add the Punjabi keyboard to your iPhone or iPad, choose between Gurmukhi and English-letter typing, create text shortcuts, and solve common problems.",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/punjabi-keyboard-iphone-ipad.html",
+      "inLanguage": "en",
+      "wordCount": 1443,
+      "keywords": "punjabi keyboard iphone, punjabi keyboard ipad, type punjabi on iphone, gurmukhi keyboard ios, punjabi transliteration keyboard",
+      "image": "https://punjabispeechtotext.com/images/guides/punjabi-keyboard-iphone-ipad.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Punjabi Keyboard on iPhone and iPad: Setup, Typing Tips and Fixes",
+          "item": "https://punjabispeechtotext.com/punjabi-keyboard-iphone-ipad.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there a built-in Punjabi keyboard on iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Go to Settings, General, Keyboard, Keyboards, Add New Keyboard, and choose Punjabi. You don't need an app from the App Store."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I type Punjabi with English letters on an iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, on recent versions of iOS. Choose the transliteration option when you add Punjabi. You type the word as it sounds and pick the Gurmukhi version."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does iPhone dictation support Punjabi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Punjabi does not appear in the Dictation section of Apple's iOS feature availability page as checked in December 2026. If you see a microphone on the Punjabi keyboard, test it with one sentence, because availability changes between versions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the Punjabi keyboard on an iPad with a hardware keyboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Add Punjabi, then switch with the globe key or Control and Space. The letters follow the layout chosen for the hardware keyboard."
+          }
+        }
+      ]
+    }
+  ]
+}

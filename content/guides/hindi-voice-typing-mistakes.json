@@ -1,0 +1,179 @@
+{
+  "slug": "hindi-voice-typing-mistakes",
+  "title": "Hindi Voice Typing Mistakes: 12 Devanagari Errors to Fix Before You Share",
+  "description": "Hindi speech to text is fast, but it leaves predictable errors: हैं vs है, missing chandrabindu, की vs कि, nukta words, broken conjuncts. A practical checklist with correct and incorrect pairs.",
+  "canonical": "https://punjabispeechtotext.com/hindi-voice-typing-mistakes.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/icon-512.png",
+  "twitterCard": "summary",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "tag": "Hindi",
+  "h1": "Hindi Voice Typing Mistakes: 12 Devanagari Errors to Fix Before You Share",
+  "byline": "Published December 7, 2026 · 5 min read",
+  "tool": {
+    "href": "hindi-typing.html",
+    "label": "Open Hindi voice typing",
+    "heading": "Try it on your own Hindi",
+    "text": "Speak Hindi, get editable Devanagari text, then use this checklist. Free, no sign-up."
+  },
+  "related": [
+    {
+      "href": "hindi-typing.html",
+      "title": "Hindi Voice Typing Online: Free Hindi Speech to Text"
+    },
+    {
+      "href": "gurmukhi-proofreading-checklist.html",
+      "title": "Gurmukhi Proofreading Checklist (the Punjabi version of this guide)"
+    },
+    {
+      "href": "punjabi-voice-typing-troubleshooting.html",
+      "title": "Voice Typing Not Working? Fixes That Actually Help"
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-or-or",
+      "title": "1. हैं or है, में or मैं"
+    },
+    {
+      "id": "2-or",
+      "title": "2. की or कि"
+    },
+    {
+      "id": "3-chandrabindu-and-anusvara",
+      "title": "3. Chandrabindu (ँ) and anusvara (ं)"
+    },
+    {
+      "id": "4-missing-and-question-marks",
+      "title": "4. Missing पूर्ण विराम and question marks"
+    },
+    {
+      "id": "5-nukta-words",
+      "title": "5. Nukta words (ज़ फ़ क़ ख़ ग़)"
+    },
+    {
+      "id": "6-short-and-long-vowels",
+      "title": "6. Short and long vowels (ि/ी, ु/ू)"
+    },
+    {
+      "id": "7-gender-agreement-in-verbs",
+      "title": "7. Gender agreement in verbs"
+    },
+    {
+      "id": "8-broken-conjuncts-and-halant",
+      "title": "8. Broken conjuncts and halant"
+    },
+    {
+      "id": "9-words-joined-or-split",
+      "title": "9. Words joined or split"
+    },
+    {
+      "id": "10-numbers-dates-and-money",
+      "title": "10. Numbers, dates and money"
+    },
+    {
+      "id": "11-english-words",
+      "title": "11. English words"
+    },
+    {
+      "id": "12-names",
+      "title": "12. Names"
+    },
+    {
+      "id": "before-and-after",
+      "title": "Before and after"
+    },
+    {
+      "id": "a-two-minute-routine",
+      "title": "A two-minute routine"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Hindi Voice Typing Mistakes: 12 Devanagari Errors to Fix Before You Share",
+      "description": "Hindi speech to text is fast, but it leaves predictable errors: हैं vs है, missing chandrabindu, की vs कि, nukta words, broken conjuncts. A practical checklist with correct and incorrect pairs.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/hindi-voice-typing-mistakes.html",
+      "inLanguage": "en",
+      "wordCount": 1035,
+      "keywords": "hindi voice typing, hindi typing online, hindi speech to text, hindi spelling mistakes",
+      "image": "https://punjabispeechtotext.com/images/icon-512.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hindi Voice Typing Mistakes: 12 Devanagari Errors to Fix Before You Share",
+          "item": "https://punjabispeechtotext.com/hindi-voice-typing-mistakes.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Hindi voice typing add punctuation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not in browser-based tools like this one. You get words without the पूर्ण विराम (।), commas or question marks, so add them in one pass after dictating."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does it write मै instead of मैं?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In fast speech the nasal sound is short, and the recognizer sometimes drops the bindu. It's one of the most common fixes. Speaking a little more slowly on words like मैं, हैं and में helps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I write ज़रूर or जरूर?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both are accepted in modern Hindi. Formal publications often omit the nukta; Urdu-influenced and careful writing keeps it. Choose one style and use it consistently."
+          }
+        }
+      ]
+    }
+  ]
+}

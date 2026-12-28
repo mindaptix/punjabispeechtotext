@@ -1,0 +1,171 @@
+{
+  "slug": "punjabi-keyboard-windows",
+  "title": "Punjabi Keyboard for Windows 11 and 10: Setup and Shortcuts",
+  "description": "Add Punjabi typing to Windows step by step: the Gurmukhi Inscript and Punjabi Phonetic keyboards, shortcuts, the on-screen keyboard and common problems.",
+  "canonical": "https://punjabispeechtotext.com/punjabi-keyboard-windows.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/guides/punjabi-keyboard-windows.png",
+  "twitterCard": "summary_large_image",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "tag": "Windows",
+  "h1": "How to Add a Punjabi Keyboard on Windows 11 and Windows 10",
+  "byline": "Published December 23, 2026 · 7 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open the voice tool",
+    "heading": "Need a paragraph in Punjabi now?",
+    "text": "Speak it in Chrome or Edge on the same PC, then use your new keyboard for corrections."
+  },
+  "related": [
+    {
+      "href": "punjabi-inscript-raavi-keyboard-layout.html",
+      "title": "Punjabi Inscript (Raavi) Keyboard Layout: Every Key"
+    },
+    {
+      "href": "punjabi-keyboard-mac.html",
+      "title": "Punjabi Keyboard on Mac: Setup Guide"
+    },
+    {
+      "href": "punjabi-voice-typing-google-docs-word.html",
+      "title": "Punjabi Voice Typing in Google Docs and Word"
+    }
+  ],
+  "toc": [
+    {
+      "id": "choose-your-keyboard-first",
+      "title": "Choose your keyboard first"
+    },
+    {
+      "id": "step-1-add-punjabi-to-windows-11",
+      "title": "Step 1: add Punjabi to Windows 11"
+    },
+    {
+      "id": "step-2-add-the-phonetic-keyboard",
+      "title": "Step 2: add the Phonetic keyboard"
+    },
+    {
+      "id": "step-3-switch-between-english-and-punjabi",
+      "title": "Step 3: switch between English and Punjabi"
+    },
+    {
+      "id": "getting-better-results-from-punjabi-phonetic",
+      "title": "Getting better results from Punjabi Phonetic"
+    },
+    {
+      "id": "learning-inscript-with-the-on-screen-keyboard",
+      "title": "Learning Inscript with the on-screen keyboard"
+    },
+    {
+      "id": "fonts-what-you-ll-see-on-screen",
+      "title": "Fonts: what you'll see on screen"
+    },
+    {
+      "id": "problems-and-fixes",
+      "title": "Problems and fixes"
+    },
+    {
+      "id": "what-about-dictating-punjabi-on-windows",
+      "title": "What about dictating Punjabi on Windows?"
+    },
+    {
+      "id": "a-quick-recap",
+      "title": "A quick recap"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Punjabi Keyboard for Windows 11 and 10: Setup and Shortcuts",
+      "description": "Add Punjabi typing to Windows step by step: the Gurmukhi Inscript and Punjabi Phonetic keyboards, shortcuts, the on-screen keyboard and common problems.",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/punjabi-keyboard-windows.html",
+      "inLanguage": "en",
+      "wordCount": 1383,
+      "keywords": "punjabi keyboard for windows, punjabi typing windows 11, punjabi phonetic keyboard, gurmukhi keyboard windows 10, raavi keyboard",
+      "image": "https://punjabispeechtotext.com/images/guides/punjabi-keyboard-windows.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Add a Punjabi Keyboard on Windows 11 and Windows 10",
+          "item": "https://punjabispeechtotext.com/punjabi-keyboard-windows.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need to download anything to type Punjabi on Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No separate software is needed. Both the Inscript and Phonetic keyboards come from Windows itself. Windows may download the Punjabi language files when you add the language, so be online for the setup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will adding Punjabi change my Windows menus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Adding a language for typing doesn't change your display language. Your menus stay as they are unless you choose to change them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Windows voice typing (Win + H) support Punjabi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Punjabi is not on Microsoft's list of supported languages for Windows voice typing as checked in December 2026. Use a browser-based tool in Chrome or Edge for Punjabi dictation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is the danda (।) on the Punjabi keyboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On the Inscript layout, press Shift and the full stop key."
+          }
+        }
+      ]
+    }
+  ]
+}

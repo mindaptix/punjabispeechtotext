@@ -1,0 +1,348 @@
+{
+  "cards": [
+    {
+      "slug": "punjabi-voice-typing-guide",
+      "tag": "Start here",
+      "title": "Punjabi Voice Typing: The Complete Setup Guide",
+      "text": "Browser support, your first transcript step by step, where your audio goes, and how to use Gboard or iPhone dictation for Punjabi instead.",
+      "meta": "11 min read · Kartik Setia",
+      "featured": true
+    },
+    {
+      "slug": "hindi-or-urdu-voice-typing",
+      "tag": "Hindi & Urdu",
+      "title": "Hindi or Urdu Voice Typing? Same Spoken Language, Two Scripts, and How to Choose",
+      "text": "Why everyday Hindi and Urdu speech overlaps, where vocabulary splits, what each recognizer does with the other's words, and how to choose by reader, not by accent.",
+      "meta": "4 min read · Kartik Setia"
+    },
+    {
+      "slug": "hinglish-voice-typing",
+      "tag": "Hindi & Urdu",
+      "title": "Hinglish Voice Typing: How to Dictate Sentences That Mix Hindi or Urdu with English",
+      "text": "What happens to English words in Hindi and Urdu dictation, which mixed words come out reliably, and three strategies for getting either clean Devanagari or mixed-script text.",
+      "meta": "4 min read · Kartik Setia"
+    },
+    {
+      "slug": "best-punjabi-typing-tools-compared",
+      "tag": "Comparison",
+      "title": "Punjabi Typing Tools Compared: Which One Fits the Way You Write?",
+      "text": "Seven ways to type Punjabi compared on learning time, control, offline use and privacy, with a recommendation for each kind of writer.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "gurmukhi-alphabet-guide",
+      "tag": "Gurmukhi script",
+      "title": "The Gurmukhi Alphabet: All 35 Letters, Their Names and How They Sound",
+      "text": "The painti row by row, with letter names, sound guides, the six dotted letters, look-alike pairs to watch for, and a two-week plan for learning to read them.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "gurmukhi-vowel-signs-laga-matra",
+      "tag": "Gurmukhi script",
+      "title": "Gurmukhi Vowel Signs Explained: The Ten Laga Matra, Tippi, Bindi and Adhak",
+      "text": "All ten vowel signs with example words, which carrier letter each one uses, a simple rule for tippi vs bindi, and word pairs where one sign changes the meaning.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "punjabi-inscript-raavi-keyboard-layout",
+      "tag": "Keyboard layout",
+      "title": "Punjabi Inscript Keyboard Layout (Raavi): Every Key, Plus a Plan to Learn It",
+      "text": "Complete normal and Shift key tables, why the layout is arranged that way, signs people can't find, typing-test rules and a four-week practice plan.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "punjabi-keyboard-windows",
+      "tag": "Windows",
+      "title": "How to Add a Punjabi Keyboard on Windows 11 and Windows 10",
+      "text": "Step-by-step setup for both built-in Punjabi keyboards, which one to choose, how to switch with one shortcut, and fixes when Phonetic isn't ready.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "punjabi-keyboard-mac",
+      "tag": "Mac",
+      "title": "How to Type Punjabi on a Mac: Adding and Using a Gurmukhi Keyboard",
+      "text": "Adding the Gurmukhi input source, three ways to switch, finding letters with Keyboard Viewer, typing in Pages and Word, and what to do when text breaks.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "punjabi-keyboard-android-gboard",
+      "tag": "Android",
+      "title": "Punjabi Keyboard on Android: How to Set Up and Use Gboard for Gurmukhi",
+      "text": "Adding Punjabi to Gboard, native letters vs English spelling, finding hidden signs like adhak, saving shortcuts, and what to do on Samsung phones.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "punjabi-keyboard-iphone-ipad",
+      "tag": "iPhone & iPad",
+      "title": "Punjabi Keyboard on iPhone and iPad: Setup, Typing Tips and Fixes",
+      "text": "Apple's built-in Punjabi keyboards, when to use the English-letter one, text shortcuts that save time, iPad tips and the state of Punjabi dictation.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "learn-punjabi-beginner-plan",
+      "tag": "Learn Punjabi",
+      "title": "How to Learn Punjabi: A Realistic 12-Week Plan for Beginners and Heritage Speakers",
+      "text": "What to learn each week, the grammar that matters first, a 25-minute daily routine, and different routes for heritage speakers and new learners.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "punjabi-numbers-1-to-100",
+      "tag": "Learn Punjabi",
+      "title": "Punjabi Numbers 1 to 100: Gurmukhi Words, Digits and How to Use Them",
+      "text": "A full 1 to 100 table in Gurmukhi, the patterns that make it easier to remember, lakh and crore, fractions like ਡੇਢ, and phrases for time and prices.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "punjabi-phrases-for-beginners",
+      "tag": "Learn Punjabi",
+      "title": "60 Everyday Punjabi Phrases in Gurmukhi, with Pronunciation and Meaning",
+      "text": "Sixty phrases you will really use, grouped by situation, with pronunciation, male and female forms, and notes on when ਜੀ and ਤੁਸੀਂ matter.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "punjabi-voice-typing-google-docs-word",
+      "tag": "Docs & Word",
+      "title": "Punjabi Voice Typing in Google Docs and Microsoft Word: What Works and What Doesn't",
+      "text": "What the official language lists say about Punjabi, a simple workflow for dictating into Docs or Word, plus font, spelling and danda settings.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "shahmukhi-typing-guide",
+      "tag": "Shahmukhi",
+      "title": "How to Type Shahmukhi: Writing Punjabi in the Arabic-Based Script",
+      "text": "Keyboards that work for Shahmukhi, the extra letters ݨ and ࣇ, a Gurmukhi to Shahmukhi chart, Nastaliq fonts, and why automatic conversion needs checking.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "convert-anmollipi-asees-to-unicode",
+      "tag": "Fonts",
+      "title": "How to Convert AnmolLipi, Asees and Other Old Punjabi Fonts to Unicode",
+      "text": "How to identify the old font, a safe six-step conversion routine, the errors converters leave behind, and how to handle PDFs, tables and whole archives.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "punjabi-text-canva-photoshop",
+      "tag": "Design",
+      "title": "How to Use Punjabi Text in Canva, Photoshop and Illustrator Without Broken Letters",
+      "text": "Fixing boxes and misplaced signs in Canva and Adobe apps, choosing Gurmukhi fonts for posters, and a checklist before you print or post.",
+      "meta": "7 min read · Kartik Setia"
+    },
+    {
+      "slug": "hindi-typing-keyboard-methods",
+      "tag": "Hindi",
+      "title": "Hindi Typing Without a Hindi Keyboard: Inscript, Remington, Phonetic and Voice Compared",
+      "text": "Inscript, Remington, phonetic layouts, Gboard transliteration and voice typing compared on learning time, speed and accuracy, with setup steps.",
+      "meta": "4 min read · Kartik Setia"
+    },
+    {
+      "slug": "urdu-voice-typing-proofreading",
+      "tag": "Urdu",
+      "title": "Urdu Voice Typing Checklist: 10 Errors to Fix in Dictated Urdu Text",
+      "text": "The ten corrections dictated Urdu needs most: do-chashmi he, bari ye, noon ghunna, izafat, joined words, numbers and right-to-left punctuation.",
+      "meta": "4 min read · Kartik Setia"
+    },
+    {
+      "slug": "kruti-dev-mangal-unicode-hindi",
+      "tag": "Hindi fonts",
+      "title": "Kruti Dev, Mangal and Unicode: Why Old Hindi Fonts Break and What to Use Instead",
+      "text": "Why Kruti Dev text turns into gibberish in WhatsApp and email, Unicode vs legacy explained simply, how to convert old files, and where each font still belongs.",
+      "meta": "4 min read · Kartik Setia"
+    },
+    {
+      "slug": "hindi-vs-punjabi-typing",
+      "tag": "Scripts",
+      "title": "Hindi and Punjabi Typing Side by Side: What Changes Between Devanagari and Gurmukhi",
+      "text": "Letter-by-letter comparison of Devanagari and Gurmukhi, the habits Hindi writers carry into Punjabi (and back), and why you should switch voice tools, not just keyboards.",
+      "meta": "4 min read · Kartik Setia"
+    },
+    {
+      "slug": "roman-urdu-to-urdu",
+      "tag": "Urdu",
+      "title": "Roman Urdu to Urdu Script: How to Write Proper Urdu Without Learning a Keyboard",
+      "text": "Why 'kya haal hai' is hard to convert, where Roman Urdu converters go wrong, and three practical routes to correct Nastaliq text, including voice.",
+      "meta": "5 min read · Kartik Setia"
+    },
+    {
+      "slug": "hindi-voice-typing-mistakes",
+      "tag": "Hindi",
+      "title": "Hindi Voice Typing Mistakes: 12 Devanagari Errors to Fix Before You Share",
+      "text": "The twelve errors Hindi speech recognition makes most, from हैं/है and की/कि to nukta, halant and numbers, with a before-and-after paragraph.",
+      "meta": "5 min read · Kartik Setia"
+    },
+    {
+      "slug": "english-to-punjabi-typing",
+      "tag": "Typing methods",
+      "title": "English to Punjabi Typing: Why Transliteration Gets It Wrong, and When Voice Is Faster",
+      "text": "How phonetic typing turns English letters into Gurmukhi, the ten letter pairs it confuses, a romanization cheat sheet, and when speaking beats typing.",
+      "meta": "5 min read · Kartik Setia"
+    },
+    {
+      "slug": "punjabi-voice-typing-troubleshooting",
+      "tag": "Troubleshooting",
+      "title": "Punjabi Voice Typing Not Working? Fixes That Actually Help",
+      "text": "Microphone blocked, 'no speech detected', network errors, text stopping mid-sentence: what each problem means and how to fix it.",
+      "meta": "9 min read · Kartik Setia"
+    },
+    {
+      "slug": "gurmukhi-proofreading-checklist",
+      "tag": "Editing",
+      "title": "Gurmukhi Proofreading Checklist: The 10 Errors Voice Typing Makes Most",
+      "text": "Missing bindi and adhak, ਕਿ vs ਕੀ, ਸ vs ਸ਼, joined words and numbers, with correct/incorrect pairs and a full before-and-after paragraph.",
+      "meta": "12 min read · Kartik Setia"
+    },
+    {
+      "slug": "punjabi-accents-speech-recognition",
+      "tag": "Accuracy",
+      "title": "Majhi, Doabi, Malwai or Puadhi: How Your Accent Affects Punjabi Voice Typing",
+      "text": "Why dialect words get 'corrected' or missed, real examples from Malwa, Doaba, Majha and Puadh, and a dictation strategy that keeps your voice in the text.",
+      "meta": "10 min read · Kartik Setia"
+    },
+    {
+      "slug": "punjabi-punctuation-voice-typing",
+      "tag": "Writing",
+      "title": "Punctuation in Punjabi Voice Typing: ਡੰਡੀ, Commas and Paragraphs",
+      "text": "The ਡੰਡੀ vs the pipe character, commas, quotes and ’ਤੇ, a fast way to punctuate dictated text, and how to break it into readable paragraphs.",
+      "meta": "8 min read · Kartik Setia"
+    },
+    {
+      "slug": "punjabi-voice-typing-use-cases",
+      "tag": "Use cases",
+      "title": "Punjabi Voice Typing in Real Life: 6 Workflows That Save Time",
+      "text": "Step-by-step methods for messages, essays, formal applications (with a template), captions, oral history via 'respeaking', and teaching material.",
+      "meta": "12 min read · Kartik Setia"
+    },
+    {
+      "slug": "gurmukhi-shahmukhi-unicode-fonts",
+      "tag": "Scripts & fonts",
+      "title": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts: What Punjabi Typists Need to Know",
+      "text": "The two scripts of Punjabi, why legacy fonts like AnmolLipi break in WhatsApp, how to fix boxes and misplaced sihari, and the best typing method for phone and PC.",
+      "meta": "11 min read · Kartik Setia"
+    }
+  ],
+  "itemList": [
+    {
+      "slug": "punjabi-voice-typing-guide",
+      "name": "Punjabi Voice Typing: The Complete Setup Guide"
+    },
+    {
+      "slug": "punjabi-voice-typing-troubleshooting",
+      "name": "Punjabi Voice Typing Not Working? Fixes That Actually Help"
+    },
+    {
+      "slug": "gurmukhi-proofreading-checklist",
+      "name": "Gurmukhi Proofreading Checklist: The 10 Errors Voice Typing Makes Most"
+    },
+    {
+      "slug": "punjabi-accents-speech-recognition",
+      "name": "Majhi, Doabi, Malwai or Puadhi: How Your Accent Affects Punjabi Voice Typing"
+    },
+    {
+      "slug": "punjabi-punctuation-voice-typing",
+      "name": "Punctuation in Punjabi Voice Typing: ਡੰਡੀ, Commas and Paragraphs"
+    },
+    {
+      "slug": "punjabi-voice-typing-use-cases",
+      "name": "Punjabi Voice Typing in Real Life: 6 Workflows That Save Time"
+    },
+    {
+      "slug": "gurmukhi-shahmukhi-unicode-fonts",
+      "name": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts: What Punjabi Typists Need to Know"
+    },
+    {
+      "slug": "english-to-punjabi-typing",
+      "name": "English to Punjabi Typing: Why Transliteration Gets It Wrong, and When Voice Is Faster"
+    },
+    {
+      "slug": "hindi-voice-typing-mistakes",
+      "name": "Hindi Voice Typing Mistakes: 12 Devanagari Errors to Fix Before You Share"
+    },
+    {
+      "slug": "roman-urdu-to-urdu",
+      "name": "Roman Urdu to Urdu Script: How to Write Proper Urdu Without Learning a Keyboard"
+    },
+    {
+      "slug": "hindi-vs-punjabi-typing",
+      "name": "Hindi and Punjabi Typing Side by Side: What Changes Between Devanagari and Gurmukhi"
+    },
+    {
+      "slug": "kruti-dev-mangal-unicode-hindi",
+      "name": "Kruti Dev, Mangal and Unicode: Why Old Hindi Fonts Break and What to Use Instead"
+    },
+    {
+      "slug": "urdu-voice-typing-proofreading",
+      "name": "Urdu Voice Typing Checklist: 10 Errors to Fix in Dictated Urdu Text"
+    },
+    {
+      "slug": "hindi-typing-keyboard-methods",
+      "name": "Hindi Typing Without a Hindi Keyboard: Inscript, Remington, Phonetic and Voice Compared"
+    },
+    {
+      "slug": "punjabi-text-canva-photoshop",
+      "name": "How to Use Punjabi Text in Canva, Photoshop and Illustrator Without Broken Letters"
+    },
+    {
+      "slug": "convert-anmollipi-asees-to-unicode",
+      "name": "How to Convert AnmolLipi, Asees and Other Old Punjabi Fonts to Unicode"
+    },
+    {
+      "slug": "shahmukhi-typing-guide",
+      "name": "How to Type Shahmukhi: Writing Punjabi in the Arabic-Based Script"
+    },
+    {
+      "slug": "punjabi-voice-typing-google-docs-word",
+      "name": "Punjabi Voice Typing in Google Docs and Microsoft Word: What Works and What Doesn't"
+    },
+    {
+      "slug": "punjabi-phrases-for-beginners",
+      "name": "60 Everyday Punjabi Phrases in Gurmukhi, with Pronunciation and Meaning"
+    },
+    {
+      "slug": "punjabi-numbers-1-to-100",
+      "name": "Punjabi Numbers 1 to 100: Gurmukhi Words, Digits and How to Use Them"
+    },
+    {
+      "slug": "learn-punjabi-beginner-plan",
+      "name": "How to Learn Punjabi: A Realistic 12-Week Plan for Beginners and Heritage Speakers"
+    },
+    {
+      "slug": "punjabi-keyboard-iphone-ipad",
+      "name": "Punjabi Keyboard on iPhone and iPad: Setup, Typing Tips and Fixes"
+    },
+    {
+      "slug": "punjabi-keyboard-android-gboard",
+      "name": "Punjabi Keyboard on Android: How to Set Up and Use Gboard for Gurmukhi"
+    },
+    {
+      "slug": "punjabi-keyboard-mac",
+      "name": "How to Type Punjabi on a Mac: Adding and Using a Gurmukhi Keyboard"
+    },
+    {
+      "slug": "punjabi-keyboard-windows",
+      "name": "How to Add a Punjabi Keyboard on Windows 11 and Windows 10"
+    },
+    {
+      "slug": "punjabi-inscript-raavi-keyboard-layout",
+      "name": "Punjabi Inscript Keyboard Layout (Raavi): Every Key, Plus a Plan to Learn It"
+    },
+    {
+      "slug": "gurmukhi-vowel-signs-laga-matra",
+      "name": "Gurmukhi Vowel Signs Explained: The Ten Laga Matra, Tippi, Bindi and Adhak"
+    },
+    {
+      "slug": "gurmukhi-alphabet-guide",
+      "name": "The Gurmukhi Alphabet: All 35 Letters, Their Names and How They Sound"
+    },
+    {
+      "slug": "best-punjabi-typing-tools-compared",
+      "name": "Punjabi Typing Tools Compared: Which One Fits the Way You Write?"
+    },
+    {
+      "slug": "hinglish-voice-typing",
+      "name": "Hinglish Voice Typing: How to Dictate Sentences That Mix Hindi or Urdu with English"
+    },
+    {
+      "slug": "hindi-or-urdu-voice-typing",
+      "name": "Hindi or Urdu Voice Typing? Same Spoken Language, Two Scripts, and How to Choose"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+<p class="lead">Punjabi voice typing works well enough today to save real time, but only if you set it up properly and know what it can't do. This guide covers both: the setup that actually matters, and the limits nobody mentions until your text comes out wrong.</p>
+
+<p>I built PunjabiSpeechToText.com because typing long Gurmukhi passages on a phone is slow, and a lot of fluent Punjabi speakers never learned a Gurmukhi keyboard layout. This is the walkthrough I'd give anyone trying it for the first time.</p>
+
+<h2 id="what-you-need-before-you-start">What you need before you start</h2>
+<ul>
+  <li><strong>A supported browser.</strong> Google Chrome on a computer or an Android phone gives the most reliable results. Microsoft Edge also offers speech recognition, though results can differ. Firefox doesn't support this browser feature at all.</li>
+  <li><strong>An internet connection.</strong> The recognition isn't done on your device. Your browser sends the audio to its speech service and gets text back, so offline use is not possible.</li>
+  <li><strong>A working microphone.</strong> The built-in mic on most phones is fine. On laptops, a cheap wired earphone mic close to your mouth often does better than the laptop's own mic, which also picks up the fan and keyboard.</li>
+  <li><strong>A quiet-ish room.</strong> A ceiling fan is fine. A TV or another conversation in the background is not; the recognizer will try to transcribe it too.</li>
+</ul>
+
+<h2 id="which-browsers-work-and-which-don-t">Which browsers work (and which don't)</h2>
+<p>The tool uses the Web Speech API, a feature built into some browsers. The website itself doesn't contain a speech engine; it asks the browser to listen in Punjabi (the language code is <code>pa-IN</code>) and shows whatever text comes back. That's why the browser you choose matters more than anything else.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Browser</th><th>Works?</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Chrome (Windows, Mac, Linux)</td><td>Yes</td><td>Best tested. Audio is processed by Google's speech service.</td></tr>
+<tr><td>Chrome on Android</td><td>Yes</td><td>Works well. Keep the screen on while dictating.</td></tr>
+<tr><td>Microsoft Edge</td><td>Usually</td><td>Has its own speech service. Try a test sentence; quality can vary.</td></tr>
+<tr><td>Safari (Mac, iPhone)</td><td>Varies</td><td>Speech support depends on the device's language settings and iOS version. If the button is disabled or nothing appears, use iPhone keyboard dictation instead (see below).</td></tr>
+<tr><td>Firefox</td><td>No</td><td>The button is disabled with a message. Open the page in Chrome.</td></tr>
+<tr><td>Brave and some privacy browsers</td><td>Often no</td><td>They may show the button but fail with a network error because they don't connect to a speech service.</td></tr>
+</tbody></table></div>
+<p>If you're inside an app like Instagram or Facebook and tapped a link, you're in that app's built-in browser. Microphone access is often blocked there. Use the menu to choose "Open in Chrome" first.</p>
+
+<h2 id="your-first-transcript-step-by-step">Your first transcript, step by step</h2>
+<ol>
+  <li><strong>Open the <a href="/#converter">voice typing tool</a></strong> in Chrome.</li>
+  <li><strong>Press "Start speaking".</strong> The browser shows a permission prompt the first time. Choose <em>Allow</em>. If you accidentally block it, the <a href="punjabi-voice-typing-troubleshooting.html">troubleshooting guide</a> shows how to reset it.</li>
+  <li><strong>Wait for the red "Listening" indicator,</strong> then speak one complete sentence. Don't start talking before the indicator turns on; the first word gets cut off.</li>
+  <li><strong>Speak at your normal speed.</strong> Slowing down to one word at a time actually makes results worse, because the recognizer uses surrounding words to decide spellings.</li>
+  <li><strong>Watch the grey text turn final.</strong> While you speak, words appear and change. That's normal: the recognizer revises its guess as it hears more. Wait a second after you finish.</li>
+  <li><strong>Press "Stop listening"</strong> and read the result. Fix mistakes directly in the box; it's a normal text editor.</li>
+  <li><strong>Copy or download.</strong> Copy pastes anywhere (WhatsApp, Word, Google Docs). DOC and PDF save a file with the font you picked.</li>
+</ol>
+<div class="callout"><p><strong>A good test sentence:</strong> <span lang="pa">ਮੇਰਾ ਨਾਮ ਹਰਪ੍ਰੀਤ ਹੈ ਅਤੇ ਮੈਂ ਲੁਧਿਆਣੇ ਤੋਂ ਹਾਂ। ਕੱਲ੍ਹ ਸਵੇਰੇ ਦਸ ਵਜੇ ਮੀਟਿੰਗ ਹੈ।</span> It contains a name, a city, a number, a nasal sound (ਮੈਂ, ਹਾਂ), an adhak (ਕੱਲ੍ਹ) and an English loanword (ਮੀਟਿੰਗ). If those come out right, your setup is good. Swap in your own name and town.</p></div>
+
+<h2 id="how-long-can-i-keep-talking">How long can I keep talking?</h2>
+<p>The browser's speech service stops on its own after a pause or after a while of continuous speech. When that happens, the button returns to "Start speaking" and your text stays in the box. Just press the button again and carry on; new text is added to the end of what's already there.</p>
+<p>In practice, dictating one paragraph at a time works best. Speak a paragraph, stop, read it, fix it, then start the next one. It sounds slower but it isn't, because correcting a long unbroken block later is far more tiring.</p>
+<div class="callout warn"><p><strong>Your text is not saved automatically.</strong> If you refresh the page or close the tab, the transcript is gone. The site deliberately doesn't store what you dictate. Copy or download anything you want to keep before leaving the page.</p></div>
+
+<h2 id="what-the-tool-does-and-doesn-t-do">What the tool does and doesn't do</h2>
+<p>Being clear about this saves frustration:</p>
+<ul>
+  <li><strong>It writes Gurmukhi only.</strong> There's no Shahmukhi output. (I explain the difference in the <a href="gurmukhi-shahmukhi-unicode-fonts.html">Gurmukhi, Shahmukhi and fonts guide</a>.)</li>
+  <li><strong>It doesn't add punctuation for you.</strong> Expect one long line of words. Adding <span lang="pa">।</span> and commas afterwards takes a minute; the <a href="punjabi-punctuation-voice-typing.html">punctuation guide</a> shows a fast way.</li>
+  <li><strong>It doesn't transcribe audio files.</strong> It listens to the microphone live. To transcribe a recording, play it and repeat it yourself in your own voice (the "respeaking" method described in the <a href="punjabi-voice-typing-use-cases.html">use cases guide</a>).</li>
+  <li><strong>It isn't perfect with accents and names.</strong> Standard Punjabi does best. Regional words, surnames and village names often need fixing. See <a href="punjabi-accents-speech-recognition.html">how accents affect recognition</a>.</li>
+  <li><strong>English words come out in Gurmukhi.</strong> Say "mobile" and you'll get <span lang="pa">ਮੋਬਾਈਲ</span>. That's expected in Punjabi mode.</li>
+</ul>
+
+<h2 id="where-does-my-voice-go">Where does my voice go?</h2>
+<p>This is the most common question, so here's the plain answer. When you press the button, your browser records audio and sends it to the speech service it uses. In Chrome that's Google's servers. The text comes back to your browser and appears in the box.</p>
+<p>PunjabiSpeechToText.com doesn't receive your audio, doesn't have a server that stores transcripts and doesn't have accounts. The text lives in your browser tab until you close it. Even so, because the audio goes to a third-party service, I'd avoid dictating passwords, bank details, medical records or anything you wouldn't say on a phone call in a public place. The full details are in the <a href="privacy.html">privacy policy</a>.</p>
+
+<h2 id="on-a-phone-the-keyboard-route-might-suit-you-better">On a phone? The keyboard route might suit you better</h2>
+<p>If you mostly want Punjabi in WhatsApp or SMS, your phone keyboard's built-in voice typing can write directly into those apps, without copy and paste. Both routes use similar speech technology, so accuracy is in the same range.</p>
+<h3>Android (Gboard)</h3>
+<ol>
+  <li>Open any app with a text box and tap it so the keyboard appears.</li>
+  <li>Tap the gear icon (or long-press the comma key) to open Gboard settings, then go to <em>Languages → Add keyboard</em>.</li>
+  <li>Search for Punjabi and choose <em>Punjabi (Gurmukhi)</em>. There's also a layout that lets you type Punjabi with English letters, which is handy for quick corrections.</li>
+  <li>Back in the text box, switch to the Punjabi keyboard with the globe key and tap the microphone icon.</li>
+</ol>
+<h3>iPhone</h3>
+<p>Add the Punjabi keyboard under <em>Settings → General → Keyboard → Keyboards → Add New Keyboard</em>. Whether the microphone key offers Punjabi dictation depends on your iOS version and region. If you see the mic on the Punjabi keyboard, it works; if you don't, Punjabi dictation isn't available on your phone yet and the website in Chrome is your best option.</p>
+<h3>When the website is the better choice</h3>
+<ul>
+  <li>You're writing something long (an article, letter or assignment) and want a big editing area.</li>
+  <li>You're on a computer.</li>
+  <li>You want a PDF or Word file in a specific Gurmukhi font.</li>
+</ul>
+
+<h2 id="five-habits-that-make-the-biggest-difference">Five habits that make the biggest difference</h2>
+<ol>
+  <li><strong>Think the sentence first, then speak it.</strong> "Umm" and restarts get transcribed as junk words.</li>
+  <li><strong>Keep the mic at the same distance,</strong> about a hand's width from your mouth. Moving closer and further changes volume and causes dropped words.</li>
+  <li><strong>Speak in the Punjabi you'd write,</strong> not the most casual version of your dialect. You can always edit dialect words back in.</li>
+  <li><strong>Spell tricky names by typing,</strong> not by repeating them louder. Repeating rarely changes the result.</li>
+  <li><strong>Proofread every time.</strong> The <a href="gurmukhi-proofreading-checklist.html">proofreading checklist</a> lists the exact mistakes to look for, with examples.</li>
+</ol>
+
+<h2 id="quick-answers">Quick answers</h2>
+<h3>Is it really free?</h3>
+<p>Yes. No account, no trial, no word limit. The site is supported by ads.</p>
+<h3>Can I use it for Hindi or Urdu?</h3>
+<p>Yes, there are separate pages for <a href="hindi-typing.html">Hindi</a> and <a href="urdu-typing.html">Urdu</a>, which set the browser to those languages.</p>
+<h3>Why did some words appear in Hindi (Devanagari)?</h3>
+<p>That shouldn't happen on the Punjabi page, because the language is fixed to Punjabi. If you see it, you're probably on the Hindi page. Check the page title.</p>

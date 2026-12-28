@@ -1,0 +1,116 @@
+{
+  "slug": "gurmukhi-shahmukhi-unicode-fonts",
+  "title": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts: A Practical Guide",
+  "description": "Why Punjabi text turns into 'pMjwbI' when you paste it, why changing the font doesn't fix it, and how to choose a keyboard and font that work everywhere.",
+  "canonical": "https://punjabispeechtotext.com/gurmukhi-shahmukhi-unicode-fonts.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/icon-512.png",
+  "twitterCard": "summary",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&display=swap",
+  "published": "2026-12-02",
+  "modified": "2026-12-02",
+  "tag": "Scripts & fonts",
+  "h1": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts: What Punjabi Typists Need to Know",
+  "byline": "Published December 2, 2026 · 11 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open the voice tool",
+    "heading": "Try it with your own voice",
+    "text": "Free, in your browser, no sign-up. Speak Punjabi and get editable Gurmukhi text."
+  },
+  "related": [
+    {
+      "href": "gurmukhi-proofreading-checklist.html",
+      "title": "Gurmukhi Proofreading Checklist: The 10 Errors Voice Typing Makes Most"
+    },
+    {
+      "href": "punjabi-voice-typing-guide.html",
+      "title": "Punjabi Voice Typing: The Complete Setup Guide"
+    },
+    {
+      "href": "punjabi-punctuation-voice-typing.html",
+      "title": "Punctuation in Punjabi Voice Typing: ਡੰਡੀ, Commas and Paragraphs"
+    }
+  ],
+  "toc": [
+    {
+      "id": "two-scripts-one-language",
+      "title": "Two scripts, one language"
+    },
+    {
+      "id": "unicode-vs-legacy-fonts-the-real-cause-of-broken-text",
+      "title": "Unicode vs legacy fonts: the real cause of broken text"
+    },
+    {
+      "id": "why-sihari-looks-misplaced-in-some-programs",
+      "title": "Why sihari looks misplaced in some programs"
+    },
+    {
+      "id": "if-you-see-boxes-instead-of-letters",
+      "title": "If you see boxes instead of letters"
+    },
+    {
+      "id": "choosing-a-gurmukhi-font",
+      "title": "Choosing a Gurmukhi font"
+    },
+    {
+      "id": "typing-gurmukhi-which-method-should-you-use",
+      "title": "Typing Gurmukhi: which method should you use?"
+    },
+    {
+      "id": "summary",
+      "title": "Summary"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts: A Practical Guide",
+      "description": "Why Punjabi text turns into 'pMjwbI' when you paste it, why changing the font doesn't fix it, and how to choose a keyboard and font that work everywhere.",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/gurmukhi-shahmukhi-unicode-fonts.html",
+      "inLanguage": "en",
+      "wordCount": 1261,
+      "image": "https://punjabispeechtotext.com/images/icon-512.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts: What Punjabi Typists Need to Know",
+          "item": "https://punjabispeechtotext.com/gurmukhi-shahmukhi-unicode-fonts.html"
+        }
+      ]
+    }
+  ]
+}

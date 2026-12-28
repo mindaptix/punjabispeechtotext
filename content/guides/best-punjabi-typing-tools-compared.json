@@ -1,0 +1,179 @@
+{
+  "slug": "best-punjabi-typing-tools-compared",
+  "title": "Punjabi Typing Tools Compared: Voice, Phonetic and Inscript",
+  "description": "Voice typing, Google Input Tools, Gboard, Windows Phonetic, Inscript and online pads compared on learning time, accuracy, privacy and cost, with clear picks.",
+  "canonical": "https://punjabispeechtotext.com/best-punjabi-typing-tools-compared.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/guides/best-punjabi-typing-tools-compared.png",
+  "twitterCard": "summary_large_image",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-23",
+  "modified": "2026-12-23",
+  "tag": "Comparison",
+  "h1": "Punjabi Typing Tools Compared: Which One Fits the Way You Write?",
+  "byline": "Published December 23, 2026 · 7 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open the voice tool",
+    "heading": "Try the quickest one first",
+    "text": "Speak a sentence in Punjabi and see how much you'd need to correct. Free, and no account needed."
+  },
+  "related": [
+    {
+      "href": "english-to-punjabi-typing.html",
+      "title": "English to Punjabi Typing: Why Transliteration Gets It Wrong"
+    },
+    {
+      "href": "punjabi-inscript-raavi-keyboard-layout.html",
+      "title": "Punjabi Inscript (Raavi) Keyboard Layout"
+    },
+    {
+      "href": "punjabi-voice-typing-guide.html",
+      "title": "Punjabi Voice Typing: The Complete Setup Guide"
+    }
+  ],
+  "toc": [
+    {
+      "id": "the-short-version",
+      "title": "The short version"
+    },
+    {
+      "id": "all-seven-side-by-side",
+      "title": "All seven side by side"
+    },
+    {
+      "id": "1-voice-typing-in-the-browser",
+      "title": "1. Voice typing in the browser"
+    },
+    {
+      "id": "2-gboard-with-english-letters",
+      "title": "2. Gboard with English letters"
+    },
+    {
+      "id": "3-google-input-tools",
+      "title": "3. Google Input Tools"
+    },
+    {
+      "id": "4-punjabi-phonetic-on-windows",
+      "title": "4. Punjabi Phonetic on Windows"
+    },
+    {
+      "id": "5-gurmukhi-letters-on-a-phone",
+      "title": "5. Gurmukhi letters on a phone"
+    },
+    {
+      "id": "6-inscript-on-a-computer",
+      "title": "6. Inscript on a computer"
+    },
+    {
+      "id": "7-online-typing-pads",
+      "title": "7. Online typing pads"
+    },
+    {
+      "id": "how-to-test-a-tool-in-five-minutes",
+      "title": "How to test a tool in five minutes"
+    },
+    {
+      "id": "most-people-end-up-using-two",
+      "title": "Most people end up using two"
+    },
+    {
+      "id": "three-things-that-don-t-matter-as-much-as-people-think",
+      "title": "Three things that don't matter as much as people think"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Punjabi Typing Tools Compared: Voice, Phonetic and Inscript",
+      "description": "Voice typing, Google Input Tools, Gboard, Windows Phonetic, Inscript and online pads compared on learning time, accuracy, privacy and cost, with clear picks.",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/best-punjabi-typing-tools-compared.html",
+      "inLanguage": "en",
+      "wordCount": 1390,
+      "keywords": "punjabi typing tool, punjabi typing online, google input tools punjabi, best punjabi typing software, english to punjabi typing, punjabi typing comparison",
+      "image": "https://punjabispeechtotext.com/images/guides/best-punjabi-typing-tools-compared.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Punjabi Typing Tools Compared: Which One Fits the Way You Write?",
+          "item": "https://punjabispeechtotext.com/best-punjabi-typing-tools-compared.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the easiest way to type Punjabi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you speak Punjabi, voice typing. If you'd rather type, a phonetic tool such as Gboard or Google Input Tools, because you use English letters you already know."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Google Input Tools still available for Punjabi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Chrome extension is still in the Chrome Web Store, and Google's language list includes Punjabi for transliteration and on-screen keyboards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Punjabi typing tool works offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The keyboards built into Windows, macOS, Android and iPhone work offline once they are set up. Browser voice typing and web-based typing pads generally need a connection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which tool is best for a typing test?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Inscript keyboard with the Raavi font, unless your recruitment notice says something else. Phonetic tools won't prepare you for it."
+          }
+        }
+      ]
+    }
+  ]
+}

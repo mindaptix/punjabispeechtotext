@@ -1,0 +1,85 @@
+<p class="lead">Browser speech recognition for Punjabi writes words, not punctuation. What you get is one continuous run of text. Adding punctuation is quick once you know where it goes, and it's the difference between a message that looks careless and one that reads easily.</p>
+
+<h2 id="can-i-just-say">Can I just say "ਡੰਡੀ"?</h2>
+<p>Not on this tool. Spoken punctuation commands aren't processed, so if you say <span lang="pa">ਡੰਡੀ</span> or "comma", you'll most likely get the word itself in your text. Some phone keyboards support spoken punctuation for certain languages, but support for Punjabi is inconsistent, so don't rely on it.</p>
+<p>The faster approach is to dictate first and punctuate afterwards in one quick pass. Pausing to add marks while dictating breaks your flow and gains you nothing.</p>
+
+<h2 id="the-marks-punjabi-actually-uses">The marks Punjabi actually uses</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Mark</th><th>Name</th><th>Use</th></tr></thead>
+<tbody>
+<tr><td lang="pa">।</td><td lang="pa">ਡੰਡੀ</td><td>End of a statement. Punjabi prose uses this instead of the English full stop.</td></tr>
+<tr><td>?</td><td>Question mark</td><td>End of a question, exactly as in English.</td></tr>
+<tr><td>,</td><td>Comma</td><td>Pauses within a sentence, lists, after an address like <span lang="pa">ਸਤਿਕਾਰਯੋਗ ਜੀ,</span></td></tr>
+<tr><td>!</td><td>Exclamation mark</td><td>Strong feeling or a greeting: <span lang="pa">ਵਧਾਈਆਂ!</span></td></tr>
+<tr><td>“ ”</td><td>Quotation marks</td><td>Someone's exact words.</td></tr>
+<tr><td>’</td><td>Apostrophe</td><td>Shortened forms: <span lang="pa">’ਤੇ</span> (from <span lang="pa">ਉੱਤੇ</span>).</td></tr>
+<tr><td lang="pa">॥</td><td lang="pa">ਦੋਹਰੀ ਡੰਡੀ</td><td>Used in Gurbani and traditional poetry, not in everyday prose.</td></tr>
+</tbody></table></div>
+
+<h2 id="the-mistake-almost-everyone-makes">The ਡੰਡੀ mistake almost everyone makes</h2>
+<p>On a keyboard without Punjabi, people often type the vertical bar <code>|</code> (above the Enter key) because it looks like a <span lang="pa">ਡੰਡੀ</span>. It isn't. The real <span lang="pa">ਡੰਡੀ</span> is a separate Unicode character (U+0964, shared with Hindi). The pipe character:</p>
+<ul>
+  <li>looks wrong in many Gurmukhi fonts (too tall, wrong weight, wrong spacing);</li>
+  <li>confuses search and text tools, which treat it as a symbol rather than sentence punctuation;</li>
+  <li>can break when text is processed by software that uses <code>|</code> as a separator.</li>
+</ul>
+<p>How to type a real <span lang="pa">।</span>:</p>
+<ul>
+  <li><strong>Phone:</strong> the Punjabi (Gurmukhi) keyboard on Gboard and iPhone has a <span lang="pa">।</span> key, usually next to the space bar or under the punctuation key.</li>
+  <li><strong>Computer:</strong> with a Punjabi keyboard layout enabled, it's on the keyboard. Without one, copy it from here: <span lang="pa" style="font-size:1.3em">।</span> and paste it, or use find-and-replace (below).</li>
+</ul>
+<p>And no space before it: write <span lang="pa">ਮੈਂ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ।</span>, not <span lang="pa">ਹਾਂ ।</span>. Put one space after it, before the next sentence.</p>
+
+<h2 id="a-fast-way-to-punctuate-dictated-text">A fast way to punctuate dictated text</h2>
+<p>This is the routine I'd recommend for anything longer than a couple of lines:</p>
+<ol>
+  <li><strong>Dictate one paragraph,</strong> pausing naturally between sentences.</li>
+  <li><strong>Read it once and put a full stop (<code>.</code>) wherever a sentence ends.</strong> Use the normal full stop because it's easy to type on any keyboard.</li>
+  <li><strong>Add question marks and commas</strong> where needed.</li>
+  <li><strong>Convert all full stops to <span lang="pa">।</span> at once.</strong> Paste the text into Google Docs or Word, open Find and Replace, find <code>.</code> and replace with <span lang="pa">।</span>. Be careful if your text contains decimals (2.5) or website addresses; check those manually.</li>
+</ol>
+<p>On a phone you can skip step 4 by typing <span lang="pa">।</span> directly from the Punjabi keyboard.</p>
+
+<h2 id="where-commas-go">Where commas go</h2>
+<p>Punjabi uses commas for the same reasons English does. The places that matter most in dictated text:</p>
+<ul>
+  <li><strong>Lists:</strong> <span lang="pa">ਆਟਾ, ਦਾਲ, ਖੰਡ ਅਤੇ ਚਾਹ ਪੱਤੀ ਲੈ ਆਉਣਾ।</span> (no comma before <span lang="pa">ਅਤੇ</span>)</li>
+  <li><strong>Before <span lang="pa">ਪਰ</span>, <span lang="pa">ਕਿਉਂਕਿ</span>, <span lang="pa">ਇਸ ਲਈ</span></strong> when they join two full ideas: <span lang="pa">ਮੈਂ ਆਉਣਾ ਸੀ, ਪਰ ਮੀਂਹ ਪੈ ਗਿਆ।</span></li>
+  <li><strong>After the person you're addressing:</strong> <span lang="pa">ਬੀਜੀ, ਮੈਂ ਸ਼ਾਮ ਨੂੰ ਫ਼ੋਨ ਕਰਾਂਗਾ।</span></li>
+  <li><strong>After an introductory phrase:</strong> <span lang="pa">ਪਿਛਲੇ ਸਾਲ, ਸਾਡੇ ਪਿੰਡ ਵਿੱਚ ਨਵਾਂ ਸਕੂਲ ਬਣਿਆ।</span> (optional, but helpful in long sentences)</li>
+</ul>
+
+<h2 id="quotes-and">Quotes and ’ਤੇ</h2>
+<p>When you report someone's exact words, use quotation marks and a comma before them:</p>
+<p lang="pa">ਦਾਦੀ ਜੀ ਨੇ ਕਿਹਾ, “ਮਿਹਨਤ ਕਦੇ ਬੇਕਾਰ ਨਹੀਂ ਜਾਂਦੀ।”</p>
+<p>When you report them indirectly, use <span lang="pa">ਕਿ</span> and no quotation marks: <span lang="pa">ਦਾਦੀ ਜੀ ਨੇ ਕਿਹਾ ਕਿ ਮਿਹਨਤ ਕਦੇ ਬੇਕਾਰ ਨਹੀਂ ਜਾਂਦੀ।</span></p>
+<p>The short form <span lang="pa">’ਤੇ</span> (from <span lang="pa">ਉੱਤੇ</span>, "on") is often written as plain <span lang="pa">ਤੇ</span>, which is also the word for "and". In careful writing, the apostrophe removes the confusion: <span lang="pa">ਮੇਜ਼ ’ਤੇ ਕਿਤਾਬ ਰੱਖੀ ਹੈ</span> (on the table) vs <span lang="pa">ਮੇਜ਼ ਤੇ ਕੁਰਸੀ</span> (table and chair).</p>
+
+<h2 id="before-and-after">Before and after</h2>
+<div class="sample"><div class="sample-label raw">Straight from dictation</div><div class="sample-body" lang="pa">ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਮਾਮਾ ਜੀ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ਅਸੀਂ ਸਾਰੇ ਠੀਕ ਹਾਂ ਮੰਮੀ ਨੇ ਕਿਹਾ ਹੈ ਕਿ ਐਤਵਾਰ ਨੂੰ ਤੁਸੀਂ ਮਾਮੀ ਜੀ ਅਤੇ ਬੱਚੇ ਰੋਟੀ ਸਾਡੇ ਨਾਲ ਖਾਓ ਪਿਤਾ ਜੀ ਸਟੇਸ਼ਨ ਤੋਂ ਲੈਣ ਆ ਜਾਣਗੇ ਕਿੰਨੇ ਵਜੇ ਪਹੁੰਚੋਗੇ</div></div>
+<div class="sample"><div class="sample-label good">Punctuated</div><div class="sample-body" lang="pa">ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਮਾਮਾ ਜੀ! ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ? ਅਸੀਂ ਸਾਰੇ ਠੀਕ ਹਾਂ।
+
+ਮੰਮੀ ਨੇ ਕਿਹਾ ਹੈ ਕਿ ਐਤਵਾਰ ਨੂੰ ਤੁਸੀਂ, ਮਾਮੀ ਜੀ ਅਤੇ ਬੱਚੇ ਰੋਟੀ ਸਾਡੇ ਨਾਲ ਖਾਓ। ਪਿਤਾ ਜੀ ਸਟੇਸ਼ਨ ਤੋਂ ਲੈਣ ਆ ਜਾਣਗੇ। ਕਿੰਨੇ ਵਜੇ ਪਹੁੰਚੋਗੇ?</div></div>
+<p>Five sentence marks, one comma in a list, one paragraph break. It took less than a minute, and the message now reads the way it was spoken.</p>
+
+<h2 id="breaking-text-into-paragraphs">Breaking text into paragraphs</h2>
+<p>A wall of text is hard to read in any language, and harder in Gurmukhi on a phone screen. Simple rules:</p>
+<ul>
+  <li><strong>One idea per paragraph.</strong> When the topic shifts (from greetings to the actual request, from one event to the next), press Enter.</li>
+  <li><strong>Three to five sentences</strong> is a comfortable paragraph for articles and letters. Messages can be shorter.</li>
+  <li><strong>Dictate in paragraphs.</strong> Stop the recording at the end of each paragraph, press Enter twice in the editor, and start again. You'll get paragraph breaks for free.</li>
+  <li><strong>Use lists</strong> for steps, items or instructions, even in Punjabi. They're easier to scan than a long sentence full of commas.</li>
+</ul>
+
+<h2 id="checklist">Checklist</h2>
+<ul>
+  <li>Every statement ends in <span lang="pa">।</span>, not <code>|</code> or a full stop.</li>
+  <li>No space before <span lang="pa">।</span>, ? or !; one space after.</li>
+  <li>Questions end in ?.</li>
+  <li>Commas in lists and before <span lang="pa">ਪਰ</span> when joining two full ideas.</li>
+  <li><span lang="pa">’ਤੇ</span> where you mean "on".</li>
+  <li><span lang="pa">॥</span> only for Gurbani or poetry.</li>
+  <li>A new paragraph for each new idea.</li>
+</ul>
+<p>Once punctuation is in place, do a spelling pass with the <a href="gurmukhi-proofreading-checklist.html">Gurmukhi proofreading checklist</a>.</p>

@@ -1,0 +1,155 @@
+{
+  "slug": "hindi-vs-punjabi-typing",
+  "title": "Hindi and Punjabi Typing Side by Side: Devanagari vs Gurmukhi Differences",
+  "description": "If you write both Hindi and Punjabi, the scripts look related but follow different rules: tippi vs anusvara, adhak vs conjuncts, ਣ and ੜ. A side-by-side guide for bilingual typists.",
+  "canonical": "https://punjabispeechtotext.com/hindi-vs-punjabi-typing.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/icon-512.png",
+  "twitterCard": "summary",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-12",
+  "modified": "2026-12-12",
+  "tag": "Scripts",
+  "h1": "Hindi and Punjabi Typing Side by Side: What Changes Between Devanagari and Gurmukhi",
+  "byline": "Published December 12, 2026 · 4 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open Punjabi voice typing",
+    "heading": "Writing in both languages?",
+    "text": "Use the Punjabi tool for Gurmukhi and the Hindi tool for Devanagari. Both are free and work in your browser."
+  },
+  "related": [
+    {
+      "href": "gurmukhi-proofreading-checklist.html",
+      "title": "Gurmukhi Proofreading Checklist: The 10 Errors Voice Typing Makes Most"
+    },
+    {
+      "href": "hindi-voice-typing-mistakes.html",
+      "title": "Hindi Voice Typing Mistakes: 12 Devanagari Errors to Fix"
+    },
+    {
+      "href": "gurmukhi-shahmukhi-unicode-fonts.html",
+      "title": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts"
+    }
+  ],
+  "toc": [
+    {
+      "id": "the-letters-close-relatives-not-twins",
+      "title": "The letters: close relatives, not twins"
+    },
+    {
+      "id": "difference-1-doubled-consonants",
+      "title": "Difference 1: doubled consonants"
+    },
+    {
+      "id": "difference-2-nasal-marks",
+      "title": "Difference 2: nasal marks"
+    },
+    {
+      "id": "difference-3-conjuncts-versus-subscripts",
+      "title": "Difference 3: conjuncts versus subscripts"
+    },
+    {
+      "id": "difference-4-the-hidden-tones",
+      "title": "Difference 4: the hidden tones"
+    },
+    {
+      "id": "difference-5-vowels-at-the-end-of-words",
+      "title": "Difference 5: vowels at the end of words"
+    },
+    {
+      "id": "one-sentence-both-scripts",
+      "title": "One sentence, both scripts"
+    },
+    {
+      "id": "practical-setup-for-bilingual-typing",
+      "title": "Practical setup for bilingual typing"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Hindi and Punjabi Typing Side by Side: Devanagari vs Gurmukhi Differences",
+      "description": "If you write both Hindi and Punjabi, the scripts look related but follow different rules: tippi vs anusvara, adhak vs conjuncts, ਣ and ੜ. A side-by-side guide for bilingual typists.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/hindi-vs-punjabi-typing.html",
+      "inLanguage": "en",
+      "wordCount": 789,
+      "keywords": "hindi to punjabi typing, punjabi typing, hindi typing, devanagari vs gurmukhi",
+      "image": "https://punjabispeechtotext.com/images/icon-512.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hindi and Punjabi Typing Side by Side: What Changes Between Devanagari and Gurmukhi",
+          "item": "https://punjabispeechtotext.com/hindi-vs-punjabi-typing.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I write Punjabi in Devanagari?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can, and some people do, but it isn't standard. Punjabi in India is written in Gurmukhi, and Devanagari loses distinctions Punjabi needs, such as tones and the adhak. Readers of Punjabi will expect Gurmukhi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert Hindi text to Gurmukhi automatically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Script converters can change the letters, but the result is Hindi written in Gurmukhi letters, not Punjabi. Vocabulary, grammar and spelling conventions differ, so it needs rewriting, not just conversion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Punjabi voice typing give wrong results when I speak Hindi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each tool is tuned for one language. The Punjabi recognizer tries to match Hindi speech to Punjabi words. Switch to the Hindi tool when you speak Hindi."
+          }
+        }
+      ]
+    }
+  ]
+}

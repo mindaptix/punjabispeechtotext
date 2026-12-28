@@ -1,0 +1,151 @@
+{
+  "slug": "english-to-punjabi-typing",
+  "title": "English to Punjabi Typing: Why Transliteration Gets It Wrong (and When Voice Is Faster)",
+  "description": "Typing 'punjabi' to get ਪੰਜਾਬੀ is easy until you need ਟ vs ਤ, ਣ, ੜ or an adhak. Here's how English-letter typing really works, the spellings it gets wrong, and a faster routine.",
+  "canonical": "https://punjabispeechtotext.com/english-to-punjabi-typing.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/icon-512.png",
+  "twitterCard": "summary",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-03",
+  "modified": "2026-12-03",
+  "tag": "Typing methods",
+  "h1": "English to Punjabi Typing: Why Transliteration Gets It Wrong, and When Voice Is Faster",
+  "byline": "Published December 3, 2026 · 5 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Try Punjabi voice typing",
+    "heading": "Skip the spelling guesswork",
+    "text": "Speak Punjabi and get Gurmukhi text directly, then fix the few words that need it. Free, in your browser."
+  },
+  "related": [
+    {
+      "href": "gurmukhi-proofreading-checklist.html",
+      "title": "Gurmukhi Proofreading Checklist: The 10 Errors Voice Typing Makes Most"
+    },
+    {
+      "href": "gurmukhi-shahmukhi-unicode-fonts.html",
+      "title": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts"
+    },
+    {
+      "href": "punjabi-voice-typing-guide.html",
+      "title": "Punjabi Voice Typing: The Complete Setup Guide"
+    }
+  ],
+  "toc": [
+    {
+      "id": "what-english-to-punjabi-typing-actually-does",
+      "title": "What \"English to Punjabi typing\" actually does"
+    },
+    {
+      "id": "the-core-problem-26-letters-for-35-sounds",
+      "title": "The core problem: 26 letters for 35+ sounds"
+    },
+    {
+      "id": "the-marks-transliteration-tends-to-drop",
+      "title": "The marks transliteration tends to drop"
+    },
+    {
+      "id": "a-romanization-cheat-sheet-that-gets-better-suggestions",
+      "title": "A romanization cheat sheet that gets better suggestions"
+    },
+    {
+      "id": "where-transliteration-is-the-right-tool",
+      "title": "Where transliteration is the right tool"
+    },
+    {
+      "id": "where-voice-typing-is-faster",
+      "title": "Where voice typing is faster"
+    },
+    {
+      "id": "a-combined-routine-that-works",
+      "title": "A combined routine that works"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "English to Punjabi Typing: Why Transliteration Gets It Wrong (and When Voice Is Faster)",
+      "description": "Typing 'punjabi' to get ਪੰਜਾਬੀ is easy until you need ਟ vs ਤ, ਣ, ੜ or an adhak. Here's how English-letter typing really works, the spellings it gets wrong, and a faster routine.",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/english-to-punjabi-typing.html",
+      "inLanguage": "en",
+      "wordCount": 1095,
+      "keywords": "english to punjabi typing, punjabi typing online, type punjabi in english letters, punjabi transliteration",
+      "image": "https://punjabispeechtotext.com/images/icon-512.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "English to Punjabi Typing: Why Transliteration Gets It Wrong, and When Voice Is Faster",
+          "item": "https://punjabispeechtotext.com/english-to-punjabi-typing.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is English to Punjabi typing the same as translation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Transliteration only changes the script: you type the Punjabi word in English letters and get the same word in Gurmukhi. Translation changes the language. Typing 'pani' gives ਪਾਣੀ, not a translation of the English word 'water'."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which is faster, transliteration or voice typing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a word or a short message, transliteration. For anything longer than two or three sentences, voice typing is usually faster, because you don't have to pick suggestions for every word."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can't I get ਣ or ੜ when I type in English?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "English has no letters for these sounds, so the keyboard has to guess. Try typing 'n' and 'r' and looking further along the suggestion bar, or switch to the native Gurmukhi layout for that one word."
+          }
+        }
+      ]
+    }
+  ]
+}

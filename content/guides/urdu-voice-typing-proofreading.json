@@ -1,0 +1,171 @@
+{
+  "slug": "urdu-voice-typing-proofreading",
+  "title": "Urdu Voice Typing Checklist: 10 Errors to Fix in Dictated Urdu Text",
+  "description": "Urdu speech to text saves a lot of typing, but leaves predictable errors: ہ vs ھ, ی vs ے, missing noon ghunna, izafat, English punctuation in RTL text. A practical proofreading checklist with examples.",
+  "canonical": "https://punjabispeechtotext.com/urdu-voice-typing-proofreading.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/icon-512.png",
+  "twitterCard": "summary",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap",
+  "published": "2026-12-18",
+  "modified": "2026-12-18",
+  "tag": "Urdu",
+  "h1": "Urdu Voice Typing Checklist: 10 Errors to Fix in Dictated Urdu Text",
+  "byline": "Published December 18, 2026 · 4 min read",
+  "tool": {
+    "href": "urdu-typing.html",
+    "label": "Open Urdu voice typing",
+    "heading": "Try it with your own Urdu",
+    "text": "Speak Urdu and get editable right-to-left text in Nastaliq. Free, no sign-up."
+  },
+  "related": [
+    {
+      "href": "urdu-typing.html",
+      "title": "Urdu Voice Typing Online: Free Urdu Speech to Text"
+    },
+    {
+      "href": "roman-urdu-to-urdu.html",
+      "title": "Roman Urdu to Urdu Script: Write Proper Urdu Without a Keyboard"
+    },
+    {
+      "href": "punjabi-voice-typing-troubleshooting.html",
+      "title": "Voice Typing Not Working? Fixes That Actually Help"
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-missing-punctuation-and-the-wrong-kind",
+      "title": "1. Missing punctuation, and the wrong kind"
+    },
+    {
+      "id": "2-do-chashmi-he-versus-gol-he",
+      "title": "2. Do-chashmi he (ھ) versus gol he (ہ)"
+    },
+    {
+      "id": "3-bari-ye-and-choti-ye",
+      "title": "3. Bari ye (ے) and choti ye (ی)"
+    },
+    {
+      "id": "4-noon-ghunna",
+      "title": "4. Noon ghunna (ں)"
+    },
+    {
+      "id": "5-izafat-the-persian-of",
+      "title": "5. Izafat (the Persian \"of\")"
+    },
+    {
+      "id": "6-words-joined-or-split",
+      "title": "6. Words joined or split"
+    },
+    {
+      "id": "7-hamza-and-ye-in-words-like",
+      "title": "7. Hamza and ye in words like آئے, گئے"
+    },
+    {
+      "id": "8-numbers",
+      "title": "8. Numbers"
+    },
+    {
+      "id": "9-english-words-and-names",
+      "title": "9. English words and names"
+    },
+    {
+      "id": "10-right-to-left-display-problems",
+      "title": "10. Right-to-left display problems"
+    },
+    {
+      "id": "before-and-after",
+      "title": "Before and after"
+    },
+    {
+      "id": "a-three-pass-routine",
+      "title": "A three-pass routine"
+    },
+    {
+      "id": "faq",
+      "title": "Quick answers"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Urdu Voice Typing Checklist: 10 Errors to Fix in Dictated Urdu Text",
+      "description": "Urdu speech to text saves a lot of typing, but leaves predictable errors: ہ vs ھ, ی vs ے, missing noon ghunna, izafat, English punctuation in RTL text. A practical proofreading checklist with examples.",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/urdu-voice-typing-proofreading.html",
+      "inLanguage": "en",
+      "wordCount": 893,
+      "keywords": "urdu voice typing, urdu speech to text, urdu typing online, urdu proofreading",
+      "image": "https://punjabispeechtotext.com/images/icon-512.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Urdu Voice Typing Checklist: 10 Errors to Fix in Dictated Urdu Text",
+          "item": "https://punjabispeechtotext.com/urdu-voice-typing-proofreading.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Urdu voice typing add punctuation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Browser speech recognition returns words only. Add the Urdu full stop (۔), comma (،) and question mark (؟) yourself after dictating."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the full stop appear on the wrong side?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The text box or program isn't in right-to-left mode, or you used the English full stop. Use ۔ and set the paragraph direction to right-to-left in Word or Google Docs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it add zer, zabar and pesh?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Like normal written Urdu, dictated text has no diacritics. Add them only where a word would otherwise be ambiguous, or in teaching material."
+          }
+        }
+      ]
+    }
+  ]
+}

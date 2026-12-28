@@ -1,0 +1,128 @@
+{
+  "slug": "punjabi-voice-typing-troubleshooting",
+  "title": "Punjabi Voice Typing Not Working? Fix Mic, Browser and Error Messages",
+  "description": "Every message the tool can show, what it really means, and the exact settings to check on Chrome, Windows, Mac, Android and iPhone.",
+  "canonical": "https://punjabispeechtotext.com/punjabi-voice-typing-troubleshooting.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/icon-512.png",
+  "twitterCard": "summary",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&display=swap",
+  "published": "2026-12-02",
+  "modified": "2026-12-02",
+  "tag": "Troubleshooting",
+  "h1": "Punjabi Voice Typing Not Working? Fixes That Actually Help",
+  "byline": "Published December 2, 2026 · 9 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open the voice tool",
+    "heading": "Try it with your own voice",
+    "text": "Free, in your browser, no sign-up. Speak Punjabi and get editable Gurmukhi text."
+  },
+  "related": [
+    {
+      "href": "punjabi-voice-typing-guide.html",
+      "title": "Punjabi Voice Typing: The Complete Setup Guide"
+    },
+    {
+      "href": "punjabi-accents-speech-recognition.html",
+      "title": "Majhi, Doabi, Malwai or Puadhi: How Your Accent Affects Punjabi Voice Typing"
+    },
+    {
+      "href": "punjabi-punctuation-voice-typing.html",
+      "title": "Punctuation in Punjabi Voice Typing: ਡੰਡੀ, Commas and Paragraphs"
+    }
+  ],
+  "toc": [
+    {
+      "id": "find-your-message",
+      "title": "Find your message"
+    },
+    {
+      "id": "wrong-browser",
+      "title": "Wrong browser"
+    },
+    {
+      "id": "permission-blocked",
+      "title": "Microphone permission blocked"
+    },
+    {
+      "id": "no-microphone",
+      "title": "\"No working microphone was found\""
+    },
+    {
+      "id": "no-speech",
+      "title": "\"No speech was detected\""
+    },
+    {
+      "id": "network",
+      "title": "Network errors"
+    },
+    {
+      "id": "stops-early",
+      "title": "It keeps stopping on its own"
+    },
+    {
+      "id": "the-text-appears-but-it-s-wrong",
+      "title": "The text appears but it's wrong"
+    },
+    {
+      "id": "other-things-people-run-into",
+      "title": "Other things people run into"
+    },
+    {
+      "id": "still-stuck",
+      "title": "Still stuck?"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Punjabi Voice Typing Not Working? Fix Mic, Browser and Error Messages",
+      "description": "Every message the tool can show, what it really means, and the exact settings to check on Chrome, Windows, Mac, Android and iPhone.",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/punjabi-voice-typing-troubleshooting.html",
+      "inLanguage": "en",
+      "wordCount": 1180,
+      "image": "https://punjabispeechtotext.com/images/icon-512.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Punjabi Voice Typing Not Working? Fixes That Actually Help",
+          "item": "https://punjabispeechtotext.com/punjabi-voice-typing-troubleshooting.html"
+        }
+      ]
+    }
+  ]
+}

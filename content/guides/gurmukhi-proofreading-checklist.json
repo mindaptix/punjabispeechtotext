@@ -1,0 +1,136 @@
+{
+  "slug": "gurmukhi-proofreading-checklist",
+  "title": "Gurmukhi Proofreading Checklist: 10 Voice Typing Errors (With Examples)",
+  "description": "Missing bindi, lost adhak, ਕਿ vs ਕੀ, pair-bindi letters, joined words. What to look for, why it happens, and a before-and-after example.",
+  "canonical": "https://punjabispeechtotext.com/gurmukhi-proofreading-checklist.html",
+  "ogType": "article",
+  "image": "https://punjabispeechtotext.com/images/icon-512.png",
+  "twitterCard": "summary",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&display=swap",
+  "published": "2026-08-05",
+  "modified": "2026-12-02",
+  "tag": "Editing",
+  "h1": "Gurmukhi Proofreading Checklist: The 10 Errors Voice Typing Makes Most",
+  "byline": "Updated December 2, 2026 · 12 min read",
+  "tool": {
+    "href": "/#converter",
+    "label": "Open the voice tool",
+    "heading": "Try it with your own voice",
+    "text": "Free, in your browser, no sign-up. Speak Punjabi and get editable Gurmukhi text."
+  },
+  "related": [
+    {
+      "href": "punjabi-punctuation-voice-typing.html",
+      "title": "Punctuation in Punjabi Voice Typing: ਡੰਡੀ, Commas and Paragraphs"
+    },
+    {
+      "href": "punjabi-accents-speech-recognition.html",
+      "title": "Majhi, Doabi, Malwai or Puadhi: How Your Accent Affects Punjabi Voice Typing"
+    },
+    {
+      "href": "gurmukhi-shahmukhi-unicode-fonts.html",
+      "title": "Gurmukhi vs Shahmukhi, Unicode vs Legacy Fonts: What Punjabi Typists Need to Know"
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-missing-bindi-nasal-sign",
+      "title": "Missing bindi (nasal sign)"
+    },
+    {
+      "id": "2-bindi-or-tippi",
+      "title": "Bindi or tippi?"
+    },
+    {
+      "id": "3-missing-adhak-doubled-consonant",
+      "title": "Missing adhak (doubled consonant)"
+    },
+    {
+      "id": "4-vs",
+      "title": "ਕਿ vs ਕੀ"
+    },
+    {
+      "id": "5-short-and-long-vowels",
+      "title": "Short and long vowels"
+    },
+    {
+      "id": "6-pair-bindi-letters",
+      "title": "Pair-bindi letters (ਸ਼ ਖ਼ ਗ਼ ਜ਼ ਫ਼)"
+    },
+    {
+      "id": "7-pairin-letters",
+      "title": "Pairin letters (ਪ੍ਰ, ਕ੍ਰ, ੍ਹ)"
+    },
+    {
+      "id": "8-words-joined-or-split-wrongly",
+      "title": "Words joined or split wrongly"
+    },
+    {
+      "id": "9-numbers-dates-and-phone-numbers",
+      "title": "Numbers, dates and phone numbers"
+    },
+    {
+      "id": "10-names-places-and-english-terms",
+      "title": "Names, places and English terms"
+    },
+    {
+      "id": "before-and-after-a-full-example",
+      "title": "Before and after: a full example"
+    },
+    {
+      "id": "a-two-pass-routine-that-works",
+      "title": "A two-pass routine that works"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Gurmukhi Proofreading Checklist: 10 Voice Typing Errors (With Examples)",
+      "description": "Missing bindi, lost adhak, ਕਿ vs ਕੀ, pair-bindi letters, joined words. What to look for, why it happens, and a before-and-after example.",
+      "datePublished": "2026-08-05",
+      "dateModified": "2026-12-02",
+      "author": {
+        "@type": "Person",
+        "name": "Kartik Setia",
+        "url": "https://punjabispeechtotext.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PunjabiSpeechToText.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://punjabispeechtotext.com/images/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://punjabispeechtotext.com/gurmukhi-proofreading-checklist.html",
+      "inLanguage": "en",
+      "wordCount": 1208,
+      "image": "https://punjabispeechtotext.com/images/icon-512.png"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://punjabispeechtotext.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://punjabispeechtotext.com/blogs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Gurmukhi Proofreading Checklist: The 10 Errors Voice Typing Makes Most",
+          "item": "https://punjabispeechtotext.com/gurmukhi-proofreading-checklist.html"
+        }
+      ]
+    }
+  ]
+}
