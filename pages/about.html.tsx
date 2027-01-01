@@ -13,9 +13,24 @@ const meta: PageMeta = {
     "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Gurmukhi:wght@400;600&display=swap",
 };
 
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    name: meta.title,
+    url: meta.canonical,
+    mainEntity: {
+      "@type": "Person",
+      name: "Kartik Setia",
+      url: meta.canonical,
+      description: "Creator of PunjabiSpeechToText.com.",
+    },
+  },
+];
+
 export default function AboutPage() {
   return (
-    <Layout meta={meta} current="about.html">
+    <Layout meta={meta} jsonLd={jsonLd} current="about.html">
       <section className="page-hero">
         <div className="container">
           <ol className="breadcrumb">
