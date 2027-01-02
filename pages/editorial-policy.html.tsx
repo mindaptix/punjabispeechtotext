@@ -25,25 +25,24 @@ export default function EditorialPolicyPage() {
             <li>Editorial policy</li>
           </ol>
           <h1>Editorial Policy</h1>
-          <p className="dek">Who writes the guides, how they're checked, and how mistakes get fixed.</p>
+          <p className="dek">Who publishes the guides, how they're checked, and how mistakes get fixed.</p>
           <p className="updated-note" style={{ marginTop: "14px" }}>
-            Maintained by Kartik Setia · Last updated December 2, 2026
+            Maintained by Mindaptix · Last updated January 2, 2027
           </p>
         </div>
       </section>
       <div className="page-body">
         <div className="container">
           <article className="prose">
-            <h2>Who writes the content</h2>
+            <h2>Who publishes the content</h2>
             <p>
-              All guides on PunjabiSpeechToText.com are written and maintained by Kartik Setia, who built and
-              runs the site. Each guide shows the author's name and the date it was published or last updated.
+              All guides on PunjabiSpeechToText.com are published by Mindaptix, founded by Jyoti Jaswal. Each guide shows a name and the date it was published or last updated.
               See the <a href="about.html">about page</a> for more.
             </p>
             <h2>What gets published</h2>
             <p>
               Guides exist to help a reader finish a real task, fix a real problem or understand a real
-              limitation of Punjabi voice typing. I don't publish general news, copied reference material, or
+              limitation of Punjabi voice typing. We don't publish general news, copied reference material, or
               several near-identical pages aimed at slightly different search phrases. When two topics overlap
               heavily, they're merged into one complete guide.
             </p>
@@ -75,9 +74,7 @@ export default function EditorialPolicyPage() {
             </p>
             <h2>Use of software tools</h2>
             <p>
-              Software may help with spell-checking, formatting and link checking. Every guide is reviewed and
-              approved by the author before publishing for accuracy, usefulness, duplication and working
-              links. Pages are not mass-generated to increase page count.
+              Software helps with drafting, spell-checking, formatting and link checking. Guides are checked for duplication and working links. If you find a mistake, please report it so it can be corrected.
             </p>
             <h2>Advertising and independence</h2>
             <p>

@@ -29,7 +29,7 @@ export default function PrivacyPage() {
             What happens to your voice, your text and your data when you use this site, in plain language.
           </p>
           <p className="updated-note" style={{ marginTop: "14px" }}>
-            Effective July 27, 2026 · Last updated December 2, 2026
+            Effective July 27, 2026 · Last updated January 2, 2027
           </p>
         </div>
       </section>
@@ -98,7 +98,7 @@ export default function PrivacyPage() {
             </p>
             <h2>Analytics (Google Analytics)</h2>
             <p>
-              Google Analytics helps me understand how many people visit, which pages are useful and what
+              Google Analytics helps us understand how many people visit, which pages are useful and what
               devices they use. It collects information such as pages viewed, approximate location derived
               from your IP address, browser and device type, and how you interact with pages. It does not
               receive your transcript text. You can install the{" "}
@@ -114,12 +114,12 @@ export default function PrivacyPage() {
             </p>
             <h2>Hosting and security logs</h2>
             <p>
-              The site is hosted by Hostinger. Like most web hosts, its servers may keep standard access logs
+              The site runs on a server managed by Mindaptix and is delivered through Cloudflare. Like most web hosting, these services may keep standard access logs
               (such as IP address, time and page requested) for a limited period for security and reliability.
             </p>
             <h2>Sharing and selling data</h2>
             <p>
-              I do not sell personal information. Data processed by Google and other providers named above is
+              We do not sell personal information. Data processed by Google and other providers named above is
               governed by their own privacy policies.
             </p>
             <h2>Your choices</h2>
@@ -127,7 +127,7 @@ export default function PrivacyPage() {
               <li>Decline or revoke microphone access in your browser settings at any time.</li>
               <li>Clear cookies and local storage through your browser.</li>
               <li>Use the advertising and analytics opt-out links above.</li>
-              <li>Contact me with any privacy question.</li>
+              <li>Contact us with any privacy question.</li>
             </ul>
             <h2>Children</h2>
             <p>

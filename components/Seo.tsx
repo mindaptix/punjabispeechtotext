@@ -9,7 +9,7 @@ export default function Seo({ meta, article, jsonLd = [] }: Props) {
       <meta name="viewport" content="width=device-width, initial-scale=1" />
       <title>{meta.title}</title>
       <meta name="description" content={meta.description} />
-      {article && <meta name="author" content="Kartik Setia" />}
+      {article && <meta name="author" content="Jyoti Jaswal" />}
       <meta name="robots" content="index, follow, max-image-preview:large" />
       <meta name="theme-color" content="#0f2742" />
       <link rel="canonical" href={meta.canonical} />
@@ -35,7 +35,7 @@ export default function Seo({ meta, article, jsonLd = [] }: Props) {
       ))}
       {article && <meta property="article:published_time" content={article.published} />}
       {article && <meta property="article:modified_time" content={article.modified} />}
-      {article && <meta property="article:author" content="Kartik Setia" />}
+      {article && <meta property="article:author" content="Jyoti Jaswal" />}
     </Head>
   );
 }

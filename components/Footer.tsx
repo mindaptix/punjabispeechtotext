@@ -16,8 +16,7 @@ export default function Footer() {
             </span>
           </a>
           <p>
-            A free browser tool for Punjabi voice typing in Gurmukhi, with practical guides written by Kartik
-            Setia.
+            A free browser tool for Punjabi voice typing in Gurmukhi, with practical guides. Published by Mindaptix.
           </p>
         </div>
         <div>
@@ -46,7 +45,7 @@ export default function Footer() {
         <span>
           © <span id="year">{year}</span> PunjabiSpeechToText.com
         </span>
-        <span>Built and maintained by Kartik Setia</span>
+        <span>A Mindaptix website</span>
       </div>
     </footer>
   );

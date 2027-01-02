@@ -4,7 +4,7 @@ import type { PageMeta } from "../lib/seo";
 const meta: PageMeta = {
   title: "Contact | PunjabiSpeechToText.com",
   description:
-    "Contact Kartik Setia at PunjabiSpeechToText.com for bug reports, corrections, accessibility feedback or privacy questions.",
+    "Contact PunjabiSpeechToText.com for bug reports, corrections, accessibility feedback or privacy questions.",
   canonical: "https://punjabispeechtotext.com/contact.html",
   ogType: "website",
   image: "https://punjabispeechtotext.com/images/icon-512.png",
@@ -41,7 +41,7 @@ export default function ContactPage() {
                 </a>
               </p>
               <p style={{ margin: "0" }}>
-                Messages are read by Kartik Setia, who runs the site. Email is the best way to get support. Please don't
+                Messages go to Mindaptix, which runs the site. Email is the best way to get support. Please don't
                 send passwords, bank details, private recordings or sensitive transcript text.
               </p>
             </div>
@@ -80,8 +80,8 @@ export default function ContactPage() {
             </p>
             <h2>What to expect</h2>
             <p>
-              I read every genuine message and prioritise reproducible bugs, factual corrections, privacy and
-              accessibility issues. I can't offer certified transcription, legal or medical help, and I can't
+              We read every genuine message and prioritise reproducible bugs, factual corrections, privacy and
+              accessibility issues. We can't offer certified transcription, legal or medical help, and we can't
               promise an individual reply to every message.
             </p>
           </article>

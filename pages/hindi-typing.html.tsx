@@ -33,7 +33,7 @@ const jsonLd = [
     },
     creator: {
       "@type": "Person",
-      name: "Kartik Setia",
+      name: "Jyoti Jaswal",
       url: "https://punjabispeechtotext.com/about.html",
     },
   },

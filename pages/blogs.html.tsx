@@ -5,7 +5,7 @@ import GuideCards from "../components/GuideCards";
 import { getGuideList, REVALIDATE_SECONDS, type GuideList } from "../lib/guides";
 
 const meta: PageMeta = {
-  title: "Punjabi Voice Typing Guides by Kartik Setia | PunjabiSpeechToText.com",
+  title: "Punjabi Voice Typing Guides | PunjabiSpeechToText.com",
   description:
     "In-depth, practical guides to Punjabi, Hindi and Urdu typing: voice typing setup, troubleshooting, proofreading, fonts, keyboards and real-life workflows.",
   canonical: "https://punjabispeechtotext.com/blogs.html",
@@ -24,7 +24,7 @@ const buildJsonLd = (guideList: GuideList) => [
     url: "https://punjabispeechtotext.com/blogs.html",
     author: {
       "@type": "Person",
-      name: "Kartik Setia",
+      name: "Jyoti Jaswal",
       url: "https://punjabispeechtotext.com/about.html",
     },
     mainEntity: {
@@ -62,13 +62,13 @@ export default function BlogsPage({ guideList }: { guideList: GuideList }) {
           </p>
           <div className="byline">
             <span className="avatar" aria-hidden="true">
-              KS
+              JJ
             </span>
             <div>
               <strong>
-                <a href="about.html">Kartik Setia</a>
+                <a href="about.html">Jyoti Jaswal</a>
               </strong>
-              Written and maintained by the creator of PunjabiSpeechToText.com
+              Founder of Mindaptix, publisher of PunjabiSpeechToText.com
             </div>
           </div>
         </div>

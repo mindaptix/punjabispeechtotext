@@ -2,9 +2,9 @@ import Layout from "../components/Layout";
 import type { PageMeta } from "../lib/seo";
 
 const meta: PageMeta = {
-  title: "About Kartik Setia and PunjabiSpeechToText.com",
+  title: "About PunjabiSpeechToText.com | Mindaptix",
   description:
-    "Who builds PunjabiSpeechToText.com, why it exists, how the Punjabi voice typing tool works and how the guides are written.",
+    "Who runs PunjabiSpeechToText.com, why it exists, how the Punjabi voice typing tool works and how the guides are written.",
   canonical: "https://punjabispeechtotext.com/about.html",
   ogType: "website",
   image: "https://punjabispeechtotext.com/images/icon-512.png",
@@ -20,12 +20,6 @@ const jsonLd = [
     name: meta.title,
     url: meta.canonical,
     mainEntity: {
-      "@type": "Person",
-      name: "Kartik Setia",
-      url: meta.canonical,
-      description: "Creator of PunjabiSpeechToText.com.",
-    },
-    mentions: {
       "@type": "Person",
       name: "Jyoti Jaswal",
       jobTitle: "Founder",
@@ -49,25 +43,13 @@ export default function AboutPage() {
           </ol>
           <h1>About PunjabiSpeechToText.com</h1>
           <p className="dek">
-            A free Punjabi voice typing tool and practical guides, built and written by Kartik Setia.
+            A free Punjabi voice typing tool and practical guides, published by Mindaptix.
           </p>
         </div>
       </section>
       <div className="page-body">
         <div className="container">
           <article className="prose">
-            <div className="author-box" style={{ marginTop: "0", marginBottom: "2em" }}>
-              <span className="avatar" aria-hidden="true">
-                KS
-              </span>
-              <div>
-                <h2 style={{ margin: "0 0 4px" }}>Kartik Setia</h2>
-                <p>
-                  Creator of PunjabiSpeechToText.com. Builds and maintains the voice typing tools and writes
-                  every guide on the site.
-                </p>
-              </div>
-            </div>
             <div className="author-box" style={{ marginTop: "0", marginBottom: "2em" }}>
               <span className="avatar" aria-hidden="true">
                 JJ
@@ -85,9 +67,9 @@ export default function AboutPage() {
                 </p>
               </div>
             </div>
-            <h2>Why I made this site</h2>
+            <h2>Why this site exists</h2>
             <p>
-              Hi, I'm Kartik Setia. I built PunjabiSpeechToText.com because writing Punjabi on a phone or
+              PunjabiSpeechToText.com exists because writing Punjabi on a phone or
               computer is still harder than it should be. Plenty of people speak Punjabi fluently but never
               learned a Gurmukhi keyboard layout, and typing a long message letter by letter is slow and
               frustrating.
@@ -127,7 +109,7 @@ export default function AboutPage() {
             <ul>
               <li>
                 Accuracy depends on the browser's speech service, your microphone, background noise and how
-                you speak. I don't promise a specific accuracy figure, because nobody honestly can.
+                you speak. We don't promise a specific accuracy figure, because nobody honestly can.
               </li>
               <li>
                 This site doesn't receive or store your audio or your text. Nothing is saved when you close
@@ -138,7 +120,7 @@ export default function AboutPage() {
                 proofread by a fluent reader.
               </li>
             </ul>
-            <h2>How I write the guides</h2>
+            <h2>How the guides are written</h2>
             <p>
               Each guide focuses on one real question and goes into enough detail to actually solve it.
               Punjabi examples in the guides are written to show common error patterns and are labelled as
@@ -157,7 +139,7 @@ export default function AboutPage() {
               Corrections, suggestions for a guide, accessibility problems or bug reports are all welcome.
               Email <a href="mailto:tech@mindaptix.com">tech@mindaptix.com</a> or use the{" "}
               <a href="contact.html">contact page</a>. A specific report (page, device, browser, what you
-              expected) helps me fix things quickly.
+              expected) helps us fix things quickly.
             </p>
           </article>
         </div>

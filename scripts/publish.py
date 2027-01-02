@@ -63,7 +63,7 @@ def render(slug, published):
     nice = d.strftime("%B ") + str(d.day) + d.strftime(", %Y")
     post = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": meta["title"],
             "description": meta["description"], "datePublished": published, "dateModified": published,
-            "author": {"@type": "Person", "name": "Kartik Setia", "url": f"{SITE}/about.html"},
+            "author": {"@type": "Person", "name": "Jyoti Jaswal", "url": f"{SITE}/about.html"},
             "publisher": {"@type": "Organization", "name": "PunjabiSpeechToText.com",
                           "logo": {"@type": "ImageObject", "url": f"{SITE}/images/icon-512.png"}},
             "mainEntityOfPage": url, "inLanguage": "en", "wordCount": words,
@@ -104,7 +104,7 @@ def add_to_lists(slug, meta, mins, published):
         name = html.unescape(re.sub(r"<[^>]+>", "", meta["h1"]))
         # newest posts go right after the featured "Start here" card
         listing["cards"].insert(1, {"slug": slug, "tag": meta["tag"], "title": name, "text": meta["card"],
-                                    "meta": f"{mins} min read · Kartik Setia"})
+                                    "meta": f"{mins} min read · Jyoti Jaswal"})
         listing["itemList"].append({"slug": slug, "name": name})
         write_json(GUIDE_LIST, listing)
     s = (ROOT / "content" / "sitemap.xml").read_text(encoding="utf-8")

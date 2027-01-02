@@ -32,7 +32,7 @@ const jsonLd = [
     },
     creator: {
       "@type": "Person",
-      name: "Kartik Setia",
+      name: "Jyoti Jaswal",
       url: "https://punjabispeechtotext.com/about.html",
     },
   },
@@ -212,7 +212,7 @@ export default function HomePage() {
           <div className="section-head">
             <span className="kicker">Guides</span>
             <h2>Learn to get clean Punjabi text, faster</h2>
-            <p>In-depth guides by Kartik Setia, each on one specific problem.</p>
+            <p>In-depth guides, each on one specific problem.</p>
           </div>
           <div className="card-grid">
             <a className="guide-card" href="punjabi-voice-typing-guide.html">
@@ -222,7 +222,7 @@ export default function HomePage() {
                 Browser support, your first transcript step by step, where your audio goes, and how to use
                 Gboard or iPhone dictation for Punjabi instead.
               </p>
-              <p className="meta">7 min read · Kartik Setia</p>
+              <p className="meta">7 min read · Jyoti Jaswal</p>
               <span className="more">Read the guide →</span>
             </a>
             <a className="guide-card" href="punjabi-voice-typing-troubleshooting.html">
@@ -232,7 +232,7 @@ export default function HomePage() {
                 Microphone blocked, 'no speech detected', network errors, text stopping mid-sentence: what
                 each problem means and how to fix it.
               </p>
-              <p className="meta">6 min read · Kartik Setia</p>
+              <p className="meta">6 min read · Jyoti Jaswal</p>
               <span className="more">Read the guide →</span>
             </a>
             <a className="guide-card" href="gurmukhi-proofreading-checklist.html">
@@ -242,7 +242,7 @@ export default function HomePage() {
                 Missing bindi and adhak, ਕਿ vs ਕੀ, ਸ vs ਸ਼, joined words and numbers, with correct/incorrect
                 pairs and a full before-and-after paragraph.
               </p>
-              <p className="meta">6 min read · Kartik Setia</p>
+              <p className="meta">6 min read · Jyoti Jaswal</p>
               <span className="more">Read the guide →</span>
             </a>
             <a className="guide-card" href="punjabi-accents-speech-recognition.html">
@@ -252,7 +252,7 @@ export default function HomePage() {
                 Why dialect words get 'corrected' or missed, real examples from Malwa, Doaba, Majha and Puadh,
                 and a dictation strategy that keeps your voice in the text.
               </p>
-              <p className="meta">5 min read · Kartik Setia</p>
+              <p className="meta">5 min read · Jyoti Jaswal</p>
               <span className="more">Read the guide →</span>
             </a>
             <a className="guide-card" href="punjabi-voice-typing-use-cases.html">
@@ -262,7 +262,7 @@ export default function HomePage() {
                 Step-by-step methods for messages, essays, formal applications (with a template), captions,
                 oral history via 'respeaking', and teaching material.
               </p>
-              <p className="meta">7 min read · Kartik Setia</p>
+              <p className="meta">7 min read · Jyoti Jaswal</p>
               <span className="more">Read the guide →</span>
             </a>
             <a className="guide-card" href="gurmukhi-shahmukhi-unicode-fonts.html">
@@ -272,7 +272,7 @@ export default function HomePage() {
                 The two scripts of Punjabi, why legacy fonts like AnmolLipi break in WhatsApp, how to fix
                 boxes and misplaced sihari, and the best typing method for phone and PC.
               </p>
-              <p className="meta">6 min read · Kartik Setia</p>
+              <p className="meta">6 min read · Jyoti Jaswal</p>
               <span className="more">Read the guide →</span>
             </a>
           </div>

@@ -35,11 +35,11 @@ export default function GuidePage({ guide, body }: Props) {
           <p className="dek">{guide.description}</p>
           <div className="byline">
             <span className="avatar" aria-hidden="true">
-              KS
+              JJ
             </span>
             <div>
               <strong>
-                <a href="about.html">Kartik Setia</a>
+                <a href="about.html">Jyoti Jaswal</a>
               </strong>
               {guide.byline}
             </div>
@@ -60,16 +60,16 @@ export default function GuidePage({ guide, body }: Props) {
           </div>
           <aside className="author-box">
             <span className="avatar" aria-hidden="true">
-              KS
+              JJ
             </span>
             <div>
               <h2>About the author</h2>
               <p>
-                <a href="about.html">Kartik Setia</a>
+                <a href="about.html">Jyoti Jaswal</a>
                 {
-                  " builds and maintains PunjabiSpeechToText.com and writes its guides. Found an error or have a question this guide didn't answer? "
+                  " is the founder of Mindaptix, which publishes PunjabiSpeechToText.com. Found an error or have a question this guide didn't answer? "
                 }
-                <a href="contact.html">Let him know</a>.
+                <a href="contact.html">Let us know</a>.
               </p>
             </div>
           </aside>
