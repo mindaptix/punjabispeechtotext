@@ -41,7 +41,7 @@ export default function ContactPage() {
                 </a>
               </p>
               <p style={{ margin: "0" }}>
-                Messages are read by Kartik Setia, who runs the site. Support is by email only. Please don't
+                Messages are read by Kartik Setia, who runs the site. Email is the best way to get support. Please don't
                 send passwords, bank details, private recordings or sensitive transcript text.
               </p>
             </div>

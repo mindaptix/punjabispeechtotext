@@ -25,6 +25,14 @@ const jsonLd = [
       url: meta.canonical,
       description: "Creator of PunjabiSpeechToText.com.",
     },
+    mentions: {
+      "@type": "Person",
+      name: "Jyoti Jaswal",
+      jobTitle: "Founder",
+      worksFor: { "@type": "Organization", name: "Mindaptix", url: "https://mindaptix.com" },
+      email: "tech@mindaptix.com",
+      telephone: "+916284713939",
+    },
   },
 ];
 
@@ -57,6 +65,23 @@ export default function AboutPage() {
                 <p>
                   Creator of PunjabiSpeechToText.com. Builds and maintains the voice typing tools and writes
                   every guide on the site.
+                </p>
+              </div>
+            </div>
+            <div className="author-box" style={{ marginTop: "0", marginBottom: "2em" }}>
+              <span className="avatar" aria-hidden="true">
+                JJ
+              </span>
+              <div>
+                <h2 style={{ margin: "0 0 4px" }}>Jyoti Jaswal</h2>
+                <p>
+                  Founder of <a href="https://mindaptix.com">Mindaptix.com</a>
+                </p>
+                <p>
+                  Email: <a href="mailto:tech@mindaptix.com">tech@mindaptix.com</a>
+                </p>
+                <p>
+                  Phone: <a href="tel:+916284713939">+91 6284 713 939</a>
                 </p>
               </div>
             </div>
